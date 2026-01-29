@@ -7,15 +7,15 @@
   1.5  Los Andes Parking Lot App <br>
 ## 2. Interview's Structure:
 
-- 2.1 Samuel Rodríguez Torres:
+### 2.1 Samuel Rodríguez Torres:
 
-- 2.2
-- 2.3
-- 2.4
-- 2.5 Samuel Escobar: Begin with a greeting introducing myself and continue with the following questions
--- 2.5.1 
+### 2.2
+### 2.3
+### 2.4
+### 2.5 Samuel Escobar: Begin with a greeting introducing myself and continue with the following questions
+#### 2.5.1: How do you usually get from home to university and from university back home?
 
-- 2.6
+### 2.6
 
 ## 3. Interviews summary 
 
