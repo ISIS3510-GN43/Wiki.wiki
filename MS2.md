@@ -13,7 +13,7 @@
 - 2.3
 - 2.4
 - 2.5 Samuel Escobar: Begin with a greeting introducing myself and continue with the following questions
-- 2.5.1 
+-- 2.5.1 
 
 - 2.6
 
