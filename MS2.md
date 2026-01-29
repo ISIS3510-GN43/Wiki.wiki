@@ -1,9 +1,9 @@
 ## 1. Problems
 
-  1.1 Peer Micro-Learning App
-  1.2 Lack of real-time classrooms availability information
-  1.3 Campus interactive App
-  1.4 Smart Schedule & Friends Planner App
+  1.1 Peer Micro-Learning App <br>
+  1.2 Lack of real-time classrooms availability information <br>
+  1.3 Campus interactive App <br>
+  1.4 Smart Schedule & Friends Planner App <br>
 
 ## 2. Interview's Structure:
 
