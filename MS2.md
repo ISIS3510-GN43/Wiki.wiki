@@ -1,6 +1,19 @@
 ## 1. Problems
 
+  1.1 Peer Micro-Learning App
+  1.2 Lack of real-time classrooms availability information
+  1.3 Campus interactive App
+  1.4 Smart Schedule & Friends Planner App
+
 ## 2. Interview's Structure:
+
+- 2.1 Samuel Rodríguez Torres:
+
+- 2.2
+- 2.3
+- 2.4
+- 2.5
+- 2.6
 
 ## 3. Interviews summary 
 
