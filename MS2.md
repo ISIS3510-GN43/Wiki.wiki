@@ -9,7 +9,7 @@
 
 ### 2.1 Samuel Rodríguez Torres:
 
-[Interview's Structure.pdf](cInterview.s.Structure.pdf)
+[Interview's Structure.pdf](Interview.s.Structure.pdf)
 
 ### 2.2 Andrés Molano Betancourth
 [InterviewStructure.pdf](https://github.com/user-attachments/files/24965205/InterviewStructure.pdf)
@@ -23,7 +23,8 @@
 
 ## 3. Interviews summary 
 ### 3.1 Individual interviews
-#### 3.1.1 
+#### 3.1.1 Samuel Rodríguez 
+[Peer-Micro-Learning App](https://youtu.be/9snwebs2GbA)
 #### 3.1.2
 #### 3.1.3
 #### 3.1.4
