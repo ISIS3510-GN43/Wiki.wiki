@@ -73,6 +73,10 @@ Problem: Los Andes Parking Lot App
 | What? | How? | Why? | Who? |
 |------|------|------|------|
 |During the waiting time, some students can't do anything or fall asleep while waiting.|Since it is the only institutional parking lot available for students, there is no other option than to wait for a space to become available, and this can take up to several hours.|Since it's a line that forms in the street, they can't take advantage of the waiting time by doing other activities.|Primarily students from the University of the Andes.|
+#### Situation 3
+| What? | How? | Why? | Who? |
+|------|------|------|------|
+|Students sometimes fail to arrive at their classes on time.|Students don't plan their arrival at the parking lot, and when they arrive there are no spaces available.|As it is the only institutional parking lot, there are not enough spaces for all the university students who arrive by car.|Primarily students from the University of the Andes.|
 ### 4.6
 
 ## 5. Journey Maps
