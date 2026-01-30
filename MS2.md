@@ -23,6 +23,20 @@
 ## 3. Interviews summary 
 
 ## 4. What, How, Why methodology
+### 4.1 
+### 4.2
+### 4.3
+### 4.4
+### 4.5 Samuel Escobar:
+Problems: Los Andes Parking Lot App
+1. What is somebody doing in a particular situation (or in a photograph)? Students at the University of the Andes who have cars and use them to get to the university spend a long time waiting in line for a parking space to become available in the university parking lot. During this time, many students can do nothing but wait; I have seen many of them even fall asleep while waiting.
+
+2. How is she behaving and how is she performing the observed actions/behaviors? For this reason, students decide to get up early and go to the university before their first class to have enough time if the parking lot is full. Because of this, some fall asleep while waiting, as they get fewer hours of sleep.
+
+3. Why is she doing that (in such a particular way)? Students form long lines for the parking lot because, being the university's parking lot, it's the safest in the area. Furthermore, if something happens, they can get help from the university to resolve any issues with their cars, making it the students' preferred parking lot.
+
+4. Who is involved in the situation? Primarily students from the University of the Andes, but professors and other university staff can also be considered.
+### 4.6
 
 ## 5. Journey Maps
 
