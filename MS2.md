@@ -30,7 +30,7 @@
 #### 3.1.5 Samuel Escobar 
 [Los Andes Parking Lot App Interview](https://youtu.be/zvgtkz3fvCs)
 #### 3.1.6
-### 3.2 All interviews sumary
+### 3.2 All interviews summary
 ## 4. What, How, Why methodology
 ### 4.1 Samuel Rodríguez
 
