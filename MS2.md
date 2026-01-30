@@ -8,8 +8,7 @@
 ## 2. Interview's Structure:
 
 ### 2.1 Samuel Rodríguez Torres:
-
-[Interview's Structure.pdf](Interview.s.Structure.pdf)
+[Interview's Structure.pdf](https://github.com/user-attachments/files/24975084/Interview.s.Structure.pdf)
 
 ### 2.2 Andrés Molano Betancourth
 [InterviewStructure.pdf](https://github.com/user-attachments/files/24965205/InterviewStructure.pdf)
