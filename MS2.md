@@ -12,6 +12,7 @@
 [Interview's Structure.pdf](cInterview.s.Structure.pdf)
 
 ### 2.2 Andrés Molano Betancourth
+[InterviewStructure.pdf](https://github.com/user-attachments/files/24965205/InterviewStructure.pdf)
 
 ### 2.3
 ### 2.4
