@@ -60,7 +60,7 @@ Problem: Peer-to-peer academic knowledge sharing in a university environment
 
 | What? | How? | Why? | Who? |
 |------|------|------|------|
-| The student is informally helping a peer with an academic or technical topic. | She explains concepts quickly, using examples from her own experience. The interaction is spontaneous, slightly rushed, and unstructured. She seems willing but cautious about time. The situation is mildly positive but exhausting. | She wants to help but lacks a formal channel or clear boundaries. She may fear being overwhelmed by repeated requests or losing time for her own responsibilities. | Undergraduate student with strong communication skills. Socially active, empathetic, but balancing multiple academic commitments. |
+| The student is informally helping a peer with an academic or technical topic. | He explains concepts quickly, using examples from her own experience. The interaction is spontaneous, slightly rushed, and unstructured. He seems willing but cautious about time. The situation is mildly positive but exhausting. | He wants to help but lacks a formal channel or clear boundaries. He may fear being overwhelmed by repeated requests or losing time for her own responsibilities. | Undergraduate student with strong communication skills. Socially active, empathetic, but balancing multiple academic commitments. |
 
 #### Situation 4
 
