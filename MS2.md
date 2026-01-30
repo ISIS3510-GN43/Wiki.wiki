@@ -68,8 +68,11 @@ Problem: Los Andes Parking Lot App
 #### Situation 1
 | What? | How? | Why? | Who? |
 |------|------|------|------|
-|Students at the University of the Andes who have cars and use them to get to the university spend a long time waiting in line for a parking space to become available in the university parking lot. During this time, many students can do nothing but wait; I have seen many of them even fall asleep while waiting.|For this reason, students decide to get up early and go to the university before their first class to have enough time if the parking lot is full. Because of this, some fall asleep while waiting, as they get fewer hours of sleep.|Students form long lines for the parking lot because, being the university's parking lot, it's the safest in the area. Furthermore, if something happens, they can get help from the university to resolve any issues with their cars, making it the students' preferred parking lot.|Primarily students from the University of the Andes, but professors and other university staff can also be considered.|
-
+|Students at the University of the Andes who have cars and use them to get to the university spend a long time waiting in line for a parking space to become available in the university parking lot.|For this reason, students decide to get up early and go to the university before their first class to have enough time if the parking lot is full.|Students form long lines for the parking lot because, being the university's parking lot, it's the safest in the area. Furthermore, if something happens, they can get help from the university to resolve any issues with their cars, making it the students' preferred parking lot.|Primarily students from the University of the Andes, but professors and other university staff can also be considered.|
+#### Situation 2
+| What? | How? | Why? | Who? |
+|------|------|------|------|
+|During the waiting time, some students can't do anything or fall asleep while waiting.|Since it is the only institutional parking lot available for students, there is no other option than to wait for a space to become available, and this can take up to several hours.|Since it's a line that forms in the street, they can't take advantage of the waiting time by doing other activities.|Primarily students from the University of the Andes.|
 ### 4.6
 
 ## 5. Journey Maps
