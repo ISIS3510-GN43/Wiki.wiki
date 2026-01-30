@@ -77,7 +77,7 @@ Problem: Los Andes Parking Lot App
 | What? | How? | Why? | Who? |
 |------|------|------|------|
 |Students sometimes fail to arrive at their classes on time.|Students don't plan their arrival at the parking lot, and when they arrive there are no spaces available.|As it is the only institutional parking lot, there are not enough spaces for all the university students who arrive by car.|Primarily students from the University of the Andes.|
-#### Situation 3
+#### Situation 4
 | What? | How? | Why? | Who? |
 |------|------|------|------|
 |Some students need to call a friend to wait while they go and do their important activities.|Students should have a trusted friend available to wait with the car.|Since the waiting time can be very long, it is necessary for someone to wait so that the car owner can go to their activities and classes.|Primarily students from the University of the Andes.|
