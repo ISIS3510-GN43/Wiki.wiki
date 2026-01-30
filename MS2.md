@@ -41,7 +41,6 @@
 ### 3.2 All interviews sumary
 ## 4. What, How, Why methodology
 ### 4.1 Samuel Rodríguez
-# Method 1 – What / How / Why / Who  
 
 Problem: Peer-to-peer academic knowledge sharing in a university environment
 
