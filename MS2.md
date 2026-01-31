@@ -39,7 +39,10 @@
 #### 3.1.5 Samuel Escobar 
 [Los Andes Parking Lot App Interview](https://youtu.be/zvgtkz3fvCs)
 #### 3.1.6 Jose Rojas
-[Peer Micro-Learning App](https://youtu.be/g_4DlPlHn40)
+[Peer Micro-Learning App](https://youtu.be/g_4
+[Interview Transcript.pdf](https://github.com/user-attachments/files/24977198/Interview.Transcript.pdf)
+DlPlHn40)
+
 ### 3.2 All interviews summary
 ## 4. What, How, Why methodology
 ### 4.1 Samuel Rodríguez
@@ -192,5 +195,7 @@ Provisional Insights:
 These situations reveal that academic knowledge exists within the student body but remains invisible, informal, and difficult to access, leading to frustration, inefficiency, and missed learning opportunities.
 
 ## 6. Solutions - brainstorming
+
+[Evidence of brainstorming in the chat] (https://youtube.com/shorts/Y-bDjhkBF-0)
 
 ## 7. Solution prototype video
