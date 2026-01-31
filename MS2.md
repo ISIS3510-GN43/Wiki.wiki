@@ -70,7 +70,39 @@ Problem: Peer-to-peer academic knowledge sharing in a university environment
 |------|------|------|------|
 | The student is seeking academic support beyond lectures and official tutoring sessions. | He attends class but looks disengaged and hesitant to ask questions publicly. He relies on generic online videos that only partially address his doubts. The situation affects him negatively, causing insecurity and stress. | He needs personalized explanations aligned with his pace and tools. He may feel intimidated by formal academic settings or fear appearing unprepared. | Early-stage undergraduate student. Limited academic confidence. Introverted personality, highly dependent on guided and contextualized support. |
 
-### 4.2
+### 4.2 Jose Rojas:
+
+### Situation 1
+
+| What? | How? | Why? | Who? |
+|---|---|---|---|
+| Juliana is doing a “dance” across multiple platforms, manually crossing fragmented pieces of data using different tools. She scrolls through an unorganized photo gallery of schedule screenshots, waits for MFA codes, squints at syllabi to find tiny percentage weights, uses a calculator for “what if” scenarios, and monitors a quiet WhatsApp group waiting for someone else to send their schedule first. | She behaves like a “Chaos Manager”: irritated, resigned, and mentally overloaded. She is forced to become the integration layer the university software fails to provide. By the time she starts academic work, she has already spent significant “mental capital” on logistics (room info, meeting times, schedule comparisons), so she ends up just “flowing” and losing time instead of feeling in control. | She uses screenshots because she deeply distrusts the university portal’s speed and needs instant access between classes. She avoids being the organizer in the group chat because she is motivationally depleted and knows organizing means comparing multiple screenshots to find a gap. She also seems nostalgic for a solution that used to work better (mentions a broken app), so she compensates with manual workarounds. | Juliana: a 7th-semester Systems Engineering student (tech-savvy, impatient with bad design). Friends/peers (5–6) who contribute passively by sending screenshots and not taking ownership of coordination. |
+
+---
+
+### Situation 2 (Registration and schedule changes)
+
+| What? | How? | Why? | Who? |
+|---|---|---|---|
+| Juliana tries to build or adjust her semester schedule (add/swap classes, check conflicts, confirm rooms, track last-minute changes), but information is scattered across the portal, emails, syllabus PDFs, and messages. She ends up saving screenshots/notes to avoid getting lost. | She acts reactively and fast: switching apps, comparing screens, doubting whether info is up to date, and getting frustrated when things change. She carries constant uncertainty (“did it go through?” “is that the right room?”), which drains energy before she even starts studying. | There is no single reliable place that consolidates schedule, rooms, and updates. The portal isn’t always fast, and changes arrive in fragments (email, announcements, chats), so she uses redundant “backup” tactics (screenshots/notes) to feel safe. | Juliana and the university communication ecosystem: academic portal + professors/admin sending updates through different channels (email, announcements, group chats). |
+
+---
+
+### Situation 3 (Coordinating a group meeting)
+
+| What? | How? | Why? | Who? |
+|---|---|---|---|
+| Juliana needs to coordinate a meeting with 3–6 people for a project. Everyone shares availability differently (screenshots, vague messages), and they must manually find a common time slot. | The conversation becomes long and exhausting: proposals collapse, silence stretches, and the group loops without closure. Juliana avoids leading because if she does, she must do the heavy work of comparing everyone’s schedules and finalizing the plan. | There’s no simple mechanism to automatically find shared free time, or to compare schedules with mutual authorization. The social + time cost is high, so everyone delays and nobody wants to be “the organizer.” | Juliana and her friends/teammates (busy, passive coordination, distributed responsibility). |
+
+---
+
+### Situation 4 (Grade calculation and “what do I need to pass?”)
+
+| What? | How? | Why? | Who? |
+|---|---|---|---|
+| Juliana wants to know what she needs on future assessments to pass or improve her grade. She searches the syllabus for weighting percentages, remembers partial grades, runs calculations in a calculator, and repeats the process every time a score changes. | She feels anxious and drained: the process is repetitive, error-prone, and attention-consuming. Instead of studying, she spends time “decoding” the grading scheme and simulating scenarios. | Grading information is not centralized or automated (weights, accumulated grade, remaining percentage). Without a tool that calculates it live, she improvises with a calculator/notes/sheets, increasing friction and stress. | Juliana, her courses/professors (grading rules in syllabi), and the tools she uses to compensate for the lack of an integrated grade tracker (calculator, notes, spreadsheets). |
+
+
 ### 4.3 David Quiroga:
 
 Problem: University gastronomic offer
@@ -94,6 +126,7 @@ Problem: University gastronomic offer
 | What? | How? | Why? | Who? |
 |------|------|------|------|
 |The students go to a specific place that know well, ignoring any new food stands or flyers around the university.|They walk and go to a restaurant and order the same that the last time.|They value speed and convenience over variety. They think exploring is a waste time or dont want to prove something new because is risky or maybe they would not like.|Students who want to finish their tasks quickly and don't waste time.| 
+
 ### 4.4 Nicolas Gonzalez:
 Problem: Smart Schedule & Friends Planner App
 #### Situation 1
@@ -131,7 +164,8 @@ Problem: Los Andes Parking Lot App
 | What? | How? | Why? | Who? |
 |------|------|------|------|
 |Some students need to call a friend to wait while they go and do their important activities.|Students should have a trusted friend available to wait with the car.|Since the waiting time can be very long, it is necessary for someone to wait so that the car owner can go to their activities and classes.|Primarily students from the University of the Andes.|
-### 4.6
+
+### 4.6 
 
 ## 5. Journey Maps
 
