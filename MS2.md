@@ -68,7 +68,29 @@ Problem: Peer-to-peer academic knowledge sharing in a university environment
 | The student is seeking academic support beyond lectures and official tutoring sessions. | He attends class but looks disengaged and hesitant to ask questions publicly. He relies on generic online videos that only partially address his doubts. The situation affects him negatively, causing insecurity and stress. | He needs personalized explanations aligned with his pace and tools. He may feel intimidated by formal academic settings or fear appearing unprepared. | Early-stage undergraduate student. Limited academic confidence. Introverted personality, highly dependent on guided and contextualized support. |
 
 ### 4.2
-### 4.3
+### 4.3 David Quiroga:
+
+Problem: University gastronomic offer
+
+#### Situation 1
+| What? | How? | Why? | Who? |
+|------|------|------|------|
+|The students are hungry at the lunch time or at a moment of day and wants to eat something different but ends in the same place.|They walks around the food court, checks Google Maps without success and gets frustrated. They eventually buys the same food that the last week.|They assumes there are no better options nearby or they dont waht to risk and wate time and money on a place that they dont know.|Undergraduate students with a lunch break during the day. Tired of the same routine but feels stuck.|
+
+#### Situation 2
+| What? | How? | Why? | Who? |
+|------|------|------|------|
+|The student is taking a classmate to a new food track they discovered recently.|The student talks excited about the food, recommends the best plate and guides his friend to the location to prove something new.|They enjoy sharing good experiencies together. They feel happy when they like the recommendations and feel that the they opinion are value.|Socially student who has many friends and is a person that likes to discover things.|
+
+#### Situation 3
+| What? | How? | Why? | Who? |
+|------|------|------|------|
+|The student is looking for a cheap or healthy meal but feels overwhelmed by the expensive restaurants.|The student looks at the menus from a distance, checks the wallet and looks worried. He is too shy to ask for prices and ends buying snack in a vendor machine.|The student needs clear infroamtion about prices and portions.|A student who has limited budget or have dieta or wants to eat healthy. The student is introverted and want to decide for yourself.|
+
+#### Situation 4
+| What? | How? | Why? | Who? |
+|------|------|------|------|
+|The students go to a specific place that know well, ignoring any new food stands or flyers around the university.|They walk and go to a restaurant and order the same that the last time.|They value speed and convenience over variety. They think exploring is a waste time or dont want to prove something new because is risky or maybe they would not like.|Students who want to finish their tasks quickly and don't waste time.| 
 ### 4.4 Nicolas Gonzalez:
 Problem: Smart Schedule & Friends Planner App
 #### Situation 1
