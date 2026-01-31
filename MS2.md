@@ -17,7 +17,7 @@
 ### 2.3 David Quiroga:
 
 
-### 2.4
+### 2.4 Nicolas Gonzalez:
 ### 2.5 Samuel Escobar:
 [Interview Structure.pdf](https://github.com/user-attachments/files/24964860/Interview.Structure.pdf)
 
@@ -27,10 +27,11 @@
 ### 3.1 Individual interviews
 #### 3.1.1 Samuel Rodríguez 
 [Peer-Micro-Learning App](https://youtu.be/9snwebs2GbA)
-#### 3.1.2
+#### 3.1.2 
 #### 3.1.3 David Quiroga
 [University gastronomic offer](https://youtu.be/LNG_6ohcoTo)
-#### 3.1.4
+#### 3.1.4 Nicolas Gonzalez
+[Smart Schedule & Friends Planner]
 #### 3.1.5 Samuel Escobar 
 [Los Andes Parking Lot App Interview](https://youtu.be/zvgtkz3fvCs)
 #### 3.1.6
