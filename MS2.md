@@ -23,7 +23,9 @@
 ### 2.5 Samuel Escobar:
 [Interview Structure.pdf](https://github.com/user-attachments/files/24964860/Interview.Structure.pdf)
 
-### 2.6
+### 2.6 Jose Rojas
+[Interview Structure.pdf](https://github.com/user-attachments/files/24976371/Interview.Structure.pdf)
+
 
 ## 3. Interviews summary 
 ### 3.1 Individual interviews
@@ -36,7 +38,8 @@
 [Smart Schedule & Friends Planner](https://youtu.be/KphSvQmpHiU)
 #### 3.1.5 Samuel Escobar 
 [Los Andes Parking Lot App Interview](https://youtu.be/zvgtkz3fvCs)
-#### 3.1.6
+#### 3.1.6 Jose Rojas
+[Peer Micro-Learning App](https://youtu.be/g_4DlPlHn40)
 ### 3.2 All interviews summary
 ## 4. What, How, Why methodology
 ### 4.1 Samuel Rodríguez
