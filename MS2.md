@@ -234,3 +234,8 @@ Here is a video with a part of the discussion made for the brainstorming to vali
 [Evidence of brainstorming in the chat] (https://youtube.com/shorts/Y-bDjhkBF-0)
 
 ## 7. Solution prototype video
+
+[Prototype.pdf](https://github.com/user-attachments/files/24977621/Prototype.pdf)
+
+[Prototype Video](https://youtu.be/FGBS4wkGenE)
+
