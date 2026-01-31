@@ -108,6 +108,10 @@ Problem: Smart Schedule & Friends Planner App
 | What? | How? | Why? | Who? |
 |------|------|------|------|
 |The members of an academic group work separately and combine their parts at the end without having met.|The student describes the experience with disappointment and resignation. She fulfills her part, but feels disconnected from the group.|The inability to coordinate schedules forces us to prioritize delivery over process quality.|Academically responsible students, but limited by incompatible schedules.|
+#### Situation 4
+| What? | How? | Why? | Who? |
+|------|------|------|------|
+|The student expresses that she wants to meet up with her friends, but constantly assumes that it is not possible because no one knows clearly when the others are free.|She speaks with a mixture of frustration and resignation. Her language suggests emotional exhaustion and an acceptance that coordinating is complicated.|The lack of collective visibility of time creates a psychological barrier. It's not that free spaces don't exist, but rather that they are neither visible nor shared.|A socially active student who values ​​her friendships, but trapped in a fragmented university dynamic.|
 
 ### 4.5 Samuel Escobar:
 Problem: Los Andes Parking Lot App
