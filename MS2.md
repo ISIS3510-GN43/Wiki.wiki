@@ -30,7 +30,8 @@
 ### 3.1 Individual interviews
 #### 3.1.1 Samuel Rodríguez 
 [Peer-Micro-Learning App](https://youtu.be/9snwebs2GbA)
-#### 3.1.2 
+#### 3.1.2 Andrés Molano Betancourth
+[Lack of real-time classroom availability info](https://youtu.be/BznLk93fkik)
 #### 3.1.3 David Quiroga
 [Peer-Micro-Learning App - Focused on gastronomic offer](https://youtu.be/LNG_6ohcoTo)
 #### 3.1.4 Nicolas Gonzalez
@@ -69,51 +70,7 @@ Problem: Peer-to-peer academic knowledge sharing in a university environment
 |------|------|------|------|
 | The student is seeking academic support beyond lectures and official tutoring sessions. | He attends class but looks disengaged and hesitant to ask questions publicly. He relies on generic online videos that only partially address his doubts. The situation affects him negatively, causing insecurity and stress. | He needs personalized explanations aligned with his pace and tools. He may feel intimidated by formal academic settings or fear appearing unprepared. | Early-stage undergraduate student. Limited academic confidence. Introverted personality, highly dependent on guided and contextualized support. |
 
-### 4.2 Jose Rojas:
-
-### 1) WHAT — What is Juliana doing in this particular situation?
-
-| Point | Detail |
-|---|---|
-| - | Juliana is performing a kind of dance across multiple platforms. |
-| - | She manually crosses fragmented pieces of data and uses different tools. |
-| - | This consumes her time and is not effective. |
-| - | Specifically, she is: a) scrolling through unorganized screenshots, b) tapping impatiently for MFA codes, c) squinting at syllabi then using a calculator for “what if” scenarios, d) monitoring a silent WhatsApp group waiting for a “first mover.” |
-
----
-
-### 2) HOW — How is she behaving and how are these actions affecting her?
-
-| Point | Detail |
-|---|---|
-| - | Juliana is behaving like a “Chaos Manager.” |
-| - | She is suffering and experiencing burnout; she is forced to be an integration layer that university software fails to provide. |
-| - | She is in a constant state of irritation and resignation; she calls it laziness, but it reflects User Fatigue. |
-| - | It affects her constantly: before starting academic work, she already spends “mental capital” finding classrooms/meeting times; she “flows” and loses time instead of feeling empowered and in control. |
-
----
-
-### 3) WHY — Why is she doing that in such a particular way?
-
-| Point | Detail |
-|---|---|
-| - | **Useless tactics:** She uses screenshots due to lack of trust in the university portal speed. |
-| - | She values instant access over official portals; between classes, 30 seconds of loading feels like an eternity. |
-| - | **Social avoidance:** She waits for others to propose a time because she is motivationally depleted; organizing means comparing screenshots and finding a gap. |
-| - | **Assumption:** She is nostalgic about something that worked in the past; her mention of a broken app suggests she misses an alternative that worked better. |
-
----
-
-### 4) WHO — Who is involved in this situation?
-
-| Point | Detail |
-|---|---|
-| - | **The Interviewee:** Juliana, a seventh semester student. |
-| - | She is a Systems Engineering student, meaning she is educated in tech and impatient with bad design. |
-| - | **The Friends:** A group of 5–6 peers disconnected in terms of logistics. |
-| - | They are passive participants who contribute to the chaos by sending screenshots and ruining group productivity. |
-
-
+### 4.2
 ### 4.3 David Quiroga:
 
 Problem: University gastronomic offer
