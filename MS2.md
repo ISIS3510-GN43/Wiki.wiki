@@ -197,11 +197,39 @@ Problem: Lack of real-time availability classroom information
 
 [JourneyMap2.pdf](https://github.com/user-attachments/files/24977279/JourneyMap2.pdf)
 
-Provisional Insights:
-
-These situations reveal that academic knowledge exists within the student body but remains invisible, informal, and difficult to access, leading to frustration, inefficiency, and missed learning opportunities.
-
 ## 6. Solutions - brainstorming
+
+Using the **What / Why / How** method, we captured **What** is happening in the journeys (deadline pressure, complex guides, model mismatch, no peer response), asked **Why** it happens (lack of contextual guidance + no “right-now” support + coordination friction), and generated **How** directions (solutions) to prototype. The journey map highlights improvement opportunities such as **simple model-specific tutorials**, **short visual guides**, **fast peer/tutor support**, **troubleshooting tips**, and **supportive reminders**. :contentReference[oaicite:0]{index=0}
+
+### Solution Portfolio
+
+1. **Micro-guides library**: 30–90 second visual steps for common lab/class tasks.
+2. **Model-specific tutorials**: select the exact machine/model and get matching instructions.
+3. **Troubleshooting quick-fix cards** for frequent errors and misconfigurations.
+4. **Contextual help wizard**: “What are you doing?” → “Which model?” → “Here’s the right flow.”
+5. **Peer SOS queue**: one-tap request when stuck, routed to available helpers. 
+6. **Micro-mentoring credits**: reward students who help others quickly and reliably.
+7. **Office-hours matchmaking**: match students with TAs/mentors for 10-minute slots.
+8. **“Explain like I’m new” mode** to reduce complexity for beginners.
+9. **Smart deadline nudges**: gentle reminders + “next best action” under pressure.
+10. **Task-to-time estimator**: predicts duration of steps and schedules them.
+11. **Study sprint rooms**: create a 45–60 min sprint and invite others who are free.  
+12. **Real-time classroom availability map**: free/occupied/uncertain + confidence.  
+13. **Crowd check-in for rooms**: “I’m here / room is full / seats available.”  
+14. **Room reservation request flow** (if campus allows): request by group size + time.  
+15. **Noise & capacity tags**: quiet, group-friendly, outlets, projector, etc.  
+16. **Best-room recommendation**: closest available room that fits constraints.  
+17. **Mobile app concept (one of the options): Schedule + Friends + Match property**
+    - Schedule view + deadlines  
+    - Friends with permission-based sharing  
+    - **Match property (Match Score)** to find the best peer or meeting time using overlap + topic similarity + proximity + responsiveness  
+18. **Common free-time finder** for 2+ friends to instantly plan meetups.  
+19. **Help-request generator**: converts a problem into a clear message to send.
+20. **Offline “step packs”**: download guides for labs with weak connectivity.  
+21. **Report outdated guide**: flag mismatched instructions across models.
+22. **Privacy-first sharing controls**: free/busy only, time windows, or full detail.
+
+Here is a video with a part of the discussion made for the brainstorming to validate that all member's group participate in the brainstorming and the ideas from above. However, this ideas were made in several days, so the video only contains the initial part and some of the first ideas.
 
 [Evidence of brainstorming in the chat] (https://youtube.com/shorts/Y-bDjhkBF-0)
 
