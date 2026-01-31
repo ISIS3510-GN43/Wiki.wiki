@@ -39,9 +39,8 @@
 #### 3.1.5 Samuel Escobar 
 [Los Andes Parking Lot App Interview](https://youtu.be/zvgtkz3fvCs)
 #### 3.1.6 Jose Rojas
-[Peer Micro-Learning App](https://youtu.be/g_4
-[Interview Transcript.pdf](https://github.com/user-attachments/files/24977198/Interview.Transcript.pdf)
-DlPlHn40)
+[Peer Micro-Learning App](https://youtu.be/g_4DlPlHn40?si=2D6O6kb8oi5qdOTa)
+
 
 ### 3.2 All interviews summary
 [Interviews Summary](https://youtu.be/YFkwU4IrMIQ)
