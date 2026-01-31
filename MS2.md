@@ -75,6 +75,14 @@ Problem: Smart Schedule & Friends Planner App
 | What? | How? | Why? | Who? |
 |------|------|------|------|
 |The student constantly checks messages and scattered notes on his phone while trying to remember pending assignments. He speaks hurriedly and confusedly about his tasks, mentioning upcoming deadlines and accumulated work.|The way she describes her routine conveys anxiety and a sense of being constantly on the run. There is no calm in her planning, only constant adaptation.|Normalizing disorganization as part of demanding university life. You may feel you don't have enough control over your academic workload.|She is a fifth semester chemical engineering student with a heavy academic workload and multiple responsibilities.|
+#### Situation 2
+| What? | How? | Why? | Who? |
+|------|------|------|------|
+|A group of students exchange long messages on WhatsApp trying to find a common schedule. The replies arrive late, contradict each other, correct each other, and the chat becomes confusing.|The student participates with resignation. She answers, waits, asks again.|The current system relies on individual memory and fragmented availability. There is no shared view of schedules, so every attempt is trial and error.|A group of students with different routines.|
+#### Situation 3
+| What? | How? | Why? | Who? |
+|------|------|------|------|
+|The members of an academic group work separately and combine their parts at the end without having met.|The student describes the experience with disappointment and resignation. She fulfills her part, but feels disconnected from the group.|The inability to coordinate schedules forces us to prioritize delivery over process quality.|Academically responsible students, but limited by incompatible schedules.|
 
 ### 4.5 Samuel Escobar:
 Problem: Los Andes Parking Lot App
