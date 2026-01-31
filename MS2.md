@@ -15,7 +15,7 @@
 [InterviewStructure.pdf](https://github.com/user-attachments/files/24965205/InterviewStructure.pdf)
 
 ### 2.3 David Quiroga:
-
+[Interview's structure.pdf](https://github.com/user-attachments/files/24976110/Interview.s.structure.pdf)
 
 ### 2.4 Nicolas Gonzalez:
 ### 2.5 Samuel Escobar:
