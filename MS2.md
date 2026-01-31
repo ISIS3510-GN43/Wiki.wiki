@@ -67,7 +67,13 @@ Problem: Peer-to-peer academic knowledge sharing in a university environment
 
 ### 4.2
 ### 4.3
-### 4.4
+### 4.4 Nicolas Gonzalez:
+Problem: Smart Schedule & Friends Planner App
+#### Situation 1
+| What? | How? | Why? | Who? |
+|------|------|------|------|
+|The student constantly checks messages and scattered notes on his phone while trying to remember pending assignments. He speaks hurriedly and confusedly about his tasks, mentioning upcoming deadlines and accumulated work.|The way she describes her routine conveys anxiety and a sense of being constantly on the run. There is no calm in her planning, only constant adaptation.|Normalizing disorganization as part of demanding university life. You may feel you don't have enough control over your academic workload.|She is a fifth semester chemical engineering student with a heavy academic workload and multiple responsibilities.|
+
 ### 4.5 Samuel Escobar:
 Problem: Los Andes Parking Lot App
 #### Situation 1
