@@ -18,6 +18,8 @@
 [Interview's structure.pdf](https://github.com/user-attachments/files/24976110/Interview.s.structure.pdf)
 
 ### 2.4 Nicolas Gonzalez:
+[Interview's Structure.pdf](https://github.com/user-attachments/files/24976242/Interview.s.Structure.pdf)
+
 ### 2.5 Samuel Escobar:
 [Interview Structure.pdf](https://github.com/user-attachments/files/24964860/Interview.Structure.pdf)
 
