@@ -4,7 +4,6 @@
   1.2 Lack of real-time classrooms availability information <br>
   1.3 Smart Schedule & Friends Planner App <br>
   1.4 Los Andes Parking Lot App <br>
-  1.5 University gastronomic offer <br>
 
 ## 2. Interview's Structure:
 
@@ -33,7 +32,7 @@
 [Peer-Micro-Learning App](https://youtu.be/9snwebs2GbA)
 #### 3.1.2 
 #### 3.1.3 David Quiroga
-[University gastronomic offer](https://youtu.be/LNG_6ohcoTo)
+[Peer-Micro-Learning App - Focused on gastronomic offer](https://youtu.be/LNG_6ohcoTo)
 #### 3.1.4 Nicolas Gonzalez
 [Smart Schedule & Friends Planner](https://youtu.be/KphSvQmpHiU)
 #### 3.1.5 Samuel Escobar 
