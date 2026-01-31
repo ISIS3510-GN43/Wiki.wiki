@@ -188,7 +188,14 @@ Problem: Lack of real-time availability classroom information
 | When students cannot find an empty classroom, they move to alternative spaces like libraries. | They adapt their plans depending on the activity, choosing libraries for focused work. | Classroom availability is uncertain, so students prefer safer and more predictable options. | Students managing time between classes and academic responsibilities. |
 
 
-## 5. Journey Maps
+## 5. Journey Map
+
+- ### 5.1 Luis - Student of architecture.
+[JourneyMap1.pdf](https://github.com/user-attachments/files/24977226/JourneyMap1.pdf)
+
+- ### 5.2 Juliana - Undergraduate.
+
+[JourneyMap2.pdf](https://github.com/user-attachments/files/24977279/JourneyMap2.pdf)
 
 Provisional Insights:
 
