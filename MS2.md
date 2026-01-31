@@ -165,7 +165,25 @@ Problem: Los Andes Parking Lot App
 |------|------|------|------|
 |Some students need to call a friend to wait while they go and do their important activities.|Students should have a trusted friend available to wait with the car.|Since the waiting time can be very long, it is necessary for someone to wait so that the car owner can go to their activities and classes.|Primarily students from the University of the Andes.|
 
-### 4.6 
+### 4.6 Andrés Molano Betancourth
+Problem: Lack of real-time availability classroom information
+### Situation 1
+| What?| How?| Why?| Who? |
+| ---- | ------ | ------ | ----- |
+| Students look for empty classrooms during free gaps between classes to rest, eat, or do light work. | They walk through buildings, look through windows, or try to listen from outside classrooms, spending time and effort. | There is no real-time or official way to know if a classroom is free or has an ongoing class. | University students, especially those with free gaps between classes. |
+### Situation 2
+| What? | How? | Why? | Who? |
+| ---- | --- | --- | ---- |
+| Students spend several minutes searching for a free classroom and often fail to find one. | They try multiple classrooms, get frustrated, and end up staying in crowded or uncomfortable spaces. | Most classrooms are occupied and availability information is not accessible beforehand. | Students looking for classrooms during peak hours such as lunchtime. |
+### Situation 3
+| What?| How?| Why?| Who? |
+| -- | ---- | --------- | ------ |
+| Students approach or enter classrooms that seem empty but are actually occupied. | This happens especially in classrooms without windows or when classes are quiet, causing awkward situations. | Students rely on visual or auditory clues, which are unreliable. | Students searching for classrooms without reliable availability information. |
+### Situation 4
+| What?| How?| Why?| Who?|
+| ---| ----| ----| ----|
+| When students cannot find an empty classroom, they move to alternative spaces like libraries. | They adapt their plans depending on the activity, choosing libraries for focused work. | Classroom availability is uncertain, so students prefer safer and more predictable options. | Students managing time between classes and academic responsibilities. |
+
 
 ## 5. Journey Maps
 
