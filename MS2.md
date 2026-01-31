@@ -31,7 +31,7 @@
 #### 3.1.3 David Quiroga
 [University gastronomic offer](https://youtu.be/LNG_6ohcoTo)
 #### 3.1.4 Nicolas Gonzalez
-[Smart Schedule & Friends Planner]
+[Smart Schedule & Friends Planner](https://youtu.be/KphSvQmpHiU)
 #### 3.1.5 Samuel Escobar 
 [Los Andes Parking Lot App Interview](https://youtu.be/zvgtkz3fvCs)
 #### 3.1.6
