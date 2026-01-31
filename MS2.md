@@ -44,6 +44,7 @@
 DlPlHn40)
 
 ### 3.2 All interviews summary
+[Interviews Summary](https://youtu.be/YFkwU4IrMIQ)
 ## 4. What, How, Why methodology
 ### 4.1 Samuel Rodríguez
 
