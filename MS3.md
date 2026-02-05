@@ -11,5 +11,7 @@
 
 
 # 4. Personas
+<img width="1521" height="1636" alt="JulianaPersona drawio" src="https://github.com/user-attachments/assets/c4c7a948-8190-40d7-b061-b1c08becbea7" />
+
 
 # 5. Solution
