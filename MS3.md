@@ -22,3 +22,4 @@
 
 
 # 5. Solution
+An app to organize your class schedule, with features like tracking your progress in each subject with grades and notes. It also lets you compare your schedule with a friend’s to quickly find free time slots, so you don't waste time going back and forth. 
