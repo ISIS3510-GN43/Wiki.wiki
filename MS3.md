@@ -16,6 +16,7 @@
 # 4. Personas
 ### 4.1. [Persona 1.pdf](https://github.com/user-attachments/files/25112758/Persona.1.pdf)
 ### 4.2. [Persona 2.pdf](https://github.com/user-attachments/files/25112784/Persona.2.pdf)
+### 4.3. [Persona 3.pdf](https://github.com/user-attachments/files/25115581/Persona.3.pdf)
 
 
 
