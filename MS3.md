@@ -1,5 +1,7 @@
 # 1. Brainstorming process
 
+Evidence of brainstorming to features for the app: Brainstorming[https://youtu.be/XBAhuJ7s3DE]
+
 # 2. Decision process
 
 After an initial divergent phase, the team applied convergence strategies to select the problem and solution to be developed during the semester. During the brainstorming stage, multiple problem spaces were explored, including a peer micro-learning application, lack of real-time classroom availability information, a smart schedule and friends planner, and a parking lot management app. This divergent process was supported by brainstorming sessions, the What/Why/How method, journey maps, and group discussions.
