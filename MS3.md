@@ -28,3 +28,59 @@ Once the problem was selected, the team applied an ideas convergence technique b
 
 # 5. Solution
 An app to organize your class schedule, with features like tracking your progress in each subject with grades and notes. It also lets you compare your schedule with a friend’s to quickly find free time slots, so you don't waste time going back and forth. 
+
+# Functions of the app
+
+1. Login
+
+Login will be required for user security, ensuring that their data is associated with their credentials.
+
+2. Principal screen with the Schedule
+
+The first page will display the user's schedule with:
+
+* Left vertical axis: The hours of the day
+* Top horizontal axis: The days of the week (this will depend on whether the user has a Monday-to-Friday or Monday-to-Saturday schedule. It will vary for better visibility)
+* Boxes: Each box represents a user class. It will start at the time of the class and end at the height of the box when the class finishes, according to the hours on the vertical axis.
+* Class name: The name of the class will be visible at a glance inside each box.
+* Classroom: Inside the box, below the class name, the classroom where the class will be held will be displayed.
+
+3. Screen of each class
+
+To edit and see all the items of a class, this screen can show the name, the professor, the start and end hour, days that the class is taught, customize colors for the box of the class
+
+4. Academic progression
+
+Makes easier the user life with a control of the grades
+
+* Automatic colaculator of final grade
+
+5. Friend's schedule
+
+To find free time with friends, the user can see the schedule of their friends.
+
+* Same as principal screen
+
+6. Match schedule's
+
+To meet with friends:
+
+* Relate schedules to reserve the free space in the schedules
+
+* Create boxes in this gaps to notificate that this gap is busy
+
+7. Side menu
+
+This manu will contain all the features of the app like:
+
+* Main screen with schedule
+* Screen for viewing friends
+* Screen for academic progress in subjects
+* Edit profile
+* Log out
+
+8. Notifications
+
+* Remind the classes that the user have
+
+* Notificate when ya friend want to meet up in a free time gap
