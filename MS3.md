@@ -44,7 +44,7 @@ Once the problem was selected, the team applied an ideas convergence technique b
 ### 3.5. [Empathy map 5.pdf](https://github.com/user-attachments/files/25109182/Empathy.map.pdf)
 
 
-### 3.6 [Empathy map 6.pdf](https://github.com/user-attachments/files/25141488/Empathy.map.6.pdf)
+### 3.6 (The one that we did in class) - [Empathy map 6.pdf](https://github.com/user-attachments/files/25141488/Empathy.map.6.pdf)
 
 # 4. Personas
 ### 4.1. [Persona 1.pdf](https://github.com/user-attachments/files/25112758/Persona.1.pdf)
