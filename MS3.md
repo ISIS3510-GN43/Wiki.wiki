@@ -2,6 +2,8 @@
 
 ## Possible features of the app
 
+We started by collecting ideas from a quick group chat about everyday campus frustrations, then narrowed the discussion to features for a single concept: a schedule app that helps you actually meet friends, avoid Banner hassles, and keep everything in one place. During the brainstorm we wrote down every suggestion without filtering things like matching free time with friends, alerts when someone is available, showing classroom numbers and even room availability for study spots, plus a simple grades tracker to calculate what you need to pass. Only after capturing all ideas did we move on to prioritizing what would make it into the first version.
+
 1. **Fast Schedule Builder**: create your semester schedule quickly (days, times, subjects).
 2. **Clean Weekly Timetable View**: a “pretty” schedule that’s easy to read and scroll.
 3. **Friend Schedule Labeling**: save friends’ schedules with clear ownership (no more mystery screenshots).
@@ -24,6 +26,8 @@
 20. **Share Availability as a Message**: export a clean “I’m free at…” snippet for WhatsApp/DM.
 
 Evidence of brainstorming to features for the app: [Brainstorming](https://youtu.be/XBAhuJ7s3DE)
+
+We choose the *PAS* methodology, so the solution of the next steps could be better than the alternatives that we think.
 
 # 2. Decision process
 
