@@ -1,6 +1,6 @@
 # 1. Brainstorming process
 
-Evidence of brainstorming to features for the app: Brainstorming[https://youtu.be/XBAhuJ7s3DE]
+Evidence of brainstorming to features for the app: [Brainstorming](https://youtu.be/XBAhuJ7s3DE)
 
 # 2. Decision process
 
