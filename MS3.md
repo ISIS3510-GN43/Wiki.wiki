@@ -31,11 +31,11 @@ An app to organize your class schedule, with features like tracking your progres
 
 # Functions of the app
 
-1. Login
+### 1. Login
 
 Login will be required for user security, ensuring that their data is associated with their credentials.
 
-2. Principal screen with the Schedule
+### 2. Principal screen with the Schedule
 
 The first page will display the user's schedule with:
 
@@ -45,23 +45,23 @@ The first page will display the user's schedule with:
 * Class name: The name of the class will be visible at a glance inside each box.
 * Classroom: Inside the box, below the class name, the classroom where the class will be held will be displayed.
 
-3. Screen of each class
+### 3. Screen of each class
 
 To edit and see all the items of a class, this screen can show the name, the professor, the start and end hour, days that the class is taught, customize colors for the box of the class
 
-4. Academic progression
+### 4. Academic progression
 
 Makes easier the user life with a control of the grades
 
 * Automatic colaculator of final grade
 
-5. Friend's schedule
+### 5. Friend's schedule
 
 To find free time with friends, the user can see the schedule of their friends.
 
 * Same as principal screen
 
-6. Match schedule's
+### 6. Match schedule's
 
 To meet with friends:
 
@@ -69,9 +69,9 @@ To meet with friends:
 
 * Create boxes in this gaps to notificate that this gap is busy
 
-7. Side menu
+### 7. Side menu
 
-This manu will contain all the features of the app like:
+This manu will contain all the features of the app to organize:
 
 * Main screen with schedule
 * Screen for viewing friends
@@ -79,7 +79,7 @@ This manu will contain all the features of the app like:
 * Edit profile
 * Log out
 
-8. Notifications
+### 8. Notifications
 
 * Remind the classes that the user have
 
