@@ -1,5 +1,28 @@
 # 1. Brainstorming process
 
+## Possible features of the app
+
+1. **Fast Schedule Builder**: create your semester schedule quickly (days, times, subjects).
+2. **Clean Weekly Timetable View**: a “pretty” schedule that’s easy to read and scroll.
+3. **Friend Schedule Labeling**: save friends’ schedules with clear ownership (no more mystery screenshots).
+4. **Permission-Based Sharing**: share **free/busy only**, or full details by time windows or friend groups.
+5. **Common Free-Time Finder (2+ friends)**: instantly find overlapping gaps to meet.
+6. **“Friends Are Free Now” Alerts**: notifications when selected friends have free time (with quiet hours).
+7. **Quick Meetup Planner**: one-tap suggestions like lunch, coffee, or a short study session.
+8. **Study Buddy Matching**: use schedule overlaps to find classmates/friends available to study.
+9. **Group Availability (Project Mode)**: suggest top time slots that fit the most people in a team.
+10. **Room Number Inside Each Class Block**: include the classroom number so you don’t open Banner constantly.
+11. **Study Spot Finder (Campus)**: when the library is full, suggest alternative places to study.
+12. **Classroom Availability View (Starter Version)**: show “likely free/occupied” based on schedules + signals.
+13. **Crowd Check-In for Rooms**: simple taps: “free / occupied / full / seats available.”
+14. **Room Tags**: quiet, group-friendly, outlets, projector, etc.
+15. **Best Room Recommendation**: “We’re 3 people, 45 minutes” → best nearby option.
+16. **Grades & Weighted Progress Tracker**: add grades with % weights and see current standing.
+17. **“What Do I Need to Pass?” Calculator**: calculate the required score to reach a target (e.g., 3.0).
+18. **All-in-One Semester Dashboard**: schedule + grades + progress in one place for daily use.
+19. **Smart Reminders (Lightweight Nudges)**: gentle prompts based on your gaps and priorities.
+20. **Share Availability as a Message**: export a clean “I’m free at…” snippet for WhatsApp/DM.
+
 Evidence of brainstorming to features for the app: [Brainstorming](https://youtu.be/XBAhuJ7s3DE)
 
 # 2. Decision process
