@@ -7,6 +7,10 @@ College students waste a lot of time and mental energy because schedules are sca
 Build one mobile app that centralizes the semester: a fast schedule builder with a clean weekly view, class blocks that include the classroom number (so you don’t have to keep reopening Banner), and permission-based sharing so you can compare schedules with friends to instantly find overlapping free time and even get “friends are free now” alerts (with quiet hours). In the same place, the app includes a grades + weighted progress tracker and a “what do I need to pass?” calculator, reducing manual mistakes. As a starter extension, it can also show likely room availability and lightweight crowd check-ins for study spaces—turning messy coordination into quick, reliable planning.
 
 # 2. Analytics persona
+
+
+# 3. Problems-Alternative-Solutions (PAS)
+
 | # | Problem (need/pain) | Alternatives (what they do today) | Solution (how the app fixes it) |
 |---|---|---|---|
 | 1 | Scheduling feels chaotic because everything is scattered. | Keep info in multiple places (notes, calendars, screenshots). | One centralized semester dashboard (schedule + classes + notes). |
@@ -22,7 +26,6 @@ Build one mobile app that centralizes the semester: a fast schedule builder with
 | 11 | Grade tracking is stressful and error-prone with weighted percentages. | Manually calculate grades in a notes app or spreadsheet. | Grades & weighted progress tracker that updates automatically. |
 | 12 | Students miscalculate what they need to pass a course. | Do quick math before exams (often wrong). | “What do I need to pass?” calculator for a target grade (e.g., 3.0). |
 
-# 3. Problems-Alternative-Solutions (PAS)
 # 4. Context Canvas
 # 5. Business questions
 # 6. VD Map
