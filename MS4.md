@@ -1,5 +1,27 @@
 # 1. Problem and solution description
+
+- Problem:
+College students waste a lot of time and mental energy because schedules are scattered and hard to coordinate: you end up juggling screenshots, long chat threads, and constant checks of the university portal just to confirm classroom numbers, figure out when friends are actually free, or coordinate team meetings. On top of that, many students track grades and weighted percentages manually and have to calculate them every time they want to know how much they need to pass or to get certain grade, which makes it easy to miscalculate what they need and adds stress during the semester—so planning becomes slow, error-prone, and frustrating even for simple things like meeting for lunch or finding a study spot.
+
+- Solution:
+Build one mobile app that centralizes the semester: a fast schedule builder with a clean weekly view, class blocks that include the classroom number (so you don’t have to keep reopening Banner), and permission-based sharing so you can compare schedules with friends to instantly find overlapping free time and even get “friends are free now” alerts (with quiet hours). In the same place, the app includes a grades + weighted progress tracker and a “what do I need to pass?” calculator, reducing manual mistakes. As a starter extension, it can also show likely room availability and lightweight crowd check-ins for study spaces—turning messy coordination into quick, reliable planning.
+
 # 2. Analytics persona
+| # | Problem (need/pain) | Alternatives (what they do today) | Solution (how the app fixes it) |
+|---|---|---|---|
+| 1 | Scheduling feels chaotic because everything is scattered. | Keep info in multiple places (notes, calendars, screenshots). | One centralized semester dashboard (schedule + classes + notes). |
+| 2 | Building a semester schedule takes too long and is easy to mess up. | Manually copy times from the portal into notes/calendar. | Fast schedule builder with quick add/edit for days, times, subjects. |
+| 3 | Students forget classroom numbers and waste time checking the portal. | Open the university portal repeatedly before/after every class. | Classroom number shown inside each class block (always visible). |
+| 4 | It’s hard to know when friends are actually free. | Ask in group chats and wait for replies. | Friend schedule sharing (free/busy or full details with permissions). |
+| 5 | Finding overlapping free time with 2+ friends is slow. | Compare screenshots side-by-side and “guess” a time. | Common free-time finder that highlights shared gaps instantly. |
+| 6 | Meeting planning becomes endless back-and-forth. | Long message threads (“now?” “in class” “later”). | Quick meetup planner + one-tap time suggestions based on overlaps. |
+| 7 | Team/project meetings are painful to coordinate. | Use polls, spreadsheets, or random proposals until it works. | “Project mode” that ranks best slots that fit the most people. |
+| 8 | Students miss opportunities to meet because they don’t notice gaps. | Only realize they’re free after the moment passes. | “Friends are free now” alerts + quiet hours to avoid spam. |
+| 9 | People struggle to find a place to study when common spots are full. | Walk around campus hoping to find an empty space. | Study-spot finder with tags (quiet, outlets, group-friendly, etc.). |
+| 10 | Classroom availability is unclear for quick study sessions. | Try doors or rely on rumors/guessing. | Starter “likely free/occupied” view + simple crowd check-ins. |
+| 11 | Grade tracking is stressful and error-prone with weighted percentages. | Manually calculate grades in a notes app or spreadsheet. | Grades & weighted progress tracker that updates automatically. |
+| 12 | Students miscalculate what they need to pass a course. | Do quick math before exams (often wrong). | “What do I need to pass?” calculator for a target grade (e.g., 3.0). |
+
 # 3. Problems-Alternative-Solutions (PAS)
 # 4. Context Canvas
 # 5. Business questions
