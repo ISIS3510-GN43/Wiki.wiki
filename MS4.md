@@ -8,6 +8,7 @@ Build one mobile app that centralizes the semester: a fast schedule builder with
 
 # 2. Analytics persona
 
+[Analytics persona.pdf](https://github.com/user-attachments/files/25221756/Analytics.persona.pdf)
 
 # 3. Problems-Alternative-Solutions (PAS)
 
