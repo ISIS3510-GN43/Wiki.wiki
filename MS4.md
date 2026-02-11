@@ -30,7 +30,7 @@ Build one mobile app that centralizes the semester: a fast schedule builder with
 # 4. Context Canvas
 # 5. Business questions
 | # | Type of question | Question | Persona |justification|
-|---|---|---|
+|---|---|---|---|---|
 | 1 | Type 1 |Is the average loading time of a friend's schedule greater than our target (1ms)?|Developer| |
 | 2 | Type 2 |What times of day are there more students free near the university?|Analytic Persona| |
 | 3 | Type 2 |How many students have gaps between 12–2 pm this week?|Analytic Persona| |
