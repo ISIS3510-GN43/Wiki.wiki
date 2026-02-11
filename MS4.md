@@ -36,7 +36,7 @@ Build one mobile app that centralizes the semester: a fast schedule builder with
 | 3 | Type 2 |How many students have gaps between 12–2 pm this week?|
 | 4 | Type 2 |Which days show the greatest overlap in friends' days off?|
 | 5 | Type 2 |What is my current average in subject X?|
-| 6 | Type 3 |Do users who record their notes use the app more frequently?|
+| 6 | Type 3 |How frecuently is being used the functionality of recording grades?|
 | 7 | Type 3 |Does sharing insights into free time increase sales during happy hour?|
 | 8 | Type 3 |Does the social function (friends) drive invitations and new registrations?|
 | 9 | Type 4 |What is the average daily number of students present per time slot (11:00–14:00, 14:00–17:00) within a 250 m radius around the university?|
