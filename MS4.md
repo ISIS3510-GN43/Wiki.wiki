@@ -31,7 +31,7 @@ Build one mobile app that centralizes the semester: a fast schedule builder with
 # 5. Business questions
 | # | Type of question | Question | Persona |justification|
 |---|---|---|---|---|
-| 1 | Type 1 |Is the average loading time of a friend's schedule greater than our target (1ms)?|Developer| |
+| 1 | Type 1 |Is the average loading time of a friend's schedule greater than our target (1ms)?|Developer| This question is type 1 because it seeks to measure the app performance |
 | 2 | Type 2 |What times of day are there more students free near the university?|Analytic Persona| |
 | 3 | Type 2 |How many students have gaps between 12–2 pm this week?|Analytic Persona| |
 | 4 | Type 2 |Which days show the greatest overlap in friends' days off?|Analytic Persona| |
