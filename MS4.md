@@ -29,16 +29,16 @@ Build one mobile app that centralizes the semester: a fast schedule builder with
 
 # 4. Context Canvas
 # 5. Business questions
-| # | Type of question | Question |
+| # | Type of question | Question | Persona |justification|
 |---|---|---|
-| 1 | Type 1 |Is the average loading time of a friend's schedule greater than our target (1ms)?|
-| 2 | Type 2 |What times of day are there more students free near the university?|
-| 3 | Type 2 |How many students have gaps between 12–2 pm this week?|
-| 4 | Type 2 |Which days show the greatest overlap in friends' days off?|
-| 5 | Type 2 |What is my current average in subject X?|
-| 6 | Type 3 |How frecuently is being used the functionality of recording grades?|
-| 7 | Type 3 |Does sharing insights into free time increase sales during happy hour?|
-| 8 | Type 3 |Does the social function (friends) drive invitations and new registrations?|
-| 9 | Type 4 |What is the average daily number of students present per time slot (11:00–14:00, 14:00–17:00) within a 250 m radius around the university?|
-| 10 | Type 5 (*) |Does the use of shared time slots influence visits to nearby shops?|
+| 1 | Type 1 |Is the average loading time of a friend's schedule greater than our target (1ms)?|Developer| |
+| 2 | Type 2 |What times of day are there more students free near the university?|Analytic Persona| |
+| 3 | Type 2 |How many students have gaps between 12–2 pm this week?|Analytic Persona| |
+| 4 | Type 2 |Which days show the greatest overlap in friends' days off?|Analytic Persona| |
+| 5 | Type 2 |What is my current average in subject X?|Student Persona| |
+| 6 | Type 3 |How frecuently is being used the functionality of recording grades?|Developer| |
+| 7 | Type 3 |Does sharing insights into free time increase sales during happy hour?|Analytic Persona| |
+| 8 | Type 3 |Does the social function (friends) generates invitations and new registrations?|Developer| |
+| 9 | Type 4 |What is the average daily number of students present per time slot (11:00–14:00, 14:00–17:00) within a 250 m radius around the university?|Analytic Persona| |
+| 10 | Type 5 (*) |Does the use of shared time slots influence visits to nearby shops?| Analytic Persona| |
 # 6. VD Map
