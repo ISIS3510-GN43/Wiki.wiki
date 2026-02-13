@@ -32,11 +32,11 @@ Build one mobile app that centralizes the semester: a fast schedule builder with
 | # | Type of question | Question | Persona |justification|
 |---|---|---|---|---|
 | 1 | Type 1 |Is the average loading time of a friend's schedule greater than our target (1ms)?|Developer| This question is type 1 because it seeks to measure the app performance, in our context (app for schedule, social and course planning) is highly relevant to load the users friends schedule |
-| 2 | Type 2 |What times of day are there more students free near the university?|Student Persona| |
-| 3 | Type 2 |How many friends have gaps between 12–2 pm this week?|Student Persona| |
-| 4 | Type 2 |Which days show the greatest overlap in friends' days off?|Analytic Persona| |
-| 5 | Type 2 |What is my current average in subject X?|Student Persona| |
-| 6 | Type 3 |How frecuently is being used the functionality of recording grades?|Developer| |
+| 2 | Type 2 |What times of day are there more students free near the university?|Student Persona| This question is type 2 because it solves the natural users main problem of finding common free time between students, the answer may be shown as a recomendation on the app |
+| 3 | Type 2 |How many friends have gaps between 12–2 pm this week?|Student Persona| This question is type 2 because it is centered on the user's context and interactions with the app. The answer is presented to the student to help coordinate meetings or study sessions during shared free time |
+| 4 | Type 2 |Which days show the greatest overlap in friends' days off?|Analytic Persona| This question is type 2 because it generates contextual information that can be displayed to users to improve coordination |
+| 5 | Type 2 |What is my current average in subject X?|Student Persona| This question is type 2 because it provides personalized academic information directly to the student |
+| 6 | Type 3 |How frecuently is being used the functionality of recording grades?|Developer| This question is type 3 because it the analyzes feature usage to support product iterative design |
 | 7 | Type 3 |Does sharing insights into free time increase sales during happy hour?|Analytic Persona| |
 | 8 | Type 3 |Does the social function (friends) generates invitations and new registrations?|Developer| |
 | 9 | Type 4 |What is the average daily number of students present per time slot (11:00–14:00, 14:00–17:00) within a 250 m radius around the university?|Analytic Persona| |
