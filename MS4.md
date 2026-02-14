@@ -45,3 +45,4 @@ Build one mobile app that centralizes the semester: a fast schedule builder with
 | 9 | Type 4 |What is the average daily number of students present per time slot (11:00–14:00, 14:00–17:00) within a 250 m radius around the university?|Analytic Persona| This question is type 4 because its main objective is to extract aggregated user data that could be valuable for third parties (e.g., nearby businesses) |
 | 10 | Type 5 (*) |Does the use of shared time slots influence visits to nearby shops?| Analytic Persona| This question is type 5 because it combines objectives from type 2 and type 4. It aims to improve user experience by understanding behavior patterns while also identifying opportunities for business partnerships and monetization strategies |
 # 6. VD Map
+![Untitled Diagram (1)](https://github.com/user-attachments/assets/463e01bb-98c3-4446-b2b9-d993483a6c7e)
