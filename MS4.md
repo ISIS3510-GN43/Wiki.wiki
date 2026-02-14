@@ -28,7 +28,8 @@ Build one mobile app that centralizes the semester: a fast schedule builder with
 | 12 | Students miscalculate what they need to pass a course. | Do quick math before exams (often wrong). | “What do I need to pass?” calculator for a target grade (e.g., 3.0). |
 
 # 4. Context Canvas
-<img width="2783" height="1265" alt="ContextCanvas" src="https://github.com/user-attachments/assets/0d208c1a-033f-496d-8741-6765e2937917" />
+[ContextCanvas.pdf](https://github.com/user-attachments/files/25309720/ContextCanvas.pdf)
+
 
 # 5. Business questions
 | # | Type of question | Question | Persona |justification|
