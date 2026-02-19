@@ -56,7 +56,7 @@ The app's value proposition is to centralize and simplify students' academic liv
 | # | Type of question | Question | Persona |justification|
 |---|---|---|---|---|
 | 1 | Type 1 |Is the average loading time of a friend's schedule greater than our target (1ms)?|Developer| This question is type 1 because it seeks to measure the app performance, in our context (app for schedule, social and course planning) is highly relevant to load the users friends schedule |
-|2|Type 1||||
+|2|Type 1|Does the average calculation time of the function “what do I need to pass?” exceed our target (100 ms)?|Developer|It's type 1 because it's internal and operational, meaning it measures technical behavior that's only relevant to the development team. It doesn't require external data or provide direct value to the end user as product information; its purpose is to detect performance and quality issues.|
 | 3 | Type 2 |What times of day are there more students free near the university?|Student Persona| This question is type 2 because it solves the natural users main problem of finding common free time between students, the answer may be shown as a recomendation on the app |
 | 4 | Type 2 |How many friends have gaps between 12–2 pm this week?|Student Persona| This question is type 2 because it is centered on the user's context and interactions with the app. The answer is presented to the student to help coordinate meetings or study sessions during shared free time |
 | 5 | Type 2 |Which days show the greatest overlap in friends' days off?|Analytic Persona| This question is type 2 because it generates contextual information that can be displayed to users to improve coordination |
