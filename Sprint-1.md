@@ -28,10 +28,12 @@ The app's value proposition is to centralize and simplify students' academic liv
 | 11 | Grade tracking is stressful and error-prone with weighted percentages. | Manually calculate grades in a notes app or spreadsheet. | Grades & weighted progress tracker that updates automatically. |
 | 12 | Students miscalculate what they need to pass a course. | Do quick math before exams (often wrong). | “What do I need to pass?” calculator for a target grade (e.g., 3.0). |
 # 3. Context Canvas
-
+[ContextCanvas.pdf](https://github.com/user-attachments/files/25402575/ContextCanvas.pdf)
 # 4. Personas
 
 ### 4.a Prospective personas
+[Persona.1.pdf](https://github.com/user-attachments/files/25402581/Persona.1.1.pdf)
+
 ### 4.b Analytics personas
 
 # 5. Empathy maps
