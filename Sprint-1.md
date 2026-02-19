@@ -68,7 +68,7 @@ The app's value proposition is to centralize and simplify students' academic liv
 | 11 | Type 4 |What is the average daily number of students present per time slot (11:00–14:00, 14:00–17:00) within a 250 m radius around the university?|Analytic Persona| This question is type 4 because its main objective is to extract aggregated user data that could be valuable for third parties (e.g., nearby businesses) |
 |12|Type 4|What is the weekly and monthly variation in student concentration by time slot (11:00–14:00, 14:00–17:00) around the university, and how does this correlate with midterm or final weeks?|Analytic Persona|This question is type 4 because it uses aggregated internal data on student presence and availability, combined with academic calendar patterns, to generate insights into demand peaks.|
 | 13 | Type 5 (*) |Does the use of shared time slots influence visits to nearby shops?| Analytic Persona| This question is type 5 because it combines objectives from type 2 and type 4. It aims to improve user experience by understanding behavior patterns while also identifying opportunities for business partnerships and monetization strategies |
-|14|Type 5||||
+|14|Type 5 (*)|Do users who receive "friends available now" alerts spend more time on the app and generate more activity in areas near the campus, thus increasing the potential for revenue from local promotions?|Analytic Persona|This question is a Type 5 question because it combines: Type 1, which focuses on measuring time spent in the app, events, and notification performance; Type 3, which evaluates the functionality of social alerts; and Type 4, which analyzes user behavior to motivate third parties to run promotions.|
 
 # 7. VD Map
 
