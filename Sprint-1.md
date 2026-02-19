@@ -64,7 +64,7 @@ The app's value proposition is to centralize and simplify students' academic liv
 | 7 | Type 3 |How frecuently is being used the functionality of recording grades?|Developer| This question is type 3 because it the analyzes feature usage to support product iterative design |
 | 8 | Type 3 |Does sharing insights into free time increase sales during happy hour?|Analytic Persona| This question is type 3 because it evaluates the impact of a specific feature on business sales |
 | 9 | Type 3 |Does the social function (friends) generates invitations and new registrations?|Developer| This question is type 3 because it assesses the effectiveness of a feature in driving growth of users |
-|10|Type 3||||
+|10|Type 3|Do users who reach the friend limit on the freemium plan convert to premium at a significantly higher rate, and would adjusting that limit increase virality?|Developer|This question is type 3 since it is directly linked to the freemium policy (friends limit) and can indicate whether the limit is an effective lever for viral conversion or if it is hindering adoption.|
 | 11 | Type 4 |What is the average daily number of students present per time slot (11:00–14:00, 14:00–17:00) within a 250 m radius around the university?|Analytic Persona| This question is type 4 because its main objective is to extract aggregated user data that could be valuable for third parties (e.g., nearby businesses) |
 |12|Type 4||||
 | 13 | Type 5 (*) |Does the use of shared time slots influence visits to nearby shops?| Analytic Persona| This question is type 5 because it combines objectives from type 2 and type 4. It aims to improve user experience by understanding behavior patterns while also identifying opportunities for business partnerships and monetization strategies |
