@@ -12,7 +12,7 @@ The revenue model will be hybrid and scalable to maximize student adoption and c
 - Value Proposal:
 The app's value proposition is to centralize and simplify students' academic lives on a single platform, reducing wasted time and the mental load associated with semester organization. It offers a clear and shareable schedule builder, instant comparison of free time with friends, and an academic progress tracking system with a "What Do I Need to Pass?" calculator, eliminating manual errors and reducing stress. By integrating planning, social coordination, and grade management into an intuitive and private experience, the app empowers students to make informed decisions, get organized faster, and focus on achieving better academic performance.
 
-# 2. PAS struucture
+# 2. PAS structure
 | # | Problem (need/pain) | Alternatives (what they do today) | Solution (how the app fixes it) |
 |---|---|---|---|
 | 1 | Scheduling feels chaotic because everything is scattered. | Keep info in multiple places (notes, calendars, screenshots). | One centralized semester dashboard (schedule + classes + notes). |
