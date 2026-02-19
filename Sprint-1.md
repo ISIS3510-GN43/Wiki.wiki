@@ -11,8 +11,22 @@ The revenue model will be hybrid and scalable to maximize student adoption and c
 
 - Value Proposal:
 The app's value proposition is to centralize and simplify students' academic lives on a single platform, reducing wasted time and the mental load associated with semester organization. It offers a clear and shareable schedule builder, instant comparison of free time with friends, and an academic progress tracking system with a "What Do I Need to Pass?" calculator, eliminating manual errors and reducing stress. By integrating planning, social coordination, and grade management into an intuitive and private experience, the app empowers students to make informed decisions, get organized faster, and focus on achieving better academic performance.
-# 2. PAS struucture
 
+# 2. PAS struucture
+| # | Problem (need/pain) | Alternatives (what they do today) | Solution (how the app fixes it) |
+|---|---|---|---|
+| 1 | Scheduling feels chaotic because everything is scattered. | Keep info in multiple places (notes, calendars, screenshots). | One centralized semester dashboard (schedule + classes + notes). |
+| 2 | Building a semester schedule takes too long and is easy to mess up. | Manually copy times from the portal into notes/calendar. | Fast schedule builder with quick add/edit for days, times, subjects. |
+| 3 | Students forget classroom numbers and waste time checking the portal. | Open the university portal repeatedly before/after every class. | Classroom number shown inside each class block (always visible). |
+| 4 | It’s hard to know when friends are actually free. | Ask in group chats and wait for replies. | Friend schedule sharing (free/busy or full details with permissions). |
+| 5 | Finding overlapping free time with 2+ friends is slow. | Compare screenshots side-by-side and “guess” a time. | Common free-time finder that highlights shared gaps instantly. |
+| 6 | Meeting planning becomes endless back-and-forth. | Long message threads (“now?” “in class” “later”). | Quick meetup planner + one-tap time suggestions based on overlaps. |
+| 7 | Team/project meetings are painful to coordinate. | Use polls, spreadsheets, or random proposals until it works. | “Project mode” that ranks best slots that fit the most people. |
+| 8 | Students miss opportunities to meet because they don’t notice gaps. | Only realize they’re free after the moment passes. | “Friends are free now” alerts + quiet hours to avoid spam. |
+| 9 | People struggle to find a place to study when common spots are full. | Walk around campus hoping to find an empty space. | Study-spot finder with tags (quiet, outlets, group-friendly, etc.). |
+| 10 | Classroom availability is unclear for quick study sessions. | Try doors or rely on rumors/guessing. | Starter “likely free/occupied” view + simple crowd check-ins. |
+| 11 | Grade tracking is stressful and error-prone with weighted percentages. | Manually calculate grades in a notes app or spreadsheet. | Grades & weighted progress tracker that updates automatically. |
+| 12 | Students miscalculate what they need to pass a course. | Do quick math before exams (often wrong). | “What do I need to pass?” calculator for a target grade (e.g., 3.0). |
 # 3. Context Canvas
 
 # 4. Personas
