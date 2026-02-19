@@ -33,8 +33,12 @@ The app's value proposition is to centralize and simplify students' academic liv
 
 ### 4.a Prospective personas
 [Persona.1.pdf](https://github.com/user-attachments/files/25402581/Persona.1.1.pdf)
+[Persona.2.pdf](https://github.com/user-attachments/files/25402596/Persona.2.1.pdf)
+[Persona.3.pdf](https://github.com/user-attachments/files/25402606/Persona.3.pdf)
+
 
 ### 4.b Analytics personas
+[Analytics.persona.pdf](https://github.com/user-attachments/files/25402609/Analytics.persona.1.pdf)
 
 # 5. Empathy maps
 
