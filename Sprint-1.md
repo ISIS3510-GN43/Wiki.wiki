@@ -44,7 +44,14 @@ The app's value proposition is to centralize and simplify students' academic liv
 - [Analytics.persona.pdf](https://github.com/user-attachments/files/25402609/Analytics.persona.1.pdf)
 
 # 5. Empathy maps
+### 3.1.[empathy map 1.pdf](https://github.com/user-attachments/files/25018807/empathy.map.1.pdf)
+### 3.2.[empathy map 2.pdf](https://github.com/user-attachments/files/25059560/Empathy.map.Template_2026-02-04_00-49-18.pdf)
+### 3.3.[Empathy Map 3.pdf](https://github.com/user-attachments/files/25062085/Empathy.map.Template_2026-02-04_04-24-13.pdf)
+### 3.4.[Empathy map 4.pdf](https://github.com/user-attachments/files/25062215/Empathy.map.4.pdf)
+### 3.5. [Empathy map 5.pdf](https://github.com/user-attachments/files/25109182/Empathy.map.pdf)
 
+
+### 3.6 (The one that we did in class) - [Empathy map 6.pdf](https://github.com/user-attachments/files/25141488/Empathy.map.6.pdf)
 # 6. Business questions
 
 # 7. VD Map
