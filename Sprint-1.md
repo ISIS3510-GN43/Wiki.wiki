@@ -74,6 +74,22 @@ The app's value proposition is to centralize and simplify students' academic liv
 
 # 8. Functional scenarios
 
+# | Persona action | System reaction | Execution context (runtime)
+-- | -- | -- | --
+1 | Laura just started the semester. She creates her schedule fast by adding 5 classes (days + start/end time) and enters classroom numbers once. | App builds a clean weekly view with color-coded blocks, saves the schedule, and shows “Classroom saved” on each block. | On campus, between classes. App state: schedule_v1, cached weekly layout generated.
+2 | David realizes a professor changed the classroom for one course. He edits the block and updates the room number. | App updates the block immediately, keeps history (“Room changed from 205 → 301”), and optionally prompts: “Notify shared friends?” | Walking to class. App state: edit_mode=true, shared_with=3 friends.
+3 | Sofía wants to stop opening the university portal for room info. She taps a class block to see details and directions. | App shows class details (room, building, notes) and a “Get there” button (maps deeplink). | Rushing across campus. App state: next_class_in=10min, “focus mode” UI.
+4 | Juan (commuter) has limited signal on the bus. He adds a new lab section and saves. | App saves locally, marks it “Pending sync,” and still updates the weekly view. | Bus ride, unstable internet. App state: offline_queue=1, local DB write succeeds.
+5 | Camila wants to coordinate lunch. She sends a permission-based share request to two friends (only “free/busy,” no class names). | App sends requests, and once accepted, shows a schedule overlap view for the three of them. | Noon. App state: share_scope=free_busy_only, pending_invites=2.
+6 | Tomás turns on “Friends are free now” alerts but sets quiet hours (11 PM–7 AM). | App schedules alerts with quiet hours respected and explains: “We’ll only notify you outside quiet hours.” | Night, dorm. App state: alerts_enabled=true, quiet_hours=23:00–07:00.
+7 | Andrés opens the “Compare” tab and filters by “Study buddies” group. He wants the next 60 minutes where 4 people overlap. | App computes overlaps, highlights the best meeting window, and offers “Create plan” with 1 tap. | Library. App state: group_size=4, overlap algorithm executed.
+8 | Valeria starts tracking grades. She creates a course, sets weighted categories (Quizzes 20%, Midterm 30%, Final 50%), and enters 2 quiz scores. | App calculates current weighted progress, shows what’s missing, and displays a confidence-safe message (e.g., “Current grade based on 20% completed”). | At home. App state: weights_valid=true (sums to 100).
+9 | Miguel is stressed and taps “What do I need to pass?” He sets target grade 3.0/5.0 (or 70/100) and enters remaining components. | App computes required scores for remaining items, warns if impossible (e.g., “Even with 100% you’d reach 68”), and suggests next steps (office hours, extra credit if applicable). | After receiving a midterm grade. App state: target_grade_set, constraints validated.
+10 | Ana wants a quick “semester snapshot”: today’s classes + current grades + next free block. | App shows a single screen: today timeline, grade progress per course, and “Next free time: 2:00–3:30.” | Morning routine. App state: today_view_cached, fast render path.
+11 | Daniel tries “Study spaces” to find a quiet spot. He checks crowd levels from lightweight check-ins and taps “Likely available now.” | App lists nearby spaces with crowd indicators + confidence labels (“Likely available / Uncertain”), and offers navigation. | On campus, needs a seat fast. App state: recent_checkins_loaded, inference uses last 30–60 min.
+12 | Laura hits a free-tier limit (e.g., only 3 friends for schedule comparison) and wants unlimited sharing + advanced analytics. | App shows a clear upgrade screen, explains what’s locked, and after purchase unlocks features instantly across devices. | End of week planning. App state: plan=free, paywall triggered by friend-limit.
+
+
 # 9. Quality scenarios
 
 # 10. Viva Voce
