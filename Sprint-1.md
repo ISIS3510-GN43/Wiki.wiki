@@ -72,7 +72,7 @@ The app's value proposition is to centralize and simplify students' academic liv
 
 # 7. VD Map
 
-<img width="2837" height="1642" alt="VDact drawio" src="https://github.com/user-attachments/assets/d2d526ef-89d5-4018-9247-ab36a48f1117" />
+[VDact.drawio.pdf](https://github.com/user-attachments/files/25432389/VDact.drawio.pdf)
 
 # 8. Functional scenarios
 
