@@ -123,6 +123,8 @@ The VD map was a complement of the last VD Map adding more type questions to com
 
 # 10. Viva Voce
 
+- “live sessions” with the lecturers. Each student decides what competencies want to demonstrate, with the purpose of earning points.
+
 # 11. Ethics video
 https://youtu.be/HaouEhPp9pc
 
