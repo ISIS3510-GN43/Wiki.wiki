@@ -23,7 +23,7 @@ The app's value proposition is to centralize and simplify students' academic liv
 | 6 | Meeting planning becomes endless back-and-forth. | Long message threads (“now?” “in class” “later”). | Quick meetup planner + one-tap time suggestions based on overlaps. |
 | 7 | Team/project meetings are painful to coordinate. | Use polls, spreadsheets, or random proposals until it works. | “Project mode” that ranks best slots that fit the most people. |
 | 8 | Students miss opportunities to meet because they don’t notice gaps. | Only realize they’re free after the moment passes. | “Friends are free now” alerts + quiet hours to avoid spam. |
-| 9 | People struggle to find a place to study when common spots are full. | Walk around campus hoping to find an empty space. | Study-spot finder with tags (quiet, outlets, group-friendly, etc.). |
+| 9  | People struggle to find a place to study when common spots are full. | Walk around campus hoping to find an empty space. | Study-spot finder with tags (quiet, outlets, group-friendly, etc.). |
 | 10 | Classroom availability is unclear for quick study sessions. | Try doors or rely on rumors/guessing. | Starter “likely free/occupied” view + simple crowd check-ins. |
 | 11 | Grade tracking is stressful and error-prone with weighted percentages. | Manually calculate grades in a notes app or spreadsheet. | Grades & weighted progress tracker that updates automatically. |
 | 12 | Students miscalculate what they need to pass a course. | Do quick math before exams (often wrong). | “What do I need to pass?” calculator for a target grade (e.g., 3.0). |
@@ -54,7 +54,7 @@ The app's value proposition is to centralize and simplify students' academic liv
 - 3.6 (The one that we did in class) - [Empathy map 6.pdf](https://github.com/user-attachments/files/25141488/Empathy.map.6.pdf)
 # 6. Business questions
 | # | Type of question | Question | Persona |justification|
-|---|---|---|---|---|
+|----|---|---|---|---|
 | 1 | Type 1 |Is the average loading time of a friend's schedule greater than our target (1ms)?|Developer| This question is type 1 because it seeks to measure the app performance, in our context (app for schedule, social and course planning) is highly relevant to load the users friends schedule |
 |2|Type 1|Does the average calculation time of the function “what do I need to pass?” exceed our target (100 ms)?|Developer|It's type 1 because it's internal and operational, meaning it measures technical behavior that's only relevant to the development team. It doesn't require external data or provide direct value to the end user as product information; its purpose is to detect performance and quality issues.|
 | 3 | Type 2 |What times of day are there more students free near the university?|Student Persona| This question is type 2 because it solves the natural users main problem of finding common free time between students, the answer may be shown as a recomendation on the app |
