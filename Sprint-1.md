@@ -103,7 +103,7 @@ The VD map was a complement of the last VD Map adding more type questions to com
 | 12 | **Laura** hits a free-tier limit (e.g., only 3 friends for schedule comparison) and wants unlimited sharing + advanced analytics. | App shows a clear upgrade screen, explains what’s locked, and after purchase unlocks features instantly across devices. | End of week planning. **App state:** `plan=free`, paywall triggered by friend-limit. |
 
 
-# 9. Quality scenarios
+# 9. Quality  scenarios
 
 | # | Scenario | Quality attribute(s) | App status & context | Change in context (stimulus) | System reaction (response) |
 |---:|---|---|---|---|---|
