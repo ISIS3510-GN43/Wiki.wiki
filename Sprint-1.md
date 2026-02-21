@@ -4,6 +4,7 @@
 * José Rojas
 * Andres Betancourth
 * David Quiroga
+* Samuel Escobar
 
 # 1. Problem, solution, revenue model and value proposal
 
