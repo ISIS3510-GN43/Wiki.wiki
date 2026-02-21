@@ -75,6 +75,7 @@ The app's value proposition is to centralize and simplify students' academic liv
 <img width=100% height=50% alt="VDact drawio" src="https://github.com/user-attachments/assets/5dde1fbf-2331-4b78-a3d6-4c9a10554629" />
 
 In the VD Map, raw data is transformed into comparable metrics through cleaning and standardization, aggregation by user-day-feature, and derived variables. Grades are normalized and aggregated by subject to calculate the average. Schedules are converted to intervals and cross-referenced with friends' schedules to identify free time slots, which are then grouped by time slots to reveal patterns. Performance is summarized in statistics per screen or feature for KPIs. Location is filtered by geofence and grouped by time periods to estimate concentration near the campus and associate it with visits to partner businesses in impact reports.
+The VD map was a complement of the last VD Map adding more type questions to complete all the performance.
 
 # 8. Functional scenarios
 
