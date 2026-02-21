@@ -46,3 +46,5 @@ Build one mobile app that centralizes the semester: a fast schedule builder with
 | 10 | Type 5 (*) |Does the use of shared time slots influence visits to nearby shops?| Analytic Persona| This question is type 5 because it combines objectives from type 2 and type 4. It aims to improve user experience by understanding behavior patterns while also identifying opportunities for business partnerships and monetization strategies |
 # 6. VD Map
 ![Untitled Diagram (1)](https://github.com/user-attachments/assets/463e01bb-98c3-4446-b2b9-d993483a6c7e)
+
+This VD Map is a representation of some internal features and expectations to the app, with question of performance, latency, response and others to achive some ideas and section in the app
