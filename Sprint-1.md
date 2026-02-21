@@ -1,3 +1,10 @@
+# Sprint 1
+* Samuel Rodriguez
+* Nicolas Gonzalez
+* José Rojas
+* Andres Bethancurt
+* David Quiroga
+
 # 1. Problem, solution, revenue model and value proposal
 
 - Problem:
