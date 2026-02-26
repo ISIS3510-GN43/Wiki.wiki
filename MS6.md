@@ -128,8 +128,7 @@ By integrating planning, social coordination, and grade management into an intui
 ### Navigation Logic
 
 - Tabs are task-based (core flows), not “misc”.
-- Settings is not a tab. It is accessed from Profile / gear entry point.  
-**[FALTA DATO: exact placement of Settings: top-right gear per tab
+- Settings is not a tab. It is accessed from Profile / gear entry point.
 
 ### Creation Patterns
 
