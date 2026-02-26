@@ -27,6 +27,8 @@ By integrating planning, social coordination, and grade management into an intui
 - **Secondary text:** dark gray (`#333333–#555555` range)
 - **Structure:** neutral grays only (borders, dividers, chips, skeleton loading blocks)
 - **Accent color:** blue only (system-style blue similar to `#0078D4`)
+<img width="1912" height="429" alt="download" src="https://github.com/user-attachments/assets/ba9e1412-2d8c-4836-9dcb-4a095c530bf3" />
+
 
 ### Rules
 
