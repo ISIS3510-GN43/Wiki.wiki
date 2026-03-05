@@ -7,7 +7,9 @@ Therefore, the integration of these systems primarily aims to reduce the time wa
 
 How do the CAS features help me to generate value?
 - 
-
+The system is aware of the student's context; that is, it knows when the student is busy according to their schedule and during that time does not send any notifications about academic progress, available friends, etc.
+Furthermore, the system knows the priority level of each academic activity based on time and academic progress, so the student will receive a reminder notification about their most important classes and activities.
+Likewise, the functionality to share the schedule with friends only shares what is strictly necessary, which is free time, since the user's privacy is respected, and therefore academic progress or other details will not be published.
 # 2. Mockups
 
 2.1 Samuel Rodríguez
