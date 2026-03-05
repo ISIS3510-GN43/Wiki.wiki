@@ -14,10 +14,10 @@ Furthermore, the system knows the priority level of each academic activity based
 Likewise, the functionality to share the schedule with friends only shares what is strictly necessary, which is free time, since the user's privacy is respected, and therefore academic progress or other details will not be published.
 # 2. Mockups
 
-2.1 Samuel Rodríguez
+## 2.1 Samuel Rodríguez
 
-2.2 Samuel Escobar
+## 2.2 Samuel Escobar
 
-Friends for android
+Friends for android:
 
 <img width="309" height="715" alt="image" src="https://github.com/user-attachments/assets/d3e316d2-d251-4c8c-8db9-b150af91f259" />
