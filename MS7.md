@@ -21,3 +21,7 @@ Likewise, the functionality to share the schedule with friends only shares what 
 Friends for android:
 
 <img width="309" height="715" alt="image" src="https://github.com/user-attachments/assets/d3e316d2-d251-4c8c-8db9-b150af91f259" />
+
+Academic progress for android:
+
+<img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/1daee86b-100e-4a3c-9d60-c91e91aea4fb" />
