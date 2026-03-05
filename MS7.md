@@ -1,5 +1,5 @@
 # 1. Complement Value Proposition
-- How do the smart features help me to generate value?
+How do the smart features help me to generate value?
 
 Having many tools readily available in a single application greatly reduces the time wasted jumping from one system to another to find out if my friends have class, where my next class is, or how much I need to pass a subject.
 
