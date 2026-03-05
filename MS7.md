@@ -15,3 +15,6 @@ Likewise, the functionality to share the schedule with friends only shares what 
 # 2. Mockups
 
 2.1 Samuel Rodríguez
+2.2 Samuel Escobar
+Friends for android
+<img width="309" height="715" alt="image" src="https://github.com/user-attachments/assets/d3e316d2-d251-4c8c-8db9-b150af91f259" />
