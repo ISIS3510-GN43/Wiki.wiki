@@ -35,3 +35,9 @@ Friends for android:
 Academic progress for android:
 
 <img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/1daee86b-100e-4a3c-9d60-c91e91aea4fb" />
+
+
+## 2.3 Nicolas Gonzalez
+
+Academic schedule
+<img width="309" height="715" alt="image" src="https://github.com/user-attachments/assets/b65a9e3e-9017-44e1-866e-96766d3b6e6d" />
