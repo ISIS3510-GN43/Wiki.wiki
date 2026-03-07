@@ -60,3 +60,12 @@ Class details
 
 <img width="309" height="715" alt="image" src="https://github.com/user-attachments/assets/deed9bd1-6567-40d7-9cff-466551ea1717" />
 
+### 2.5 Andrés Molano Betancourth
+
+Friends:
+
+<img width="312" height="721" alt="image" src="https://github.com/user-attachments/assets/5e3ef503-4f70-4d4c-bbe3-c98bf2820ff4" />
+
+Academic progress:
+
+<img width="307" height="725" alt="image" src="https://github.com/user-attachments/assets/26adac0b-ce0b-442b-89f5-fd4520e42205" />
