@@ -43,3 +43,9 @@ Academic progress for android:
 Academic schedule
 
 <img width="309" height="715" alt="image" src="https://github.com/user-attachments/assets/b65a9e3e-9017-44e1-866e-96766d3b6e6d" />
+
+
+Class details
+
+<img width="309" height="715" alt="image" src="https://github.com/user-attachments/assets/02fab9ff-6e9a-481b-84aa-4158b24096f5" />
+
