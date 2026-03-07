@@ -69,3 +69,17 @@ Friends:
 Academic progress:
 
 <img width="307" height="725" alt="image" src="https://github.com/user-attachments/assets/26adac0b-ce0b-442b-89f5-fd4520e42205" />
+
+### 2.6 David Quiroga
+
+Login screen:
+
+<img width="706" height="1600" alt="screen" src="https://github.com/user-attachments/assets/102ed80d-b5c3-4aab-8d1b-020b4aa24f89" />
+
+Schedule Dashboard:
+
+<img width="706" height="1600" alt="screen" src="https://github.com/user-attachments/assets/27ed593d-a246-4f24-9b82-c3bfbbccf9ed" />
+
+
+
+
