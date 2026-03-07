@@ -74,11 +74,11 @@ Academic progress:
 
 Login screen:
 
-<img width="301" height="728" alt="screen" src="https://github.com/user-attachments/assets/102ed80d-b5c3-4aab-8d1b-020b4aa24f89" />
+<img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/102ed80d-b5c3-4aab-8d1b-020b4aa24f89" />
 
 Schedule Dashboard:
 
-<img width="301" height="728" alt="screen" src="https://github.com/user-attachments/assets/27ed593d-a246-4f24-9b82-c3bfbbccf9ed" />
+<img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/27ed593d-a246-4f24-9b82-c3bfbbccf9ed" />
 
 
 
