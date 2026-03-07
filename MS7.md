@@ -14,7 +14,15 @@ Furthermore, the system knows the priority level of each academic activity based
 Likewise, the functionality to share the schedule with friends only shares what is strictly necessary, which is free time, since the user's privacy is respected, and therefore academic progress or other details will not be published.
 # 2. Mockups
 
+Kotlin Team:
+
 ## 2.1 Samuel Rodríguez
+Login Screen
+<img width="706" height="1600" alt="image" src="https://github.com/user-attachments/assets/b5eaee1e-c3cf-448d-93e1-23ff3e2a1b4f" />
+
+Schedule Dashboard
+<img width="692" height="1600" alt="image" src="https://github.com/user-attachments/assets/022d3fca-b27e-48b8-a608-b5dbcf552495" />
+
 
 ## 2.2 Samuel Escobar
 
