@@ -58,5 +58,5 @@ Academic schedule
 
 Class details
 
-<img width="309" height="715" alt="image" src="https://github.com/user-attachments/assets/02fab9ff-6e9a-481b-84aa-4158b24096f5" />
+<img width="309" height="715" alt="image" src="https://github.com/user-attachments/assets/deed9bd1-6567-40d7-9cff-466551ea1717" />
 
