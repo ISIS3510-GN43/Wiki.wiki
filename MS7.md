@@ -39,10 +39,12 @@ Academic progress for android:
 ### 2.4 Jose Rojas
 
 Landing page
+
 <img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/feda0f75-da6c-46bb-aa9a-2b3a99797c7a" />
 
 Create new class
-<img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/44e303ea-6bdd-494a-9d79-283ea98326c7" />
+
+<img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/f8fee8f8-d84e-448e-9ef8-a47397f44e21" />
 
 
 ## Flutter/Dart team
