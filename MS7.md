@@ -36,7 +36,7 @@ Academic progress for android:
 
 <img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/1daee86b-100e-4a3c-9d60-c91e91aea4fb" />
 
-### 2.4 Jose Rojas
+### 2.3 Jose Rojas
 
 Landing page
 
