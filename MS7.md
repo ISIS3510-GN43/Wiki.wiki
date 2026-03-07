@@ -18,9 +18,11 @@ Kotlin Team:
 
 ## 2.1 Samuel Rodríguez
 Login Screen
+
 <img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/b5eaee1e-c3cf-448d-93e1-23ff3e2a1b4f" />
 
 Schedule Dashboard
+
 <img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/022d3fca-b27e-48b8-a608-b5dbcf552495" />
 
 
