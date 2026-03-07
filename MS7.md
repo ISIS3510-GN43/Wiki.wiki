@@ -14,9 +14,9 @@ Furthermore, the system knows the priority level of each academic activity based
 Likewise, the functionality to share the schedule with friends only shares what is strictly necessary, which is free time, since the user's privacy is respected, and therefore academic progress or other details will not be published.
 # 2. Mockups
 
-Kotlin Team:
+## Kotlin Team:
 
-## 2.1 Samuel Rodríguez
+### 2.1 Samuel Rodríguez
 Login Screen
 
 <img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/b5eaee1e-c3cf-448d-93e1-23ff3e2a1b4f" />
@@ -26,7 +26,7 @@ Schedule Dashboard
 <img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/53d952a3-a67d-41fe-b173-0c0aa528e321" />
 
 
-## 2.2 Samuel Escobar
+### 2.2 Samuel Escobar
 
 Friends for android:
 
@@ -36,8 +36,9 @@ Academic progress for android:
 
 <img width="301" height="728" alt="image" src="https://github.com/user-attachments/assets/1daee86b-100e-4a3c-9d60-c91e91aea4fb" />
 
+## Flutter/Dart team
 
-## 2.3 Nicolas Gonzalez
+### 2.4 Nicolas Gonzalez
 
 Academic schedule
 
