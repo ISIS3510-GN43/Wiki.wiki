@@ -24,6 +24,8 @@
 | 13 | Type 5 (*) |Does the use of shared time slots influence visits to nearby shops?| Analytic Persona| This question is type 5 because it combines objectives from type 2 and type 4. It aims to improve user experience by understanding behavior patterns while also identifying opportunities for business partnerships and monetization strategies. |
 |14|Type 5 (*)|Do users who receive "friends available now" alerts spend more time on the app and generate more activity in areas near the campus, thus increasing the potential for revenue from local promotions?|Analytic Persona|This question is a Type 5 question because it combines: Type 1, which focuses on measuring time spent in the app, events, and notification performance; Type 3, which evaluates the functionality of social alerts; and Type 4, which analyzes user behavior to motivate third parties to run promotions.|
 # 2. Analytics pipeline
+![WhatsApp Image 2026-03-20 at 3 08 24 PM](https://github.com/user-attachments/assets/2f60649e-e6e2-425c-9845-d253343cf463)
+
 ### Description
  
 #### App
@@ -49,6 +51,8 @@ Firebase's free Spark plan provides Analytics, Crashlytics, and Performance Moni
 
 # 3. Architectural design
 ## Context Diagram
+![WhatsApp Image 2026-03-20 at 3 08 24 PM (1)](https://github.com/user-attachments/assets/bb726e76-4d8e-4c4e-a99f-a45d8b62bbbe)
+
 
 ### Description
  
@@ -82,6 +86,8 @@ Sharing Firebase and the REST backend between the Kotlin and Flutter teams allow
  
 ## Class Diagram
  
+![WhatsApp Image 2026-03-20 at 3 08 24 PM (2)](https://github.com/user-attachments/assets/aff2e034-416e-43e5-9127-9db91c17d609)
+
 ### Description
  
 #### Domain Models
@@ -107,6 +113,7 @@ The Singleton pattern for `Usuario` ensures consistent state across all ViewMode
 ---
  
 ## Components Diagram
+![WhatsApp Image 2026-03-20 at 3 08 24 PM (3)](https://github.com/user-attachments/assets/2e5e8fea-4d93-428c-8e4b-118281995343)
  
 ### Description
  
@@ -142,6 +149,8 @@ MVVM was chosen as it is Android's recommended architecture pattern and cleanly 
 ---
  
 ## Deployment Diagram
+![WhatsApp Image 2026-03-20 at 3 08 24 PM (4)](https://github.com/user-attachments/assets/febfc1b3-ef6f-422c-ba4d-24b0f764442d)
+
  
 ### Description
  
