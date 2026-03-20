@@ -48,6 +48,8 @@ Create a friend and load into a database | Allows creating a friend record and s
 
 # 5. Ethics Video
 
+https://youtu.be/ciE-uSw1u9c
+
 # 6. BQ implemented
 ## Kotlin:
 - What times of day are there more students free near the university?
