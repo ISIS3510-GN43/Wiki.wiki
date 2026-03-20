@@ -24,33 +24,151 @@
 | 13 | Type 5 (*) |Does the use of shared time slots influence visits to nearby shops?| Analytic Persona| This question is type 5 because it combines objectives from type 2 and type 4. It aims to improve user experience by understanding behavior patterns while also identifying opportunities for business partnerships and monetization strategies. |
 |14|Type 5 (*)|Do users who receive "friends available now" alerts spend more time on the app and generate more activity in areas near the campus, thus increasing the potential for revenue from local promotions?|Analytic Persona|This question is a Type 5 question because it combines: Type 1, which focuses on measuring time spent in the app, events, and notification performance; Type 3, which evaluates the functionality of social alerts; and Type 4, which analyzes user behavior to motivate third parties to run promotions.|
 # 2. Analytics pipeline
-### Description 
-App
+### Description
+ 
+#### App
 The Worqee Kotlin Android app is the single source of telemetry data. It generates three types of events: user interaction events (screen views, button clicks, feature usage), crash reports triggered by unhandled exceptions, and performance data such as network request times and screen rendering durations.
-Telemetry
+ 
+#### Telemetry
 Three Firebase services collect the data from the app:
-
-Firebase Analytics captures user behavior events and session data.
-Firebase Crashlytics captures crash reports and non-fatal errors in real time.
-Firebase Performance Monitoring captures network call durations, app startup time, and custom performance traces.
-
-Infrastructure
-All telemetry data flows into the Firebase Console, which acts as the central data infrastructure. It aggregates events from Analytics, Crashlytics, and Performance Monitoring into a unified platform accessible to the development team.
-Data Visualization
-The Firebase Dashboard provides built-in visualization tools for all collected data. It displays user retention charts, crash-free user rates, and performance benchmarks without requiring any additional setup or external tools.
-Interaction between components
+- **Firebase Analytics** captures user behavior events and session data.
+- **Firebase Crashlytics** captures crash reports and non-fatal errors in real time.
+- **Firebase Performance Monitoring** captures network call durations, app startup time, and custom performance traces.
+ 
+#### Infrastructure
+All telemetry data flows into the **Firebase Console**, which acts as the central data infrastructure. It aggregates events from Analytics, Crashlytics, and Performance Monitoring into a unified platform accessible to the development team.
+ 
+#### Data Visualization
+The **Firebase Dashboard** provides built-in visualization tools for all collected data. It displays user retention charts, crash-free user rates, and performance benchmarks without requiring any additional setup or external tools.
+ 
+### Interaction between components
 The Worqee app sends events, crashes, and performance metrics simultaneously and independently to each Firebase service using the Firebase SDK. Each service processes its data and forwards it to the Firebase Console, where the team can access the Firebase Dashboard to analyze trends, identify issues, and monitor app health in real time.
-Rationale behind decisions
+ 
+### Rationale behind decisions
 Firebase's free Spark plan provides Analytics, Crashlytics, and Performance Monitoring at no cost, making it the ideal choice for a university-scale project. Unlike alternatives such as BigQuery and Looker, which require additional configuration and incur costs, the Firebase Dashboard offers sufficient insight out of the box. This decision minimizes infrastructure complexity while still enabling data-driven decisions about app performance and user behavior.
+
 # 3. Architectural design
-## Context Diagram 
-Rationale: 
-## Class Diagram 
-Rationale:
+## Context Diagram
+
+### Description
+ 
+#### Actors
+Three actors interact with the Worqee system:
+- **Developer** — builds, tests, and releases both the Kotlin and Flutter versions of the app.
+- **End User** — uses the app to manage their university schedule, grades, and social features.
+- **Data Analyst** — consumes analytics insights from the Firebase Dashboard to understand user behavior and app performance.
+ 
+#### Mobile Applications
+The system consists of two mobile apps sharing the same backend:
+- **Worqee Kotlin App (Android)** — handles Schedule, Grades, Friends, and Login features.
+- **Worqee Flutter App** — developed by a separate team, sharing the same Firebase and REST backend.
+ 
+#### External Systems
+The system integrates with the following external services:
+- **Firebase Auth** — handles user authentication and registration.
+- **Firebase Firestore** — stores and retrieves user data, schedules, and grades.
+- **Firebase Storage** — stores user profile photos.
+- **Backend REST (Spring Boot)** — handles business logic and serves as the main API.
+- **Google Maps** — provides location services for the Friends map feature.
+- **Firebase Analytics / Crashlytics / Performance** — collects telemetry data.
+ 
+### Interaction between components
+End users interact with either the Kotlin or Flutter app. Both apps communicate with Firebase Auth for login, Firestore for data persistence, and the Spring Boot REST API for business logic. The Kotlin app additionally integrates with Google Maps for location features. All apps send telemetry events to Firebase Analytics, Crashlytics, and Performance Monitoring. Data analysts access insights through the Firebase Dashboard.
+ 
+### Rationale behind decisions
+Sharing Firebase and the REST backend between the Kotlin and Flutter teams allows both teams to work in parallel without duplicating infrastructure. Firebase was chosen as the primary data layer because it provides real-time sync, offline support, and authentication out of the box. The Spring Boot backend handles business logic that requires server-side processing, keeping the mobile apps thin and focused on presentation.
+ 
+---
+ 
+## Class Diagram
+ 
+### Description
+ 
+#### Domain Models
+The core domain of Worqee is built around five main entities:
+- **Usuario** — represents the logged-in user. Implemented as a Singleton to ensure a single source of truth across all screens. Contains personal information, friend lists, and a collection of schedules.
+- **Horario** — represents a university schedule. A user can have multiple schedules, but only one is active at a time. Contains a list of subjects.
+- **Materia** — represents a university subject. Contains scheduling information (days, hours, classroom), grade information, and a target grade objective.
+- **Nota** — represents an individual grade entry within a subject. Contains the grade value, weight percentage, and an optional title.
+- **Dia** — an enum representing the days of the week, used to map subjects to their scheduled days.
+ 
+#### Data Access Layer
+Three classes handle data access:
+- **UsuarioRepository** — the single point of access for all user-related data operations. Coordinates between network and local storage.
+- **RetrofitClient** — a Singleton that provides the configured Retrofit HTTP client for REST API calls.
+- **LocalStorageManager** — a Singleton that handles local caching of user data using SharedPreferences and Gson serialization.
+ 
+### Interaction between components
+`Usuario` aggregates `Horario` objects, each of which aggregates `Materia` objects, which in turn aggregate `Nota` objects and reference `Dia` enum values. The `UsuarioRepository` reads and writes `Usuario` objects through `RetrofitClient` for remote data and `LocalStorageManager` for local cache.
+ 
+### Rationale behind decisions
+The Singleton pattern for `Usuario` ensures consistent state across all ViewModels and screens without passing data through navigation arguments. The Repository pattern decouples the data source from the business logic, making it easy to add new data sources or switch between local and remote data without changing the ViewModels. The DTO pattern (toJson/fromJson) allows clean serialization and deserialization of domain objects for both the REST API and local storage.
+ 
+---
+ 
 ## Components Diagram
-Rationale: 
-##Deplyment Diagram 
-Rationale: 
+ 
+### Description
+ 
+#### UI Layer
+The presentation layer consists of four main Composable screens built with Jetpack Compose:
+- **LoginScreen** — handles user authentication and registration, including email/password login and new account creation with Firebase Auth.
+- **ScheduleScreen** — displays the user's active schedule in daily and weekly views, with logout functionality.
+- **GradesScreen** — displays subjects with progress bars and calculates the grade needed to pass each subject (Business Question feature).
+- **FriendsScreen** — displays the user's friend list with availability status, common free time finder, and location map integration.
+ 
+#### ViewModel Layer
+Each screen has a corresponding ViewModel following the MVVM pattern:
+- **LoginViewModel** — manages authentication state and communicates with Firebase Auth and UsuarioRepository.
+- **ScheduleViewModel** — loads and filters schedule data from the logged-in user.
+- **GradesViewModel** — manages grade data and implements the business question calculation with performance measurement.
+- **FriendsViewModel** — loads friend data, calculates common free time, and builds the Google Maps URL for location sharing.
+ 
+#### Repository Layer
+**UsuarioRepository** is the single data access point for all ViewModels. It abstracts the complexity of choosing between local cache and remote data, handles error management, and ensures the Usuario singleton is always up to date.
+ 
+#### Network Layer
+**RetrofitClient** provides a configured HTTP client using OkHttp with logging. **ApiService** defines the REST endpoints for login, registration, user retrieval, and friend listing.
+ 
+#### Storage Layer
+**LocalStorageManager** provides local persistence using SharedPreferences and Gson serialization, enabling offline access to user data between app sessions.
+ 
+### Interaction between components
+Each screen observes state from its ViewModel using `StateFlow` and Compose's `collectAsStateWithLifecycle`. ViewModels call the UsuarioRepository for data operations. The Repository decides whether to fetch from the network via RetrofitClient or from local cache via LocalStorageManager. Firebase Auth is called directly from LoginViewModel for authentication operations.
+ 
+### Rationale behind decisions
+MVVM was chosen as it is Android's recommended architecture pattern and cleanly separates UI from business logic. Using `StateFlow` for state management ensures that the UI always reflects the latest data reactively. The Repository pattern adds a layer of abstraction that enables seamless offline support — if the network is unavailable, the app falls back to the local cache without any changes in the ViewModel or UI layer.
+ 
+---
+ 
+## Deployment Diagram
+ 
+### Description
+ 
+#### User Devices
+Both mobile applications run on Android devices:
+- **Worqee Kotlin App** — the native Android app developed by the Kotlin team.
+- **Worqee Flutter App** — the cross-platform app developed by the Flutter team, sharing the same backend infrastructure.
+ 
+#### Firebase Cloud
+All Firebase services are hosted and managed by Google:
+- **Firebase Auth** — manages user identity and authentication tokens.
+- **Firebase Firestore** — NoSQL database storing user profiles, schedules, grades, and friend relationships.
+- **Firebase Storage** — stores user profile photos uploaded during registration.
+- **Firebase Analytics** — collects and processes user behavior events.
+- **Firebase Crashlytics** — collects and processes crash reports in real time.
+ 
+#### Backend Server
+- **Spring Boot REST API** — deployed on a cloud server at `worqee.aidavidquiroga.online`. Handles business logic including user registration, schedule management, and friend relationships. Communicates with Firestore for data persistence.
+ 
+#### External Services
+- **Google Maps API** — consumed by the Kotlin app to display friend locations on a map in the Friends screen.
+ 
+### Interaction between components
+Both mobile apps communicate with Firebase Auth for login and token management. All data reads and writes go through either Firestore directly or the Spring Boot REST API, which in turn reads and writes to Firestore. Profile photos are uploaded directly from the mobile apps to Firebase Storage. The Kotlin app sends location data and reads friend locations through Firestore. Telemetry data is sent directly from both apps to Firebase Analytics and Crashlytics.
+ 
+### Rationale behind decisions
+Using Firebase Cloud for authentication, storage, and telemetry eliminates the need to manage infrastructure for these critical services, reducing operational complexity and cost. The Spring Boot backend handles business logic that requires server-side processing, while keeping the mobile apps focused on presentation. Sharing the same Firebase project and REST backend between the Kotlin and Flutter teams ensures data consistency and avoids duplication of infrastructure. This deployment strategy allows individual components to scale independently as the user base grows.
 
 # 4. List of implemented features
 ## Kotlin:
