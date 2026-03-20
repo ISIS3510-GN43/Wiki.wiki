@@ -47,3 +47,14 @@ User password login screen | Enables user authentication with username/password 
 Create a friend and load into a database | Allows creating a friend record and saving it into a database using backend/external services. | f
 
 # 5. Ethics Video
+
+# 6. BQ implemented
+## Kotlin:
+- What times of day are there more students free near the university?
+- What is my current average in my X subject?
+- Does the average calculation time of the function “what do I need to pass?” exceed our target (100 ms)?
+## Flutter:
+- Which days show the greatest overlap in friends days off?
+- Is the average loading time of a friend's schedule greater than our target (1ms)?
+- Does the social function (friends) generates invitations and new registrations?
+
