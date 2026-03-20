@@ -24,7 +24,34 @@
 | 13 | Type 5 (*) |Does the use of shared time slots influence visits to nearby shops?| Analytic Persona| This question is type 5 because it combines objectives from type 2 and type 4. It aims to improve user experience by understanding behavior patterns while also identifying opportunities for business partnerships and monetization strategies. |
 |14|Type 5 (*)|Do users who receive "friends available now" alerts spend more time on the app and generate more activity in areas near the campus, thus increasing the potential for revenue from local promotions?|Analytic Persona|This question is a Type 5 question because it combines: Type 1, which focuses on measuring time spent in the app, events, and notification performance; Type 3, which evaluates the functionality of social alerts; and Type 4, which analyzes user behavior to motivate third parties to run promotions.|
 # 2. Analytics pipeline
+### Description 
+App
+The Worqee Kotlin Android app is the single source of telemetry data. It generates three types of events: user interaction events (screen views, button clicks, feature usage), crash reports triggered by unhandled exceptions, and performance data such as network request times and screen rendering durations.
+Telemetry
+Three Firebase services collect the data from the app:
+
+Firebase Analytics captures user behavior events and session data.
+Firebase Crashlytics captures crash reports and non-fatal errors in real time.
+Firebase Performance Monitoring captures network call durations, app startup time, and custom performance traces.
+
+Infrastructure
+All telemetry data flows into the Firebase Console, which acts as the central data infrastructure. It aggregates events from Analytics, Crashlytics, and Performance Monitoring into a unified platform accessible to the development team.
+Data Visualization
+The Firebase Dashboard provides built-in visualization tools for all collected data. It displays user retention charts, crash-free user rates, and performance benchmarks without requiring any additional setup or external tools.
+Interaction between components
+The Worqee app sends events, crashes, and performance metrics simultaneously and independently to each Firebase service using the Firebase SDK. Each service processes its data and forwards it to the Firebase Console, where the team can access the Firebase Dashboard to analyze trends, identify issues, and monitor app health in real time.
+Rationale behind decisions
+Firebase's free Spark plan provides Analytics, Crashlytics, and Performance Monitoring at no cost, making it the ideal choice for a university-scale project. Unlike alternatives such as BigQuery and Looker, which require additional configuration and incur costs, the Firebase Dashboard offers sufficient insight out of the box. This decision minimizes infrastructure complexity while still enabling data-driven decisions about app performance and user behavior.
 # 3. Architectural design
+## Context Diagram 
+Rationale: 
+## Class Diagram 
+Rationale:
+## Components Diagram
+Rationale: 
+##Deplyment Diagram 
+Rationale: 
+
 # 4. List of implemented features
 ## Kotlin:
 feature | description | numeral related
