@@ -183,7 +183,7 @@ Using Firebase Cloud for authentication, storage, and telemetry eliminates the n
 ## Kotlin:
 feature | description | numeral related
 -- | -- | --
-Best route to the University| Retrieves the user's current location via the device GPS and provides a one-tap button to open Google Maps with a walking route to the university.| a
+Best route to the University| Retrieves the user's current location via the device GPS and provides a one-tap button to open Google Maps with a walking route to the university. | a
 Button that shows the gap | Displays the available gap/free time in the schedule when the user presses a button. | b
 Shows if friends are free or busy | Indicates whether friends are available or occupied based on their schedule context. | c
 Risk alert | Provides an intelligent alert based on a detected risky situation or condition. | d
