@@ -2,7 +2,7 @@
 * Samuel Rodriguez
 * Nicolas Gonzalez
 * José Rojas
-* Andres Betancourth
+* Andres  Betancourth
 * David Quiroga
 * Samuel Escobar
 
