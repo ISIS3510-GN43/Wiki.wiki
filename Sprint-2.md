@@ -25,5 +25,25 @@
 |14|Type 5 (*)|Do users who receive "friends available now" alerts spend more time on the app and generate more activity in areas near the campus, thus increasing the potential for revenue from local promotions?|Analytic Persona|This question is a Type 5 question because it combines: Type 1, which focuses on measuring time spent in the app, events, and notification performance; Type 3, which evaluates the functionality of social alerts; and Type 4, which analyzes user behavior to motivate third parties to run promotions.|
 # 2. Analytics pipeline
 # 3. Architectural design
-# 4. List of implemented features 
+# 4. List of implemented features
+## Kotlin:
+feature | description | numeral related
+-- | -- | --
+Send my location with GPS sensor to an email | Uses the phone GPS sensor to get the user’s current location and send it by email. | a
+Button that shows the gap | Displays the available gap/free time in the schedule when the user presses a button. | b
+Shows if friends are free or busy | Indicates whether friends are available or occupied based on their schedule context. | c
+Risk alert | Provides an intelligent alert based on a detected risky situation or condition. | d
+User password login screen | Allows user authentication through a login screen with password. | e
+Create subject and load into a database | Lets the user create a subject and store it in a database through backend/external service connection. | f
+
+## Flutter:
+feature | description | numeral related
+-- | -- | --
+Send my location with GPS sensor to an email | Uses the phone GPS sensor to obtain the current location and send it by email. | a
+Shows match button for each friend to see free gaps of friends schedule for day | Lets the user check each friend’s free gaps for the day through a match button. | b
+Shows if friends are free or busy | Displays whether friends are free or busy according to their current schedule context. | c
+Common free time finder & conflict detection | Smart feature that finds shared free time and detects schedule conflicts automatically. | d
+User password login screen | Enables user authentication with username/password login. | e
+Create a friend and load into a database | Allows creating a friend record and saving it into a database using backend/external services. | f
+
 # 5. Ethics Video
