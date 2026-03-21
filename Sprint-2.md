@@ -214,3 +214,20 @@ https://youtu.be/ciE-uSw1u9c
 - Is the average loading time of a friend's schedule greater than our target (1ms)?
 - Does the social function (friends) generates invitations and new registrations?
 
+
+# 7. Patterns implemented
+## Architectural Patterns
+### MVVM
+### Style: REST
+### Style: Client-Server
+
+## Design Patterns
+### Factory
+### Repository
+The Repository pattern is implemented in `UsuarioRepository` as a Kotlin object, centralizing all user data access logic in a single location. It acts as an intermediary between the app's upper layers and the data sources, which in this case are two: the remote API (via `RetrofitClient`) and local storage (via `LocalStorageManager`). It exposes operations such as `login()`, `register()`, `cargarSingletonUsuario()`, and `getAmigos()` for remote access, and `guardarEnCaché()`, `cargarDelCaché()`, and `limpiaCaché()` for local persistence, allowing ViewModels to consume data without knowing its origin or the underlying network logic.
+
+### Singleton
+The Singleton pattern is applied to the User class on both platforms to ensure that there is only one authenticated user instance throughout the app session. This avoids redundant reads to Firestore and ensures a single source of truth for the user across all screens of the application.
+
+### Service Adapter
+The Service Adapter pattern is implemented in the ApiService interface, which acts as an adapter between the app's business logic and the backend's REST API. Using Retrofit annotations (@GET, @POST, @Path, @Body), it translates idiomatic Kotlin calls into concrete HTTP requests, completely abstracting the protocol details: the base URL is centralized in Config.kt, and Retrofit handles serialization/deserialization. This way, upper layers like UserRepository can consume methods such as login(), register(), or getFriends() without knowing anything about HTTP.
