@@ -217,15 +217,20 @@ https://youtu.be/ciE-uSw1u9c
 
 # 7. Patterns implemented
 ## Architectural Patterns
-### MVVM
-### Style: REST
+### MVVM (3 times)
+The projects follows the MVVM (Model-View-ViewModel) pattern throughout its screens. Each screen (such as FriendsScreen and SubjectGradesScreen in Kotlin app) acts as the View, built entirely with Jetpack Compose, and is responsible only for rendering UI and forwarding user interactions. The ViewModel (FriendsViewModel, SubjectGradesViewModel) holds all business logic and exposes state via StateFlow objects that the View observes using collectAsStateWithLifecycle() — ensuring the UI always reflects the latest data without the View knowing how it was obtained. The Model layer consists of data classes like Materia, Nota, and Usuario, along with repositories (UsuarioRepository) that handle data fetching and caching, keeping the ViewModel free from direct data-source dependencies.
+
+
 ### Style: Client-Server
+The app acts as a pure client, where the Android application is responsible for presenting data and capturing user input, while all persistent data — such as user schedules, friends lists, and grades — lives on the server. The UsuarioRepository acts as the bridge between both sides, and a local caching mechanism is used to reduce unnecessary server calls and keep the experience responsive even with intermittent connectivity.
 
 ## Design Patterns
 ### Observer
 With `MutableStateFlow` and `StateFlow`, the UI is notified when the state changes. When a note is added or the goal is updated, the ViewModel modifies `_materiaState`, `_estáEnRiesgo`, and `_porcentajeAgregado`, and Compose automatically redraws the screen thanks to `collectAsState()`.
+
 ### Factory
 `SubjectGradesViewModelFactory` creates the `SubjectGradesViewModel`, receiving a Subject as a parameter. This pattern separates the creation of the ViewModel from its use, and also solves the problem of passing dependencies or specific input data to the ViewModel when the screen opens.
+
 ### Repository
 The Repository pattern is implemented in `UsuarioRepository` as a Kotlin object, centralizing all user data access logic in a single location. It acts as an intermediary between the app's upper layers and the data sources, which in this case are two: the remote API (via `RetrofitClient`) and local storage (via `LocalStorageManager`). It exposes operations such as `login()`, `register()`, `cargarSingletonUsuario()`, and `getAmigos()` for remote access, and `guardarEnCaché()`, `cargarDelCaché()`, and `limpiaCaché()` for local persistence, allowing ViewModels to consume data without knowing its origin or the underlying network logic.
 
