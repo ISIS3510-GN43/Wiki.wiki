@@ -223,7 +223,7 @@ https://youtu.be/ciE-uSw1u9c
 
 ## Design Patterns
 ### Observer
-With 'MutableStateFlow' and StateFlow, the UI is notified when the state changes. When a note is added or the goal is updated, the ViewModel modifies _materiaState, _estáEnRiesgo, and _porcentajeAgregado, and Compose automatically redraws the screen thanks to collectAsState().
+With `MutableStateFlow` and `StateFlow`, the UI is notified when the state changes. When a note is added or the goal is updated, the ViewModel modifies `_materiaState`, `_estáEnRiesgo`, and `_porcentajeAgregado`, and Compose automatically redraws the screen thanks to `collectAsState()`.
 ### Factory
 `SubjectGradesViewModelFactory` creates the `SubjectGradesViewModel`, receiving a Subject as a parameter. This pattern separates the creation of the ViewModel from its use, and also solves the problem of passing dependencies or specific input data to the ViewModel when the screen opens.
 ### Repository
