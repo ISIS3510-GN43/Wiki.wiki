@@ -223,6 +223,7 @@ https://youtu.be/ciE-uSw1u9c
 
 ## Design Patterns
 ### Factory
+`SubjectGradesViewModelFactory` creates the `SubjectGradesViewModel`, receiving a Subject as a parameter. This pattern separates the creation of the ViewModel from its use, and also solves the problem of passing dependencies or specific input data to the ViewModel when the screen opens.
 ### Repository
 The Repository pattern is implemented in `UsuarioRepository` as a Kotlin object, centralizing all user data access logic in a single location. It acts as an intermediary between the app's upper layers and the data sources, which in this case are two: the remote API (via `RetrofitClient`) and local storage (via `LocalStorageManager`). It exposes operations such as `login()`, `register()`, `cargarSingletonUsuario()`, and `getAmigos()` for remote access, and `guardarEnCaché()`, `cargarDelCaché()`, and `limpiaCaché()` for local persistence, allowing ViewModels to consume data without knowing its origin or the underlying network logic.
 
