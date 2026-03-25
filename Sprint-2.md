@@ -1,7 +1,7 @@
 # Sprint 2
 * Samuel Rodriguez
 * Nicolas Gonzalez
-* José Rojas
+* Jose Rojas
 * Andres  Betancourth
 * David Quiroga
 * Samuel Escobar
