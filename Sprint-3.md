@@ -170,7 +170,9 @@ The app first tries to retrieve the most recent schedule from the server. If the
 ### Generic unavailable states
 **Generic fallback**  
 If neither cache nor network can provide useful content, the app shows an informative fallback state instead of a broken screen.
-
+### add, see or delet a grade
+**cache-first**
+When starting the application, an attempt is made to load the user state from the local cache before making any calls to the server. If a valid cached version exists, it is used directly, avoiding latency and unnecessary data consumption. Every time the user makes a modification — adding a note, deleting it, or updating a goal — the new state is immediately persisted in the cache using saveInCached(), keeping the cache always up to date with the last known state
 ## 6.2 Data fetching strategy
 
 The Kotlin app uses the following fetching strategies:
