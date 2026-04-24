@@ -33,7 +33,7 @@ The following Business Questions are new in Sprint 3 and are different from the 
 
 kotlin: 
 
-1. 
+1. How frecuently is being used the functionality of recording grades? (type 3) (Samuel Escobar)
 
 2.
 
