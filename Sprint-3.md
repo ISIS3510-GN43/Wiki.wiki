@@ -31,7 +31,22 @@ Faltan las de FLUTTER
 
 The following Business Questions are new in Sprint 3 and are different from the ones reported in Sprint 2.
 
+kotlin: 
 
+1. 
+
+2.
+
+3.
+
+
+flutter:
+
+1.
+
+2.
+
+3.
 
 # 4. Eventual connectivity strategy
 
