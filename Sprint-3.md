@@ -23,7 +23,7 @@
 | 13 | Type 5 (*) |Does the use of shared time slots influence visits to nearby shops?| Analytic Persona| This question is type 5 because it combines objectives from type 2 and type 4. It aims to improve user experience by understanding behavior patterns while also identifying opportunities for business partnerships and monetization strategies. |
 |14|Type 5 (*)|Do users who receive "friends available now" alerts spend more time on the app and generate more activity in areas near the campus, thus increasing the potential for revenue from local promotions?|Analytic Persona|This question is a Type 5 question because it combines: Type 1, which focuses on measuring time spent in the app, events, and notification performance; Type 3, which evaluates the functionality of social alerts; and Type 4, which analyzes user behavior to motivate third parties to run promotions.|
 
-# 1.Business questions implemented
+# 2.Business questions implemented
 ## Kotlin
 | # | Type of question | Question | implemented by |
 |----|---|---|---|
@@ -32,3 +32,18 @@
 | # | Type of question | Question | implemented by |
 |----|---|---|---|
 |||||
+
+# 3. Eventual conectivity
+## Kotlin
+## Flutter
+# 4. Concurrency strategy
+## Kotlin
+## Flutter
+# 5. Local storage
+## Kotlin
+## Flutter
+# 6. Caching strategy
+## Kotlin
+## Flutter
+# 7. Feautures
+
