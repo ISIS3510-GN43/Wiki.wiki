@@ -209,6 +209,22 @@ The Flutter app uses a two-level cache: an in-memory Map for fast repeated reque
 Concurrency:
 The match feature loads the current user schedule and the selected friend schedule concurrently using Future.wait before opening the match view. This reduces waiting time and avoids sequential network calls.
 
+Type 2 — How long does it take a user to fully build their academic schedule?
+
+This BQ is implemented in the Home Schedule feature adding a new implementation of create subjects from Oferta de Cursos Uniandes, saving time to make the totally scehdule of the user.
+
+Eventual connectivity:
+The screen to add subjects from Oferta de Cursos Uniandes will be available only when the user have connection for a request of the backend to catch all data of each section subject. If the user doesn't have connection, the app could mention the problem of internet and said that try when the connection will successful
+
+Local storage:
+SharedPreferences is used to persist serialized Horario objects as JSON strings. This allows the app to recover the last valid schedule result after connectivity loss or app restart.
+
+Caching:
+The Flutter app uses a two-level cache: an in-memory Map for fast repeated requests during the same session, and SharedPreferences for persistent fallback.
+
+Concurrency:
+The match feature loads the current user schedule and the selected friend schedule concurrently using Future.wait before opening the match view. This reduces waiting time and avoids sequential network calls.
+
 ## 4.2 Connectivity scenarios by feature
 
 | ID | Feature | Event description | System response | Possible antipatterns avoided | Caching + retrieving strategy | Storage type | Stored data type |
