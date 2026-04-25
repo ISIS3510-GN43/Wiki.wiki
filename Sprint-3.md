@@ -235,5 +235,6 @@ It also matches the current MVVM structure of the Kotlin app, because the ViewMo
 | Gap / free-time calculation | Use latest local schedule snapshot if remote refresh fails | Cached schedule snapshot | Cache, falling back to network | Coroutine from ViewModel |
 | Best route to the University | Inform the user if navigation cannot be opened because connectivity is required | No persistent storage required | Generic fallback | Lightweight action on UI thread; external app launch only |
 | Create subject / academic persistence | Preserve form state and notify retry when offline | Temporary UI state + session context | Generic fallback | `viewModelScope` + `Dispatchers.IO` |
-
+# 9. Ethics video
+link: https://youtu.be/HfXUe8Rfraw
 
