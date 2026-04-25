@@ -1,4 +1,5 @@
 # Sprint 3
+
 * Samuel Rodriguez
 * Nicolas Gonzalez
 * Jose Rojas
