@@ -35,7 +35,7 @@ kotlin:
 
 1. How frecuently is being used the functionality of recording grades? (type 3) (Samuel Escobar)
 
-2. I loading time of a friend's schedule greater than our target (1ms)? Type 1 remake -> “What percentage of executions of the function ‘what do I need to pass?’ exceed 100 ms, and what is the maximum observed execution time?” and What percentage of friend schedule loads exceed 300 ms, and what is the maximum observed loading time? Type 1 (remade, Mario told us that the BQ was wrong)
+2. I loading time of a friend's schedule greater than our target (1ms)? Type 1 remake -> “What percentage of executions of the function ‘what do I need to pass?’ exceed 100 ms, and what is the maximum observed execution time?” and What percentage of friend schedule loads exceed 300 ms, and what is the maximum observed loading time? Type 1 (remade, Mario told us that the BQ was wrong) (Jose Rojas)
 
 3.
 
