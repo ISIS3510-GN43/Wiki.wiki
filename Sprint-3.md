@@ -49,7 +49,7 @@ kotlin:
 
 flutter:
 
-1. What is the next common free slot between me and this friend?
+1. What is the next common free slot between me and this friend? - Type 2 (Andrés Molano)
 
 2.
 
