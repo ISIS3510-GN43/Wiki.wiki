@@ -56,9 +56,9 @@ flutter:
 
 1. What is the next common free slot between me and this friend? - Type 2 (Andrés Molano)
 
-2.
+2. How long does it take a user to fully build their academic schedule? -  Type 2 (David Quiroga)
 
-3.
+3. How many friends have gaps between 12–2 pm this week? (Nicolas Gonzalez)
 
 # 4. Eventual connectivity strategy
 
@@ -72,7 +72,11 @@ The general principles used in this sprint are:
 - preserve the most recent valid local data,
 - and make the app behavior clear to the user.
 
-## 4.1 Quality scenarios
+For Flutter the eventual connectivity strategies was implemented like a mechanism to warning the user or to keep the app totally function. If the user doesn't have connectivity, we implemented strategies like notifications and caching.
+- Caching strategies were implemented to avoid the empty screens or infinite loads of schedule of the user. When you login into the app, the first interaction call the backend but automatically the schedule is storage into Preference strategy, so if the user doesn't have connection, the caching should be used to show the last schedule loaded.
+- Show informative messages instead of generic errors to mention to user what is the exact problem in a function. If the password or email are incorrect, the system notify that crendential are wrong, if when the user send an invitation request to a friend and have error, we mention the exact exception, etc.
+
+## 4.1 Quality scenarios (Kotlin / Flutter)
 
 ### Quality Scenario 1 — Lack of internet connection during session recovery
 
