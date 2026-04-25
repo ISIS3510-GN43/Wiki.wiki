@@ -302,10 +302,20 @@ The Kotlin app uses the following fetching strategies:
 - **At launch time** for session-related validation and restoration.
 - **Pull on user demand** for refreshable content such as friends or schedule reload.
 - **On access to the screen** for modules that should first attempt fresh content but keep fallback behavior if the network fails.
-FALTA FLUTTER
+
+The Flutter app follows multiple data-fetching strategies depending on the context and user interaction:
+
+- On app startup, to validate and restore the user session.
+- On user demand, for refreshing dynamic content such as friends lists or schedule updates.
+- When accessing a screen, for modules that prioritize fetching fresh data while still providing fallback content if the network request fails.
+- Background fetching, to periodically update key data without interrupting the user experience.
+- Caching strategies, to reduce network calls and improve performance by storing previously retrieved data locally.
+- Retry mechanisms, to handle temporary network failures and ensure data consistency.
 
 # 7. Multi-threading strategy
-FALTA FLUTTER
+In Flutter we use Future await functions to continuea the process without an interrumption of those activities. One example is the schedule. if the schedule need to reload and request to the backend, the app doesn't freeze or bug, only create a simple circle load icon but the app is free to use friends section, profile section, etc. This kind of function allows to run a process, wait for the result and do something with the answer but with possibles interaction between the waiting time. 
+
+
 Lengthy operations must not block the main/UI thread because doing so may produce GUI lagging or ANRs.  
 For the Kotlin app, Sprint 3 uses Kotlin coroutines as the main concurrency strategy.
 
