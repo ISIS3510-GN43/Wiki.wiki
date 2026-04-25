@@ -56,9 +56,9 @@ flutter:
 
 1. What is the next common free slot between me and this friend? - Type 2 (Andrés Molano)
 
-2. How long does it take a user to fully build their academic schedule? -  Type 2 (David Quiroga)
+2. How long does it take a user to fully build their academic schedule? - Type 2 (David Quiroga)
 
-3. How many friends have gaps between 12–2 pm this week? (Nicolas Gonzalez)
+3. How many friends have gaps between 12–2 pm this week? - Type 2 (Nicolas Gonzalez)
 
 # 4. Eventual connectivity strategy
 
