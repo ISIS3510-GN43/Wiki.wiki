@@ -27,10 +27,13 @@ The following Kotlin features from Sprint 2 remain active in Sprint 3 because th
 | Create subject and load into a database | Creates academic data and persists it remotely | Requires connectivity-aware error handling and preservation of user input |
 | Grades and academic calculations | Displays grades and academic progress | Requires concurrency for long or repeated processing and local persistence decisions |
 
-FLUTTER>
+FLUTTER
 
 | Feature | Description | Why it matters in Sprint 3 |
 | --- | --- | --- |
+Login and register | It allows the user to register or log in upon entering the application. | It's important to follow this in this sprint because it's essential for UX that the user doesn't have to log in every time they enter, but rather that their login information is saved.
+Friends list screen | It allows the user to see all their friends. | Requires network fallback, cache, and offline-friendly behavior
+User schedule screen | Shows the user's active schedule | Requires network fallback, cache, and offline-friendly behavior to see the offline schedule 
 Friend schedule screen | Shows the selected friend’s active schedule | Requires network fallback, cache, and offline-friendly behavior
 Match schedule screen | Shows shared free-time blocks between user and friend | Requires cached schedules and concurrent loading of both schedules
 
