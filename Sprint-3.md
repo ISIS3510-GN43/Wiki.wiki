@@ -225,6 +225,20 @@ The Flutter app uses a two-level cache: an in-memory Map for fast repeated reque
 Concurrency:
 The match feature loads the current user schedule and the selected friend schedule concurrently using Future.wait before opening the match view. This reduces waiting time and avoids sequential network calls.
 
+Type 2 — How many friends have gaps between 12–2 pm this week?
+
+This BQ is implemented in the Friends screan. The application receives data from the pipeline and is responsible for displaying the information as a kind of filter.
+
+Eventual connectivity:
+Friend schedule and match schedule views use a network-falling-back-to-cache strategy. If the backend request succeeds, the result is stored in memory and SharedPreferences. If the request fails, the app tries to display the latest cached schedule/match result. If no cached data exists, the app shows a clear fallback message with a retry action.
+
+Local storage:
+SharedPreferences is used to persist serialized Horario objects as JSON strings. This allows the app to recover the last valid schedule or match result after connectivity loss or app restart.
+
+Concurrency:
+
+Future await is used to access the database and obtain the necessary information.
+
 ## 4.2 Connectivity scenarios by feature
 
 | ID | Feature | Event description | System response | Possible antipatterns avoided | Caching + retrieving strategy | Storage type | Stored data type |
