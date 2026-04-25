@@ -8,8 +8,8 @@
 
 # 1. Sprint 3 scope
 
-This Sprint 3 section complements the Sprint 2 material documented above.  
-For this sprint, the goal is not to redefine the whole architecture again, but to document and implement the technical strategies required by the course for a mobile app running under realistic conditions: eventual connectivity, local storage, caching, and multi-threading.
+This Sprint 3 section complements the Sprint 2 material documented previously.  
+For this sprint, the goal is not to redefine the whole architecture again, but to document and implement the technical strategies required by the course for a mobile app running under realistic conditions: eventual connectivity, local storage, caching, and multi-threading. (Mario told us to improve this point)
 
 Sprint 3 is built on top of the Kotlin features already reported in Sprint 2, and this section explains how those features behave when connectivity is unstable, when local persistence is needed, and when long operations must be executed without blocking the UI thread.
 
