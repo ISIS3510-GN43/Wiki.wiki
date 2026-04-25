@@ -124,6 +124,63 @@ The device is offline and there is no local cache yet.
 **System reaction**  
 The app does not crash and does not keep an endless loading state. Instead, it shows a clear offline message, explains that the content could not be loaded, and offers a retry action.
 
+---
+
+### Quality Scenario 4 — Friend schedule unavailable due to lost connection
+
+**Scenario name**  
+Friend schedule unavailable due to lost connection
+
+**Quality attributes involved**  
+Eventual connectivity, resilience, usability, availability
+
+**App status and context**  
+The user is inside the Friends module and selects a friend to view their schedule. The app opens the friend detail screen and tries to load the selected friend’s active schedule from the backend.
+
+**Changes in the context**  
+The device loses internet connection or the backend request fails before the friend schedule is retrieved.
+
+**System reaction**  
+The app first tries to recover the last valid friend schedule from local cache. If cached data exists, the app displays it in the calendar view and shows a visible message indicating that saved data is being used because remote refresh was not available. If no cached schedule exists, the app does not crash or show a blank screen; instead, it displays an informative error message and a retry option.
+
+---
+
+### Quality Scenario 5 — Match schedule opened with intermittent connectivity
+
+**Scenario name**  
+Match schedule opened with intermittent connectivity
+
+**Quality attributes involved**  
+Eventual connectivity, performance, resilience, responsiveness
+
+**App status and context**  
+The user is viewing a friend’s schedule and presses the match button to find common free time between their own schedule and the friend’s schedule.
+
+**Changes in the context**  
+The connection becomes unstable while the app is preparing the match. The app needs both the user’s active schedule and the friend’s active schedule before opening the match view.
+
+**System reaction**  
+The app loads both schedules asynchronously and concurrently using `Future.wait`, avoiding sequential waiting and keeping the UI responsive. If the network request succeeds, the fresh schedules are used and cached. If one or both requests fail, the app attempts to recover the latest cached schedules. If enough cached data exists, the match view is opened using saved information and the user is informed that the result may be outdated. If required data is not available, the app shows a clear message instead of opening an incomplete or broken match screen.
+
+---
+
+### Quality Scenario 6 — Next common free slot cannot be computed
+
+**Scenario name**  
+Next common free slot cannot be computed
+
+**Quality attributes involved**  
+Usability, robustness, reliability
+
+**App status and context**  
+The user opens the match schedule view to answer the Type 2 business question: “What is the next common free slot between me and my friend?”
+
+**Changes in the context**  
+The match result contains no common available slots, incomplete schedule data, or invalid time blocks.
+
+**System reaction**  
+The app does not fail silently or show an empty calendar without explanation. The `MatchScheduleViewModel` validates the match result and generates a clear insight message. If common slots exist, it displays the next upcoming free slot in the calendar view. If no common slot is found, it shows an informative message such as “No common free slots were found with this friend.” The calendar remains usable and the user receives a meaningful answer to the business question.
+
 ## 4.2 Connectivity scenarios by feature
 
 | ID | Feature | Event description | System response | Possible antipatterns avoided | Caching + retrieving strategy | Storage type | Stored data type |
