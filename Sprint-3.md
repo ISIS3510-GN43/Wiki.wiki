@@ -14,6 +14,8 @@ For this sprint, the goal is not to redefine the whole architecture again, but t
 
 Sprint 3 is built on top of the Kotlin features already reported in Sprint 2, and this section explains how those features behave when connectivity is unstable, when local persistence is needed, and when long operations must be executed without blocking the UI thread.
 
+For Flutter mobile app, all reequeriments of Sprint 2 was implemented and improved. For this section we use caching strategies, multi-threading methods and cache images functionalities.
+
 # 2. Features from Sprint 2 continued in Sprint 3
 
 The following Kotlin features from Sprint 2 remain active in Sprint 3 because they require connectivity-aware behavior, local persistence, caching, or concurrency strategies:
