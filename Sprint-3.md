@@ -26,7 +26,13 @@ The following Kotlin features from Sprint 2 remain active in Sprint 3 because th
 | Best route to the University | Retrieves GPS location and opens Google Maps with the route | Requires informative behavior when connectivity is unavailable |
 | Create subject and load into a database | Creates academic data and persists it remotely | Requires connectivity-aware error handling and preservation of user input |
 | Grades and academic calculations | Displays grades and academic progress | Requires concurrency for long or repeated processing and local persistence decisions |
-Faltan las de FLUTTER
+
+FLUTTER>
+
+| Feature | Description | Why it matters in Sprint 3 |
+| --- | --- | --- |
+Friend schedule screen | Shows the selected friend’s active schedule | Requires network fallback, cache, and offline-friendly behavior
+Match schedule screen | Shows shared free-time blocks between user and friend | Requires cached schedules and concurrent loading of both schedules
 
 # 3. Business Questions implemented in Sprint 3
 
@@ -43,7 +49,7 @@ kotlin:
 
 flutter:
 
-1.
+1. What is the next common free slot between me and this friend?
 
 2.
 
