@@ -51,6 +51,11 @@ Once deleteAll() and insertAll() finish executing in the cache, all temporary ob
 
 #### RAM Performance after optimization
 
+<img width="1600" height="302" alt="image" src="https://github.com/user-attachments/assets/4295cf6e-89f0-478d-9654-2b8bf576fc58" />
+
+In the following image, we can see that Total remains virtually flat at around 128 MB with smooth ripples and no sharp spikes. This reflects that the app no ​​longer has three copies of the data in memory simultaneously because Room returns objects from the cache directly without going through Retrofit's raw JSON parsing. Allocated shows two small, smooth bumps separated by a lull, both below the peak level of the previous image. The first bump represents the cache read with friendDao.getAll() and the immediate rendering of the list. The second, smaller bump represents the synchronization moment when Retrofit fetches the fresh data and insertAll() updates the cache. Between these two bumps, the line drops smoothly, indicating that the garbage collector had minimal and manageable workload, completely different from the sharp drop seen previously. File Mappings, Shared, and Swapped-Out remain completely flat, just as before, confirming that the optimization did not affect any other memory areas.
+
+
 ### Scenario 2: Registering a grade and viewing the updated average
 The user enters a subject, adds a grade with its value and percentage, and waits to see the recalculated weighted average on the screen. The time between confirming the grade and when the new average appears is measured.
 
