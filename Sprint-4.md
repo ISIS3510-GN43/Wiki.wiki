@@ -16,7 +16,7 @@ The user opens the friends section for the first time. The app makes an API call
 
 <img width="1661" height="87" alt="image" src="https://github.com/user-attachments/assets/42f1d286-8ec0-4ed6-bce4-234908c6de23" />
 
-<img width="1657" height="568" alt="image" src="https://github.com/user-attachments/assets/248c0d11-1a27-4b01-9d50-ece388492cc8" />
+<img width="1663" height="705" alt="image" src="https://github.com/user-attachments/assets/04eae095-bc0e-4180-b5fe-3dbfa489cbf6" />
 
 
 As we can see in the CPU graph above, a fairly sharp peak is reached around the 5-second mark and remains elevated for approximately another 5 seconds. This is due to the moment the user enters the friends section, as the application calls the API, blocking the thread while waiting for the server's response. Furthermore, when the response arrives, the app immediately parses the entire list, converting each element into a User object. This involves reading and casting each field for each user one by one. Even before this parsing is complete, the cache is updated with resource-intensive operations. Finally, when all of this finishes, as we can see in the graph, CPU usage stabilizes.
