@@ -51,6 +51,12 @@ Regarding the CPU cores, all show activity around the 7-second mark, since in th
 
 #### CPU Performance after optimization
 
+<img width="1219" height="680" alt="image" src="https://github.com/user-attachments/assets/937e0c76-4dcc-4f63-bd0a-43ed963a00c7" />
+
+As we can see in the graph above, it maintains the same baseline, and the peak around the 7-second mark is still there, but visually it appears slightly narrower and less sustained than before, reflecting that incremental computation finishes faster than iterating through the entire list.
+
+Now, regarding the CPU cores, CPU 3 shows the most noticeable difference, as its activity after the 5-second mark is less dense because the garbage collector has fewer temporary objects to clean up since it doesn't recalculate the entire list. The other cores maintain very similar behavior since many threads are still being accessed simultaneously. The optimization doesn't eliminate the peak or radically transform the graph because the heaviest operations are the communication with the Firestore, which remains the same. However, the critical moment is reduced, and the workload on the garbage collector is eased.
+
 ### Scenario 3: Opening the weekly schedule
 The user opens the main schedule view upon launching the app. The time from when the app opens until the class blocks for the week are fully rendered is measured.
 ## 2.2 Flutter
