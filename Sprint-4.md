@@ -12,7 +12,7 @@ We defined three scenarios (one for each participant in the subgroup) to impleme
 ### Scenario 1: Loading the friends list
 The user opens the friends section for the first time. The app makes an API call, parses the user list, and renders it on the screen. The time from when the user taps the button until the list appears visible is measured.
 
-###Scenario 2: Registering a grade and viewing the updated average
+### Scenario 2: Registering a grade and viewing the updated average
 The user enters a subject, adds a grade with its value and percentage, and waits to see the recalculated weighted average on the screen. The time between confirming the grade and when the new average appears is measured.
 
 ### Scenario 3: Opening the weekly schedule
