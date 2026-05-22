@@ -59,6 +59,21 @@ Now, regarding the CPU cores, CPU 3 shows the most noticeable difference, as its
 
 ### Scenario 3: Opening the weekly schedule
 The user opens the main schedule view upon launching the app. The time from when the app opens until the class blocks for the week are fully rendered is measured.
+
+#### Micro-optimization strategie
+
+#### CPU Performance before optimization
+
+<img width="1215" height="682" alt="image" src="https://github.com/user-attachments/assets/03007ab5-438b-4042-91bc-49b2dc5cf3d6" />
+
+We can see that the top graph shows the largest and most sustained peak of all the scenarios. This peak begins to rise around the 3-second mark and remains high and wide until around the 7-second mark. This perfectly reflects that the app is waiting for a response from the server, parsing the entire Schedule with its Subjects, each Subject with its Grades and Days, and rendering all the class blocks simultaneously before displaying anything to the user.
+
+Regarding the cores, we can see that CPU 0, CPU 1, and CPU 2 show dense, continuous blocks of color within the same time window, indicating that these cores were working at maximum capacity throughout that interval. This is the most intense pattern seen in the three scenarios.
+
+CPU 4 also shows a dense, colorful block in the same interval, reflecting the main process occupied during the full load.
+
+Finally, the remaining cores maintain scattered activity, representing normal background noise.
+
 ## 2.2 Flutter
 
 # 3. Implemented views during this Sprint
