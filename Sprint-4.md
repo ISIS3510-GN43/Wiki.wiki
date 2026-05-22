@@ -82,8 +82,11 @@ Now, regarding the CPU cores, CPU 3 shows the most noticeable difference, as its
 
 In the following image, we can see that Total shows a sharp, narrow spike that rises above 128 MB at the exact moment the user confirms the note, and then drops rapidly. This spike is narrower and less sustained than the one in scenario 1, which makes sense because scenario 2 is a more immediate and faster operation than loading an entire list of users. Allocated rises above 32 MB, forming a peak similar to that of scenario 1 but narrower, and then drops sharply. This drop represents the garbage collector simultaneously cleaning up the temporary objects it created. File Mappings, Shared, and Swapped-Out remain completely flat, confirming that the memory impact is exclusive to the moment of note confirmation.
 
+#### RAM Performance after optimization
 
+<img width="1604" height="302" alt="image" src="https://github.com/user-attachments/assets/4bd3482c-080f-439c-887c-c0666032ba41" />
 
+In the following image, we can see that Total remains completely flat at 128 MB with no visible spikes throughout the entire trace. This reflects that the app no ​​longer accumulates massive temporary objects when confirming a note because the incremental calculation operates only on the new note without creating intermediate variables for the entire list. Allocated shows only a very slight, almost imperceptible ripple, barely exceeding 32 MB, and immediately returning to the baseline without any abrupt drop in the garbage collector. This small ripple corresponds only to the objects that are inevitably created from the new grade object. File Mappings, Shared, and Swapped-Out remain completely flat, just as in all the previous scenarios.
 
 ### Scenario 3: Opening the weekly schedule
 The user opens the main schedule view upon launching the app. The time from when the app opens until the class blocks for the week are fully rendered is measured.
