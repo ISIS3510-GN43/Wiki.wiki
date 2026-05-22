@@ -113,6 +113,18 @@ We can see that in the graph above, instead of the wide, sustained 4-second peak
 
 Regarding the cores, we can observe that CPU 0 shows a small block at the 3-second mark and then scattered activity, which means that the main thread quickly finished its work by reading the cache. CPUs 1 and 2 show small, thin blocks, which confirms that parsing is no longer done all at once, but rather the app first displays the cache and then updates. CPUs 3 and 4 show little activity, which means that the threads and the garbage collector are working normally. Finally, the other cores show the second moment around the 6-second mark, which corresponds to synchronization with the server; however, they show less intense activity than before the optimization.
 
+#### RAM Performance before optimization
+
+<img width="1594" height="321" alt="image" src="https://github.com/user-attachments/assets/4346dbec-8962-45e8-8630-2855b3a89a5b" />
+
+In the following image, we can see that Total exhibits the most characteristic behavior of this scenario: a sustained rise that remains above 128 MB for an extended period before dropping, forming a wide plateau instead of the narrow peak of scenario 2. This sustained plateau reflects the app keeping the entire nested object structure in memory for several seconds while it finishes parsing and rendering, unable to release anything until the entire process is complete.
+Allocated shows the highest and most sustained peak of the three scenarios, clearly exceeding 32 MB and remaining elevated throughout the loading interval. This is because all objects in the entire structure of the semester are being simultaneously built on the heap before any content is displayed to the user. The subsequent drop is sharp and represents the garbage collector cleaning up all the temporary objects from the cascading parsing process once rendering is finished.
+
+File Mappings shows a slight increase during the loading interval, which makes sense because when the app is first opened, it accesses more system files to initialize Firebase, Room, and Retrofit simultaneously.
+Shared and Swapped-Out remain stable with no changes, confirming that the impact is solely due to the scheduled loading operation.
+
+#### RAM Performance after optimization
+
 ## 2.2 Flutter
 
 # 3. Implemented views during this Sprint
