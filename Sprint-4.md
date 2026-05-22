@@ -38,7 +38,7 @@ Now, regarding the cores, we can see that CPU 0 shows isolated and very thin pea
 
 #### RAM Performance before optimization
 
-<img width="1589" height="301" alt="image" src="https://github.com/user-attachments/assets/a3fac0bf-2ad1-485d-bd49-dc3b8ac42a87" />
+<img width="1606" height="304" alt="image" src="https://github.com/user-attachments/assets/bfaabd6b-1893-49f8-90e7-cf4d3339669c" />
 
 
 In the image above, the Process Memory RSS graph shows a clearly distinguishable three-phase behavior that directly corresponds to the operations performed by FriendsRepository.getFriends().
