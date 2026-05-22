@@ -12,6 +12,13 @@ We defined three scenarios (one for each participant in the subgroup) to impleme
 ### Scenario 1: Loading the friends list
 The user opens the friends section for the first time. The app makes an API call, parses the user list, and renders it on the screen. The time from when the user taps the button until the list appears visible is measured.
 
+#### CPU Performance before optimization
+<img width="1222" height="678" alt="image" src="https://github.com/user-attachments/assets/8f0b5d10-61fb-4ff2-82db-0562b102f5cd" />
+
+As we can see in the CPU graph above, a fairly sharp peak is reached around the 5-second mark and remains elevated for approximately another 5 seconds. This is due to the moment the user enters the friends section, as the application calls the API, blocking the thread while waiting for the server's response. Furthermore, when the response arrives, the app immediately parses the entire list, converting each element into a User object. This involves reading and casting each field for each user one by one. Even before this parsing is complete, the cache is updated with resource-intensive operations. Finally, when all of this finishes, as we can see in the graph, CPU usage stabilizes.
+
+Now, regarding the cores, cores CP0 and CPU1 show dense, continuous blocks of orange activity during these loading seconds. CPU4 also shows a dense block with the main thread occupied during this process. The other cores continue to show scattered and low activity.
+
 ### Scenario 2: Registering a grade and viewing the updated average
 The user enters a subject, adds a grade with its value and percentage, and waits to see the recalculated weighted average on the screen. The time between confirming the grade and when the new average appears is measured.
 
