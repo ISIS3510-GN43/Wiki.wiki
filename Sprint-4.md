@@ -44,9 +44,10 @@ Now, regarding the cores, we can see that CPU 0 shows isolated and very thin pea
 In the image above, the Process Memory RSS graph shows a clearly distinguishable three-phase behavior that directly corresponds to the operations performed by FriendsRepository.getFriends().
 
 Initially, the Total and Allocated lines remain stable at their base values ​​of 128 MB and 32 MB, respectively, during the initial interval. This represents the app's normal state before the user taps the friends button. File Mappings, Shared, and Swapped-Out remain completely flat throughout the trace, confirming that the memory impact is exclusive to the friends loading operation.
+
 Then, Total rises significantly above 128 MB, and Allocated exceeds 32 MB, forming that characteristic steep peak. This is the most critical moment of the scenario and occurs because the code simultaneously has three representations of the same data in memory: the raw JSON response, the User objects being built one by one with all their fields, and the previous list that still exists in the cache.
 
-Once deleteAll() and insertAll() finish executing in Room, all temporary objects from the parsing process are left without active references. The garbage collector detects and cleans them up at once, generating the sharp and characteristic drop seen in Total and Allocated as they return to their base values.
+Once deleteAll() and insertAll() finish executing in the cache, all temporary objects from the parsing process are left without active references. The garbage collector detects and cleans them up at once, generating the sharp and characteristic drop seen in Total and Allocated as they return to their base values.
 
 #### RAM Performance after optimization
 
