@@ -12,6 +12,8 @@ We defined three scenarios (one for each participant in the subgroup) to impleme
 ### Scenario 1: Loading the friends list
 The user opens the friends section for the first time. The app makes an API call, parses the user list, and renders it on the screen. The time from when the user taps the button until the list appears visible is measured.
 
+#### Micro-optimization strategie
+
 #### CPU Performance before optimization
 
 <img width="1656" height="87" alt="image" src="https://github.com/user-attachments/assets/92c636b8-8bfa-43fc-9280-27cf925315a2" />
@@ -23,8 +25,31 @@ As we can see in the CPU graph above, a fairly sharp peak is reached around the 
 
 Now, regarding the cores, cores CP0 and CPU1 show dense, continuous blocks of orange activity during these loading seconds. CPU4 also shows a dense block with the main thread occupied during this process. The other cores continue to show scattered and low activity.
 
+#### CPU Performance after optimization
+
+<img width="1218" height="60" alt="image" src="https://github.com/user-attachments/assets/3e9aca20-678b-43ab-a932-b3aec8bbbb64" />
+
+<img width="1218" height="518" alt="image" src="https://github.com/user-attachments/assets/f126a5f2-02b0-4103-901d-62b6c7af8ca3" />
+
+After optimization, we can see that the peak in the graph above was reduced in both size and duration. This peak begins to rise around the 6-second mark and stabilizes at the 8-second mark. This reflects that the app no ​​longer waits for a server response to display content, but loads directly from the database. The peak corresponds solely to the API synchronization that occurs when the UI is already visible to the user.
+
+Now, regarding the cores, we can see that CPU 0 shows isolated and very thin peaks, exactly like the peak in the graph above, indicating that there were no blocking events on the main thread. CPU 1 still shows a small block corresponding to synchronization, and CPU 4 no longer shows a large block but rather very small blocks, indicating that the main thread was not occupied for an extended period.
+
+
+
 ### Scenario 2: Registering a grade and viewing the updated average
 The user enters a subject, adds a grade with its value and percentage, and waits to see the recalculated weighted average on the screen. The time between confirming the grade and when the new average appears is measured.
+
+#### Micro-optimization strategie
+
+#### CPU Performance before optimization
+
+<img width="1218" height="682" alt="image" src="https://github.com/user-attachments/assets/22f052b8-d493-4f9b-b098-f6ed656f1851" />
+
+As we can see in the graph above, this value is moderately high throughout the trace, reflecting normal app activity with Firebase and Retrofit running in the background. There is a clearly visible peak around the 7.000-second mark, which is the key moment in the scenario when the user confirms the grade and the app triggers all the chained operations at once. After the peak, the line drops but doesn't return completely to zero, indicating that Firebase Analytics and Firestore continue processing the `grade_added` event in the background after the UI has already displayed the result.
+Regarding the CPU cores, all show activity around the 7-second mark, since in this scenario the Firestore, cache, and connectivity threads are all triggered simultaneously.
+
+#### CPU Performance after optimization
 
 ### Scenario 3: Opening the weekly schedule
 The user opens the main schedule view upon launching the app. The time from when the app opens until the class blocks for the week are fully rendered is measured.
