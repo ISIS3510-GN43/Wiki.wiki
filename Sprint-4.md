@@ -13,7 +13,11 @@ We defined three scenarios (one for each participant in the subgroup) to impleme
 The user opens the friends section for the first time. The app makes an API call, parses the user list, and renders it on the screen. The time from when the user taps the button until the list appears visible is measured.
 
 #### CPU Performance before optimization
-<img width="1222" height="678" alt="image" src="https://github.com/user-attachments/assets/8f0b5d10-61fb-4ff2-82db-0562b102f5cd" />
+
+<img width="1661" height="87" alt="image" src="https://github.com/user-attachments/assets/42f1d286-8ec0-4ed6-bce4-234908c6de23" />
+
+<img width="1657" height="568" alt="image" src="https://github.com/user-attachments/assets/248c0d11-1a27-4b01-9d50-ece388492cc8" />
+
 
 As we can see in the CPU graph above, a fairly sharp peak is reached around the 5-second mark and remains elevated for approximately another 5 seconds. This is due to the moment the user enters the friends section, as the application calls the API, blocking the thread while waiting for the server's response. Furthermore, when the response arrives, the app immediately parses the entire list, converting each element into a User object. This involves reading and casting each field for each user one by one. Even before this parsing is complete, the cache is updated with resource-intensive operations. Finally, when all of this finishes, as we can see in the graph, CPU usage stabilizes.
 
