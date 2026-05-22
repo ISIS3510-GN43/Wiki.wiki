@@ -46,7 +46,7 @@ The user enters a subject, adds a grade with its value and percentage, and waits
 
 <img width="1218" height="682" alt="image" src="https://github.com/user-attachments/assets/22f052b8-d493-4f9b-b098-f6ed656f1851" />
 
-As we can see in the graph above, this value is moderately high throughout the trace, reflecting normal app activity with Firebase and Retrofit running in the background. There is a clearly visible peak around the 7.000-second mark, which is the key moment in the scenario when the user confirms the grade and the app triggers all the chained operations at once. After the peak, the line drops but doesn't return completely to zero, indicating that Firebase Analytics and Firestore continue processing the `grade_added` event in the background after the UI has already displayed the result.
+As we can see in the graph above, this value is moderately high throughout the trace, reflecting normal app activity with Firebase and Retrofit running in the background. There is a clearly visible peak around the 7-second mark, which is the key moment in the scenario when the user confirms the grade and the app triggers all the chained operations at once. After the peak, the line drops but doesn't return completely to zero, indicating that Firebase Analytics and Firestore continue processing the `grade_added` event in the background after the UI has already displayed the result.
 Regarding the CPU cores, all show activity around the 7-second mark, since in this scenario the Firestore, cache, and connectivity threads are all triggered simultaneously.
 
 #### CPU Performance after optimization
