@@ -125,6 +125,10 @@ Shared and Swapped-Out remain stable with no changes, confirming that the impact
 
 #### RAM Performance after optimization
 
+<img width="1610" height="330" alt="image" src="https://github.com/user-attachments/assets/3f72ea6c-fa0f-4dbf-bf78-5a4c457f5fb7" />
+
+In the following image, we can see that Total shows an initial bump around the first third of the trace, corresponding to loading from the local cache, and a second, smaller bump separated by a lull, corresponding to background synchronization with the server. Both bumps are noticeably lower than the sustained plateau in the previous image, and between them, the line returns almost to its baseline value, confirming that the UI was already visible to the user during that lull. Allocated replicates the same pattern of two smooth ripples, both below 32 MB and without any abrupt drops in the garbage collector. The first bump is higher than the second because the cache read from Room constructs the Schedule, Subject, Grade, and Day objects once, while the second bump, from synchronization, only updates the objects that changed. The absence of abrupt drops confirms that the garbage collector never had to perform an aggressive pass because the pressure on the heap was never high enough. File Mappings remains stable and flat throughout the trace, unlike the previous image where it showed a slight rise. This confirms that when loading from cache, the app doesn't need to access as many system files simultaneously. Shared and Swapped-Out remain completely flat, just as in all scenarios.
+
 ## 2.2 Flutter
 
 # 3. Implemented views during this Sprint
