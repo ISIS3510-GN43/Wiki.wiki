@@ -74,6 +74,14 @@ CPU 4 also shows a dense, colorful block in the same interval, reflecting the ma
 
 Finally, the remaining cores maintain scattered activity, representing normal background noise.
 
+#### CPU Performance after optimization
+
+<img width="957" height="564" alt="image" src="https://github.com/user-attachments/assets/c8d9e220-3dd6-464d-a13c-8ce70bb0f817" />
+
+We can see that in the graph above, instead of the wide, sustained 4-second peak from before, there is now a first narrow, sharp peak around the 3-second mark, corresponding to the instant loading from the local cache, and a second, smaller bump around the 6-second mark, corresponding to the background synchronization with the server. Between these two peaks, the line almost returns to the dark base, confirming that the UI was already visible to the user long before the synchronization occurred.
+
+Regarding the cores, we can observe that CPU 0 shows a small block at the 3-second mark and then scattered activity, which means that the main thread quickly finished its work by reading the cache. CPUs 1 and 2 show small, thin blocks, which confirms that parsing is no longer done all at once, but rather the app first displays the cache and then updates. CPUs 3 and 4 show little activity, which means that the threads and the garbage collector are working normally. Finally, the other cores show the second moment around the 6-second mark, which corresponds to synchronization with the server; however, they show less intense activity than before the optimization.
+
 ## 2.2 Flutter
 
 # 3. Implemented views during this Sprint
