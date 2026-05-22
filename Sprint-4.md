@@ -14,7 +14,7 @@ The user opens the friends section for the first time. The app makes an API call
 
 #### CPU Performance before optimization
 
-<img width="1661" height="87" alt="image" src="https://github.com/user-attachments/assets/42f1d286-8ec0-4ed6-bce4-234908c6de23" />
+<img width="1656" height="87" alt="image" src="https://github.com/user-attachments/assets/92c636b8-8bfa-43fc-9280-27cf925315a2" />
 
 <img width="1663" height="705" alt="image" src="https://github.com/user-attachments/assets/04eae095-bc0e-4180-b5fe-3dbfa489cbf6" />
 
