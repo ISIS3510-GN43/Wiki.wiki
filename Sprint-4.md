@@ -263,30 +263,250 @@ The optimized behavior is more appropriate for a screen that users open frequent
 ## 2.2 Flutter
 ### Flutter micro-optimization 
 
-For Sprint 4, the Flutter app added a new Subject Detail view connected to the user's own schedule. Instead of calculating detailed weekly-load information for every subject while rendering the calendar grid, the app computes the selected subject's weekly load only when the user taps a subject block and opens the detail screen.
+We defined four optimization scenarios for the Flutter app. These scenarios were selected because they are directly related to the core screens of the app: the calendar view, the match schedule feature, and the friends list. The measurements were taken with Android Studio Profiler, comparing CPU and RAM behavior before and after each micro-optimization.
 
-This avoids adding extra computation to the main schedule rendering path. The calendar view remains focused on rendering schedule blocks, while `SubjectDetailScreen` performs the specific calculation only for the selected `Materia`.
+The Flutter app follows the MVVM structure defined in previous sprints. The optimized flows involve the UI layer built with Flutter widgets, ViewModels using `ChangeNotifier`, and repositories that isolate data access.
 
-**Optimized flow**
+### Measurement protocol
 
-User opens schedule  
-→ CalendarView renders subject blocks  
-→ User taps one subject  
-→ SubjectDetailScreen receives the selected `Materia`  
-→ Weekly hours are calculated only for that subject  
-→ The detail view displays sessions, classrooms, time intervals, and weekly load
-
-**Relevant files**
-
-| File | Responsibility |
+| Element | Description |
 |---|---|
-| `calendar_view.dart` | Displays the schedule grid and allows navigation to subject detail from the user's own schedule |
-| `subject_detail_screen.dart` | Displays detailed subject information and computes weekly class load |
-| `friend_detail_screen.dart` | Disables subject-detail navigation for friend and match schedules |
+| Tool | Android Studio Profiler |
+| Metrics | CPU activity, CPU core usage, Process Memory RSS, Total memory, Allocated memory, File Mappings, Shared memory, Swapped-Out memory |
+| Comparison method | Each scenario was executed before and after the code-level optimization |
+| Main goal | Reduce redundant computation per frame, reduce temporary object allocation, and keep the main thread free for rendering |
+| Optimized layers | ViewModel, widget build methods, and data transformation logic |
+| Relevant architecture decisions | MVVM, ChangeNotifier, AnimatedBuilder, local caching, and Isolate for background parsing |
 
-**Justification**
+---
 
-This micro-optimization keeps the calendar rendering lightweight. The app does not compute detailed academic-load information for all subjects during the first schedule render. Instead, the calculation is performed on demand, only for the subject selected by the user. This reduces unnecessary computation and keeps the schedule screen responsive.
+## Scenario 1: Parsing color strings inside the calendar widget
+
+The user opens the Schedule screen. The calendar view renders a grid of class blocks for the active week. Each block requires a background color derived from a hex string stored in the Materia entity. The color conversion ran every time the widget rebuilt.
+
+### Micro-optimization strategy
+
+The original behavior parsed the color string inside the calendar build method on every frame rebuild. Every time the ViewModel notified a state change, the app called string replacement and integer parsing to construct a Color object for every materia in the schedule. With a typical schedule of 5 to 8 subjects spread across multiple days, this meant 10 to 20 color-parsing operations per rebuild.
+
+The optimization was to compute the color once per Materia instance by adding a cached getter to the Materia entity. The getter converts the hex string to a Color object and stores the result so subsequent calls return the already-computed value. The build method then reads the cached color without performing any string manipulation.
+
+Relevant classes:
+
+| Class/file | Responsibility |
+|---|---|
+| `calendar_view.dart` | Renders the weekly schedule grid and triggers color lookups on every rebuild |
+| `materia.dart` | Defines the Materia entity; receives the new cached color getter |
+| `home_schedule_viewmodel.dart` | Calls `notifyListeners()` after loading the schedule, triggering rebuilds |
+
+The optimized flow is:
+
+```
+User opens Schedule screen
+→ HomeScheduleViewModel loads schedule and calls notifyListeners()
+→ AnimatedBuilder triggers CalendarView rebuild
+→ Build method iterates over materias
+→ materia.displayColor is read (already computed, no string parsing)
+→ Widget tree is built with zero Color allocation per frame
+```
+
+### Justification
+
+Color values for each materia never change during a session, so there is no reason to recompute them on every frame. Moving the conversion to a lazy getter ensures the work happens exactly once per materia instance and is then reused across all subsequent rebuilds. This keeps the calendar build method focused purely on layout work.
+
+### CPU Performance before optimization
+<img width="2774" height="1536" alt="Scenario 2 before CPU" src="https://github.com/user-attachments/assets/161631a6-bfb6-4599-8430-cba21d4af617" />
+
+Before optimization, the CPU trace showed a periodic burst pattern on CPU 0 each time the calendar view was rebuilt. These regular bursts correspond to the repeated string-parsing and object-construction calls inside the build method. Each rebuild triggered the full color-parsing loop for every materia in the active schedule, generating a visible and rhythmic CPU spike pattern across the timeline.
+
+### CPU Performance after optimization
+<img width="2774" height="1536" alt="Scenario 2 after CPU" src="https://github.com/user-attachments/assets/62e07b55-856a-4741-bfbc-64e7811fa1bd" />
+
+
+After optimization, the periodic burst pattern disappears. CPU 0 shows a single brief burst at the initial load when getters are evaluated for the first time, followed by nearly silent activity for the rest of the timeline. The main thread no longer performs string manipulation during widget rebuilds, which reduces CPU pressure on every subsequent notification.
+
+### RAM Performance before optimization
+<img width="4564" height="896" alt="Scenario 2 before RAM" src="https://github.com/user-attachments/assets/6e5cf874-61bd-4817-834d-8d343968c95b" />
+
+Before optimization, the Allocated memory graph showed a sawtooth pattern: a series of small repeated bumps at regular intervals, each corresponding to a rebuild cycle that created new temporary String and Color objects. These objects were immediately discarded after rendering, producing visible allocation and garbage-collection cycles during normal calendar use.
+
+### RAM Performance after optimization
+<img width="4564" height="896" alt="Scenario 2 after RAM" src="https://github.com/user-attachments/assets/5ebfed52-559f-4109-b20d-17947077729c" />
+
+After optimization, the sawtooth pattern is replaced by a single small bump at load time and a flat line afterwards. The Color objects are created once and retained by the getter. Subsequent rebuilds produce no measurable allocation increase, and the garbage collector is not triggered during normal calendar rendering.
+
+---
+
+## Scenario 2: Recomputing the grid end hour on every frame
+
+The user opens the Schedule screen and the calendar grid renders. The grid must determine how many hour rows to draw based on the latest class end time in the schedule. In the original implementation, this upper bound was recalculated by iterating over all materias on every call to the grid builder.
+
+### Micro-optimization strategy
+
+The original behavior computed the maximum end hour inside the grid build method using a nested loop that iterated over every materia and every one of its end-time entries. This loop ran on every rebuild triggered by AnimatedBuilder, even when the schedule data had not changed at all.
+
+The optimization was to compute the end hour once when the schedule is loaded inside the ViewModel and expose it as a cached property. The grid builder then reads the precomputed value directly, eliminating the nested loop from the render path entirely.
+
+Relevant classes:
+
+| Class/file | Responsibility |
+|---|---|
+| `calendar_view.dart` | Renders the hour grid and previously recomputed the end hour on every rebuild |
+| `home_schedule_viewmodel.dart` | Loads the active schedule; receives the new precomputed end-hour property |
+
+The optimized flow is:
+
+```
+HomeScheduleViewModel loads schedule
+→ dynamicEndHour is computed once from all materias
+→ notifyListeners() is called
+→ AnimatedBuilder triggers CalendarView rebuild
+→ Grid builder reads precomputed dynamicEndHour directly
+→ Grid renders the correct number of hour rows
+```
+
+### Justification
+
+The grid end hour depends only on the schedule data, which does not change between rebuilds. Computing it inside the render method tied an O(n×m) loop to the frame rate of the UI. Moving this calculation to the ViewModel ensures it runs once per schedule load and is then available as a simple property read during rendering.
+
+### CPU Performance before optimization
+<img width="2774" height="1536" alt="Scenario 3 before CPU" src="https://github.com/user-attachments/assets/fd78fc78-40b1-4d55-a7ee-0c3a42db04ba" />
+
+Before optimization, the CPU trace showed repeated bursts on CPU 0 aligned with every rebuild of the calendar view. The nested loop over all materias and their end-hour arrays generated sustained CPU activity each time the AnimatedBuilder fired. The pattern was clearly periodic, reflecting the rebuild frequency driven by ViewModel notifications.
+
+### CPU Performance after optimization
+<img width="2774" height="1536" alt="Scenario 3 after CPU" src="https://github.com/user-attachments/assets/3878b4c6-a7d0-47fc-b1db-f4f38c1fc2db" />
+
+After optimization, the CPU trace shows a single brief burst at the moment the schedule loads, followed by minimal activity. The grid now reads the precomputed value on each rebuild without entering any loop. Subsequent notifications produce significantly shorter and less dense CPU bursts on the main thread.
+
+### RAM Performance before optimization
+<img width="4564" height="896" alt="Scenario 3 before RAM" src="https://github.com/user-attachments/assets/471156bf-7e6e-4dee-a64a-ed95feaa53dd" />
+
+Before optimization, Allocated memory showed small periodic bumps corresponding to the temporary loop variables and intermediate integer values created inside the grid builder on each rebuild. The sawtooth pattern was consistent with the rebuild frequency of the AnimatedBuilder.
+
+### RAM Performance after optimization
+<img width="4564" height="896" alt="Scenario 3 after RAM" src="https://github.com/user-attachments/assets/08441afe-4d75-4d0f-b1f9-5a86fa9336df" />
+
+After optimization, memory shows a single small bump at load time and a flat, stable line throughout normal interaction. No repeated temporary allocations occur during rendering because the loop no longer runs inside the build method.
+
+---
+
+## Scenario 3: Allocating slot candidate objects inside the match schedule loop
+
+The user opens a friend's detail screen and navigates to the match schedule view, which calculates the next common free time window between the user and the selected friend. The original implementation instantiated a helper object for each candidate time slot evaluated during the search.
+
+### Micro-optimization strategy
+
+The original behavior created a SlotCandidate object inside the evaluation loop, allocating a new instance on the heap for every time slot checked across both schedules. In a typical schedule with 5 to 8 subjects spread across multiple days, this loop could evaluate dozens of candidate slots, producing a burst of short-lived objects on the heap immediately after the network response arrived.
+
+The optimization was to replace the SlotCandidate class with primitive local variables declared outside the loop. The same logical state — candidate start time, end time, and day — is tracked using integer and Dia variables that are reassigned on each iteration without any heap allocation.
+
+Relevant classes:
+
+| Class/file | Responsibility |
+|---|---|
+| `match_schedule_viewmodel.dart` | Computes the next common free slot after receiving both schedules from the network |
+| `match_repository.dart` | Fetches the match schedule data from the backend |
+
+The optimized flow is:
+
+```
+User opens match schedule view
+→ MatchScheduleViewModel requests both schedules
+→ Network response arrives
+→ Common slot search loop runs with primitive variables only
+→ Best slot is identified and exposed to the UI
+→ MatchScheduleScreen renders the result
+```
+
+### Justification
+
+The SlotCandidate objects were created and discarded within a single execution of the search loop. They were never stored, shared, or used outside the loop body. Replacing them with reassignable primitive variables removes all heap pressure from this path. The logic is equivalent but the Dart garbage collector is never involved, which reduces the post-network-response memory spike to the minimum necessary.
+
+### CPU Performance before optimization
+<img width="2774" height="1536" alt="Scenario 4 before CPU" src="https://github.com/user-attachments/assets/84a045ad-a68d-4c77-96b5-38a8c81db1fb" />
+
+Before optimization, the CPU trace showed an idle period while waiting for the network response, followed by a dense and concentrated burst on CPU 0 and CPU 1 once the response arrived. This burst corresponds to the object-allocation loop evaluating all slot candidates. The compute phase was noticeably longer than necessary, indicating that object construction added significant overhead on top of the actual comparison logic.
+
+### CPU Performance after optimization
+<img width="2774" height="1536" alt="Scenario 4 after CPU" src="https://github.com/user-attachments/assets/9d137899-69e3-4c1d-a5e6-e7e0f485ad32" />
+
+After optimization, the same idle period is present during the network wait. The burst after the response is still visible but substantially shorter and less dense. The compute phase now consists only of primitive comparisons and variable reassignment, which completes significantly faster than the previous object-creation loop.
+
+### RAM Performance before optimization
+<img width="2282" height="448" alt="Scenario 4 before RAM" src="https://github.com/user-attachments/assets/cd4a459a-1ed9-4558-a4a5-524d6be8cbab" />
+
+Before optimization, the memory graph was flat during the network wait and then showed a sharp spike in both Total and Allocated memory immediately after the response arrived. This spike was followed by an abrupt drop when the garbage collector reclaimed all the discarded SlotCandidate instances. The pattern was a clear allocation burst followed by a GC cliff.
+
+### RAM Performance after optimization
+<img width="4564" height="896" alt="Scenario 4 after RAM" src="https://github.com/user-attachments/assets/bfb19cf3-1ae8-4f04-95dd-b8aceabde22c" />
+
+After optimization, the memory graph remains flat during the network wait and shows only a small smooth increase after the response arrives. The GC cliff pattern disappears because no temporary objects are created. The small residual bump corresponds only to the result state being stored in the ViewModel, which is expected and unavoidable.
+
+---
+
+## Scenario 4: Allocating decoration objects inside the friend card widget
+
+The user opens the Friends screen. The app renders a scrollable list of friend cards, each showing the friend's avatar, username, and availability badge. Every time FriendsViewModel calls notifyListeners — at load start, load end, and on pull-to-refresh — the AnimatedBuilder triggers a full rebuild of every friend card in the list.
+
+### Micro-optimization strategy
+
+The original implementation declared the card decoration, shadow, and semi-transparent colors inside the widget build method. This meant Flutter allocated a new BoxDecoration object, a new BoxShadow object, and multiple Color objects for every card on every rebuild. With 15 to 20 friends in the list and 3 notification calls per load cycle, this produced over 180 short-lived objects per navigation to the Friends screen.
+
+The optimization was to promote these values to static constant declarations at the class level. Flutter creates each object exactly once for the entire app lifetime and reuses the same reference on every rebuild.
+
+Relevant classes:
+
+| Class/file | Responsibility |
+|---|---|
+| `friends_screen.dart` | Contains the friend card widget that is rebuilt for each friend in the list |
+| `friends_viewmodel.dart` | Calls `notifyListeners()` on every load and refresh, triggering card rebuilds |
+
+The optimized flow is:
+
+```
+notifyListeners() fires
+→ AnimatedBuilder triggers FriendsScreen rebuild
+→ ListView calls the item builder for each friend
+→ Friend card build method runs
+→ Static decoration and color references are read directly from memory
+→ Flutter diffs the widget tree and updates only changed nodes
+→ List renders with zero BoxDecoration or Color heap allocation
+```
+
+### Justification
+
+The card decoration and avatar background color are purely static values. They do not depend on any instance state and never change between rebuilds or between cards. There is no reason for these objects to be recreated on every frame. Promoting them to static ensures that the Dart garbage collector is never involved in the normal rendering path of the Friends list. Since this screen is one of the most frequently visited in the app, reducing allocation pressure here improves long-term responsiveness.
+
+### CPU Performance before optimization
+<img width="1387" height="768" alt="Scenario 5 before CPU" src="https://github.com/user-attachments/assets/eac4b0f6-e871-42a3-9ab4-0f4d70589f17" />
+
+Before optimization, the CPU trace showed small but repeated bursts on CPU 0 aligned with each notifyListeners call. These bursts correspond to the full widget rebuild where every friend card executed its build method including BoxDecoration and Color construction. With 15 to 20 cards in the list, each notification generated a visible cluster of work on the main thread.
+
+### CPU Performance after optimization
+<img width="2774" height="1536" alt="Scenario 5 after CPU" src="https://github.com/user-attachments/assets/2f8457b4-464f-424b-b5bd-541681e22017" />
+
+After optimization, the CPU bursts at each notification are visibly shorter and less dense. The main thread no longer spends time constructing decoration objects per card and instead reads static references directly. The periodic pattern is still present because rebuilds still occur, but the per-card work is reduced to widget diffing only.
+
+### RAM Performance before optimization
+<img width="4564" height="896" alt="Scenario 5 before RAM" src="https://github.com/user-attachments/assets/c181dbce-1d1d-4db2-86bc-cafe54921ac8" />
+
+Before optimization, Allocated memory showed a sawtooth pattern with three small bumps corresponding to the three notification calls during a single load cycle. Each bump represents the heap filling with short-lived decoration and color objects across all cards, followed by a small drop as the garbage collector reclaimed them.
+
+### RAM Performance after optimization
+<img width="4564" height="896" alt="Scenario 5 after RAM" src="https://github.com/user-attachments/assets/82e8ef10-fef7-4d91-a82d-9e1bcdf1cb4d" />
+
+After optimization, the sawtooth pattern disappears. Allocated memory shows only a small bump at the initial load when static fields are initialized once and remains flat for all subsequent notifications. The garbage collector is not triggered during normal list rendering.
+
+---
+
+## Flutter comparative summary
+
+| Scenario | Main problem before optimization | Implemented micro-optimization | Evidence after optimization | Main impact |
+|---|---|---|---|---|
+| Color string parsing in the calendar | String parsing and Color construction called for every materia on every widget rebuild | Lazy cached getter in Materia entity; color computed once per instance | Periodic CPU burst pattern eliminated; sawtooth RAM pattern replaced by flat line | Zero string manipulation during calendar frame rendering |
+| End hour loop inside the grid builder | Nested loop over all materias ran inside the render method on every rebuild | Loop moved to HomeScheduleViewModel and exposed as a precomputed property | Single initial CPU burst instead of periodic pattern; flat RAM after load | Grid render path reduced to a single property read |
+| SlotCandidate object allocation in match loop | New object allocated per evaluated time slot after every network response | Replaced class with primitive local variables reassigned in place | Shorter post-network CPU burst; GC cliff pattern eliminated from RAM graph | No heap allocation during the common-slot search loop |
+| Decoration objects inside the friend card build method | New BoxDecoration, BoxShadow, and Color objects created for every card on every notification | Promoted to static constant declarations at class level; created once per app lifetime | Shorter CPU bursts per notification; sawtooth RAM pattern replaced by flat line | Zero decoration allocation during Friends list rendering |
 
 
 ---
