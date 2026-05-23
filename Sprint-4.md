@@ -261,6 +261,33 @@ The optimized behavior is more appropriate for a screen that users open frequent
 ---
 
 ## 2.2 Flutter
+### Flutter micro-optimization 
+
+For Sprint 4, the Flutter app added a new Subject Detail view connected to the user's own schedule. Instead of calculating detailed weekly-load information for every subject while rendering the calendar grid, the app computes the selected subject's weekly load only when the user taps a subject block and opens the detail screen.
+
+This avoids adding extra computation to the main schedule rendering path. The calendar view remains focused on rendering schedule blocks, while `SubjectDetailScreen` performs the specific calculation only for the selected `Materia`.
+
+**Optimized flow**
+
+User opens schedule  
+→ CalendarView renders subject blocks  
+→ User taps one subject  
+→ SubjectDetailScreen receives the selected `Materia`  
+→ Weekly hours are calculated only for that subject  
+→ The detail view displays sessions, classrooms, time intervals, and weekly load
+
+**Relevant files**
+
+| File | Responsibility |
+|---|---|
+| `calendar_view.dart` | Displays the schedule grid and allows navigation to subject detail from the user's own schedule |
+| `subject_detail_screen.dart` | Displays detailed subject information and computes weekly class load |
+| `friend_detail_screen.dart` | Disables subject-detail navigation for friend and match schedules |
+
+**Justification**
+
+This micro-optimization keeps the calendar rendering lightweight. The app does not compute detailed academic-load information for all subjects during the first schedule render. Instead, the calculation is performed on demand, only for the subject selected by the user. This reduces unnecessary computation and keeps the schedule screen responsive.
+
 
 ---
 
@@ -294,7 +321,7 @@ During this sprint, the Kotlin app focused on improving the views connected to a
 | NRC / Add subject view | nrc_screen.dart | Allows searching and adding subjects to the active schedule by NRC code, showing a subject preview before confirming |
 | Requests view | requests_screen.dart | Manages incoming friend requests (accept/reject) and allows searching for new users by name or email |
 | To do view | toDo_screen.dart | Manages user task like a check list that user has to do in semester |
-
+Subject detail view | subject_detail_screen.dart | Displays detailed information about a selected subject from the user's own schedule, including classrooms, weekly sessions, time intervals, course period, and total weekly class load
 
 ---
 
@@ -347,6 +374,9 @@ To do list | Display to do activities for the user | Sprint 4
 Delete a friend | User is able to delete a friend | Sprint 4
 Put grades | Put grades for each subject and calculates the final grade | Sprint 4
 Display grades | User is able to view all grades that he put | Sprint 4
+Subject Detail View | Allows the user to tap a subject from their own schedule and view detailed information such as classrooms, sessions, time intervals, and course period | Sprint 4
+Weekly Subject Load Calculation | Calculates how many weekly class hours a selected subject requires based on its start and end times | Sprint 4
+
 
 ## Eventual Connectivity Strategy
 
@@ -496,6 +526,7 @@ If neither the network nor the cache can provide useful information, the applica
 | 6 | How many friends have gaps between 12–2 pm this week? | Type 2 | Sprint 3 |
 | 7 | We are a restaurant business near the university that analyzes student mobility patterns. What are the peak days and class start times with the highest concentration of busy users around the university? | Type 4 | Sprint 4 |
 | 8 | How frequently do users use the GPS location-sharing feature to coordinate with friends free slots | Type 3 | Sprint 4 |
+9 | How many weekly class hours does subject X require in my current schedule? | Type 2 | Sprint 4
 
 ---
 
