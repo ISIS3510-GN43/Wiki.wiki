@@ -326,13 +326,13 @@ Before optimization, the CPU trace showed a periodic burst pattern on CPU 0 each
 After optimization, the periodic burst pattern disappears. CPU 0 shows a single brief burst at the initial load when getters are evaluated for the first time, followed by nearly silent activity for the rest of the timeline. The main thread no longer performs string manipulation during widget rebuilds, which reduces CPU pressure on every subsequent notification.
 
 ### RAM Performance before optimization
-<img width="1610" height="330" alt="s2 ram before" src="https://github.com/user-attachments/assets/629420c7-5dfb-4914-950a-40cd68ad4655" />
+<img width="325" height="201" alt="6947621d-13cc-4df5-8515-8f47735ecae3" src="https://github.com/user-attachments/assets/c0ac47af-21be-4f2b-9768-b2807faaec37" />
 
 
 Before optimization, the Allocated memory graph showed a sawtooth pattern: a series of small repeated bumps at regular intervals, each corresponding to a rebuild cycle that created new temporary String and Color objects. These objects were immediately discarded after rendering, producing visible allocation and garbage-collection cycles during normal calendar use.
 
 ### RAM Performance after optimization
-<img width="3313" height="896" alt="Scenario 2 after RAM" src="https://github.com/user-attachments/assets/9defa420-9239-4584-b68e-07a9cfdb7b48" />
+<img width="320" height="201" alt="0f89f053-98c9-4608-b3b7-cd5149fe8907" src="https://github.com/user-attachments/assets/7b6e8bc9-1e4f-4a88-a99e-499b99d13ab9" />
 
 
 After optimization, the sawtooth pattern is replaced by a single small bump at load time and a flat line afterwards. The Color objects are created once and retained by the getter. Subsequent rebuilds produce no measurable allocation increase, and the garbage collector is not triggered during normal calendar rendering.
