@@ -283,16 +283,16 @@ During this sprint, the Kotlin app focused on improving the views connected to a
 
 ## 3.2 Flutter
 
-| View | File | Description | Sprint 4 relevance |
-|---|---|---|---|
-| Friends view | friends_screen.dart | Displays the friends list with real-time availability badges, supports refreshing, opening friend requests, and navigating to each friend's detail | Used in Scenario 1 optimization |
-| Friend detail view | friend_detail_screen.dart | Shows a friend's active schedule, calculates the next common free time window, and allows sharing the user's GPS location via webhook | Used in Scenario 1 optimization |
-| Schedule view | calendar_view.dart | Displays the user's active schedule in a weekly grid (Mon–Fri, 6am–6pm) with color-coded class blocks, classroom info, and offline support via cache | Used in Scenario 3 optimization |
-| Grades view | `grades_screen.dart` *(pending)* | Displays the list of subjects from the active schedule with weighted average per subject, progress indicators, and overall GPA | Related to the academic business questions |
-| Subject grades view | `subject_grades_screen.dart` *(pending)* | Allows adding/deleting grade entries, updating weights, showing current weighted average, academic risk alerts, and offline state with local SQLite persistence | Used in Scenario 2 optimization |
-| Login view | login_screen.dart | Handles Firebase + backend authentication, registration with profile photo upload, and session restoration from SharedPreferences | Supports the user session required by the optimized flows |
-| NRC / Add subject view | nrc_screen.dart | Allows searching and adding subjects to the active schedule by NRC code, showing a subject preview before confirming | Supports the academic persistence feature |
-| Requests view | requests_screen.dart | Manages incoming friend requests (accept/reject) and allows searching for new users by name or email | Supports the social graph required by Scenario 1 |
+| View | File | Description |
+|---|---|---|
+| Friends view | friends_screen.dart | Displays the friends list with real-time availability badges, supports refreshing, opening friend requests, and navigating to each friend's detail |
+| Friend detail view | friend_detail_screen.dart | Shows a friend's active schedule, calculates the next common free time window, and allows sharing the user's GPS location via webhook |
+| Schedule view | calendar_view.dart | Displays the user's active schedule in a weekly grid (Mon–Fri, 6am–6pm) with color-coded class blocks, classroom info, and offline support via cache | 
+| Grades view | grades_screen.dart | Displays the list of subjects from the active schedule with weighted average per subject, progress indicators, and overall GPA | 
+| Subject grades view | subject_grades_screen.dart | Allows adding/deleting grade entries, updating weights, showing current weighted average, academic risk alerts, and offline state with local SQLite persistence | 
+| Login view | login_screen.dart | Handles Firebase + backend authentication, registration with profile photo upload, and session restoration from SharedPreferences |
+| NRC / Add subject view | nrc_screen.dart | Allows searching and adding subjects to the active schedule by NRC code, showing a subject preview before confirming |
+| Requests view | requests_screen.dart | Manages incoming friend requests (accept/reject) and allows searching for new users by name or email |
 
 ---
 
