@@ -383,12 +383,13 @@ Before optimization, the CPU trace showed repeated bursts on CPU 0 aligned with 
 After optimization, the CPU trace shows a single brief burst at the moment the schedule loads, followed by minimal activity. The grid now reads the precomputed value on each rebuild without entering any loop. Subsequent notifications produce significantly shorter and less dense CPU bursts on the main thread.
 
 ### RAM Performance before optimization
-<img width="4564" height="896" alt="Scenario 3 before RAM" src="https://github.com/user-attachments/assets/471156bf-7e6e-4dee-a64a-ed95feaa53dd" />
+<img width="576" height="201" alt="7020c509-f6ee-40e6-9667-44b632b04e31" src="https://github.com/user-attachments/assets/3a87d230-9922-4a64-9bbb-47e8d2547f92" />
 
 Before optimization, Allocated memory showed small periodic bumps corresponding to the temporary loop variables and intermediate integer values created inside the grid builder on each rebuild. The sawtooth pattern was consistent with the rebuild frequency of the AnimatedBuilder.
 
 ### RAM Performance after optimization
-<img width="4564" height="896" alt="Scenario 3 after RAM" src="https://github.com/user-attachments/assets/08441afe-4d75-4d0f-b1f9-5a86fa9336df" />
+<img width="1610" height="330" alt="Scenario 3 after RAM" src="https://github.com/user-attachments/assets/9b271166-8d88-4cff-957d-5ffb01ef38c7" />
+
 
 After optimization, memory shows a single small bump at load time and a flat, stable line throughout normal interaction. No repeated temporary allocations occur during rendering because the loop no longer runs inside the build method.
 
@@ -439,7 +440,7 @@ Before optimization, the CPU trace showed an idle period while waiting for the n
 After optimization, the same idle period is present during the network wait. The burst after the response is still visible but substantially shorter and less dense. The compute phase now consists only of primitive comparisons and variable reassignment, which completes significantly faster than the previous object-creation loop.
 
 ### RAM Performance before optimization
-<img width="2282" height="448" alt="Scenario 4 before RAM" src="https://github.com/user-attachments/assets/cd4a459a-1ed9-4558-a4a5-524d6be8cbab" />
+<img width="1610" height="330" alt="Scenario 4 before RAM" src="https://github.com/user-attachments/assets/4cbd1168-2a38-4c10-a09b-70717d7a2200" />
 
 Before optimization, the memory graph was flat during the network wait and then showed a sharp spike in both Total and Allocated memory immediately after the response arrived. This spike was followed by an abrupt drop when the garbage collector reclaimed all the discarded SlotCandidate instances. The pattern was a clear allocation burst followed by a GC cliff.
 
