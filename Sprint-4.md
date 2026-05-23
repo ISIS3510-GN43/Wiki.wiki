@@ -314,23 +314,26 @@ User opens Schedule screen
 Color values for each materia never change during a session, so there is no reason to recompute them on every frame. Moving the conversion to a lazy getter ensures the work happens exactly once per materia instance and is then reused across all subsequent rebuilds. This keeps the calendar build method focused purely on layout work.
 
 ### CPU Performance before optimization
-<img width="2774" height="1536" alt="Scenario 2 before CPU" src="https://github.com/user-attachments/assets/161631a6-bfb6-4599-8430-cba21d4af617" />
+<img width="1610" height="330" alt="Scenario 2 before CPU" src="https://github.com/user-attachments/assets/fcca8043-67db-467d-bb67-dc36aeb33c51" />
+
 
 Before optimization, the CPU trace showed a periodic burst pattern on CPU 0 each time the calendar view was rebuilt. These regular bursts correspond to the repeated string-parsing and object-construction calls inside the build method. Each rebuild triggered the full color-parsing loop for every materia in the active schedule, generating a visible and rhythmic CPU spike pattern across the timeline.
 
 ### CPU Performance after optimization
-<img width="2774" height="1536" alt="Scenario 2 after CPU" src="https://github.com/user-attachments/assets/62e07b55-856a-4741-bfbc-64e7811fa1bd" />
+<img width="1610" height="330" alt="Scenario 2 after CPU" src="https://github.com/user-attachments/assets/b92ccf36-d96c-49af-b35e-98cc75a8ae22" />
 
 
 After optimization, the periodic burst pattern disappears. CPU 0 shows a single brief burst at the initial load when getters are evaluated for the first time, followed by nearly silent activity for the rest of the timeline. The main thread no longer performs string manipulation during widget rebuilds, which reduces CPU pressure on every subsequent notification.
 
 ### RAM Performance before optimization
-<img width="4564" height="896" alt="Scenario 2 before RAM" src="https://github.com/user-attachments/assets/6e5cf874-61bd-4817-834d-8d343968c95b" />
+<img width="1610" height="330" alt="s2 ram before" src="https://github.com/user-attachments/assets/629420c7-5dfb-4914-950a-40cd68ad4655" />
+
 
 Before optimization, the Allocated memory graph showed a sawtooth pattern: a series of small repeated bumps at regular intervals, each corresponding to a rebuild cycle that created new temporary String and Color objects. These objects were immediately discarded after rendering, producing visible allocation and garbage-collection cycles during normal calendar use.
 
 ### RAM Performance after optimization
-<img width="4564" height="896" alt="Scenario 2 after RAM" src="https://github.com/user-attachments/assets/5ebfed52-559f-4109-b20d-17947077729c" />
+<img width="3313" height="896" alt="Scenario 2 after RAM" src="https://github.com/user-attachments/assets/9defa420-9239-4584-b68e-07a9cfdb7b48" />
+
 
 After optimization, the sawtooth pattern is replaced by a single small bump at load time and a flat line afterwards. The Color objects are created once and retained by the getter. Subsequent rebuilds produce no measurable allocation increase, and the garbage collector is not triggered during normal calendar rendering.
 
@@ -369,12 +372,13 @@ HomeScheduleViewModel loads schedule
 The grid end hour depends only on the schedule data, which does not change between rebuilds. Computing it inside the render method tied an O(n×m) loop to the frame rate of the UI. Moving this calculation to the ViewModel ensures it runs once per schedule load and is then available as a simple property read during rendering.
 
 ### CPU Performance before optimization
-<img width="2774" height="1536" alt="Scenario 3 before CPU" src="https://github.com/user-attachments/assets/fd78fc78-40b1-4d55-a7ee-0c3a42db04ba" />
+<img width="1610" height="330" alt="Scenario 3 before CPU" src="https://github.com/user-attachments/assets/25ecdc53-76f2-4d83-a708-5408b7047da7" />
+
 
 Before optimization, the CPU trace showed repeated bursts on CPU 0 aligned with every rebuild of the calendar view. The nested loop over all materias and their end-hour arrays generated sustained CPU activity each time the AnimatedBuilder fired. The pattern was clearly periodic, reflecting the rebuild frequency driven by ViewModel notifications.
 
 ### CPU Performance after optimization
-<img width="2774" height="1536" alt="Scenario 3 after CPU" src="https://github.com/user-attachments/assets/3878b4c6-a7d0-47fc-b1db-f4f38c1fc2db" />
+<img width="1610" height="330" alt="Scenario 3 after CPU" src="https://github.com/user-attachments/assets/a99ada3e-668b-4dbe-b30b-70611b7a4779" />
 
 After optimization, the CPU trace shows a single brief burst at the moment the schedule loads, followed by minimal activity. The grid now reads the precomputed value on each rebuild without entering any loop. Subsequent notifications produce significantly shorter and less dense CPU bursts on the main thread.
 
@@ -423,12 +427,14 @@ User opens match schedule view
 The SlotCandidate objects were created and discarded within a single execution of the search loop. They were never stored, shared, or used outside the loop body. Replacing them with reassignable primitive variables removes all heap pressure from this path. The logic is equivalent but the Dart garbage collector is never involved, which reduces the post-network-response memory spike to the minimum necessary.
 
 ### CPU Performance before optimization
-<img width="2774" height="1536" alt="Scenario 4 before CPU" src="https://github.com/user-attachments/assets/84a045ad-a68d-4c77-96b5-38a8c81db1fb" />
+<img width="1610" height="330" alt="Scenario 4 before CPU" src="https://github.com/user-attachments/assets/77a17636-1b5b-4a7b-af34-c538a0384742" />
+
 
 Before optimization, the CPU trace showed an idle period while waiting for the network response, followed by a dense and concentrated burst on CPU 0 and CPU 1 once the response arrived. This burst corresponds to the object-allocation loop evaluating all slot candidates. The compute phase was noticeably longer than necessary, indicating that object construction added significant overhead on top of the actual comparison logic.
 
 ### CPU Performance after optimization
-<img width="2774" height="1536" alt="Scenario 4 after CPU" src="https://github.com/user-attachments/assets/9d137899-69e3-4c1d-a5e6-e7e0f485ad32" />
+<img width="1610" height="330" alt="Scenario 4 after CPU" src="https://github.com/user-attachments/assets/4722a58d-334f-480f-b31a-3e640897938e" />
+
 
 After optimization, the same idle period is present during the network wait. The burst after the response is still visible but substantially shorter and less dense. The compute phase now consists only of primitive comparisons and variable reassignment, which completes significantly faster than the previous object-creation loop.
 
@@ -478,12 +484,13 @@ notifyListeners() fires
 The card decoration and avatar background color are purely static values. They do not depend on any instance state and never change between rebuilds or between cards. There is no reason for these objects to be recreated on every frame. Promoting them to static ensures that the Dart garbage collector is never involved in the normal rendering path of the Friends list. Since this screen is one of the most frequently visited in the app, reducing allocation pressure here improves long-term responsiveness.
 
 ### CPU Performance before optimization
-<img width="1387" height="768" alt="Scenario 5 before CPU" src="https://github.com/user-attachments/assets/eac4b0f6-e871-42a3-9ab4-0f4d70589f17" />
+<img width="1610" height="330" alt="Scenario 5 before CPU" src="https://github.com/user-attachments/assets/462d4689-cf92-4fcf-9e90-12180f220c0a" />
 
 Before optimization, the CPU trace showed small but repeated bursts on CPU 0 aligned with each notifyListeners call. These bursts correspond to the full widget rebuild where every friend card executed its build method including BoxDecoration and Color construction. With 15 to 20 cards in the list, each notification generated a visible cluster of work on the main thread.
 
 ### CPU Performance after optimization
-<img width="2774" height="1536" alt="Scenario 5 after CPU" src="https://github.com/user-attachments/assets/2f8457b4-464f-424b-b5bd-541681e22017" />
+<img width="1610" height="330" alt="Scenario 5 after CPU" src="https://github.com/user-attachments/assets/ec61b536-2132-4d96-bfdb-f2387acaa5c5" />
+
 
 After optimization, the CPU bursts at each notification are visibly shorter and less dense. The main thread no longer spends time constructing decoration objects per card and instead reads static references directly. The periodic pattern is still present because rebuilds still occur, but the per-card work is reduced to widget diffing only.
 
