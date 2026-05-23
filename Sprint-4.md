@@ -283,22 +283,16 @@ During this sprint, the Kotlin app focused on improving the views connected to a
 
 ## 3.2 Flutter
 
-Read [](file:///c%3A/Users/david/Documents/MOVILES/FlutterApp/lib/views/friends_screen.dart#1-1), lines 1 to 40
-
-Read [](file:///c%3A/Users/david/Documents/MOVILES/FlutterApp/lib/views/nrc_screen.dart#1-1), lines 1 to 40
-
-Read [](file:///c%3A/Users/david/Documents/MOVILES/FlutterApp/lib/views/friend_detail_screen.dart#1-1), lines 1 to 40
-
 | View | File | Description | Sprint 4 relevance |
 |---|---|---|---|
-| Friends view | friends_screen.dart | Muestra la lista de amigos con badges de disponibilidad en tiempo real, permite refrescar, abrir solicitudes de amistad y navegar al detalle de cada amigo | Used in Scenario 1 optimization |
-| Friend detail view | friend_detail_screen.dart | Muestra el horario del amigo, calcula el próximo tiempo libre común, y permite compartir ubicación GPS vía webhook | Used in Scenario 1 optimization |
-| Schedule view | calendar_view.dart | Muestra el horario activo del usuario en cuadrícula semanal (lun–vie, 6am–6pm) con bloques de clase coloreados, nombre del aula y soporte offline con caché | Used in Scenario 3 optimization |
-| Grades view | `grades_screen.dart` *(pendiente)* | Muestra la lista de materias del horario activo con promedio ponderado por materia, barra de progreso y GPA global | Related to the academic business questions |
-| Subject grades view | `subject_grades_screen.dart` *(pendiente)* | Permite agregar/eliminar evaluaciones, actualizar porcentajes, mostrar promedio actual, alerta de riesgo académico, y estado offline con persistencia local SQLite | Used in Scenario 2 optimization |
-| Login view | login_screen.dart | Maneja autenticación con Firebase + backend, registro con foto, y restaura sesión desde SharedPreferences | Supports the user session required by the optimized flows |
-| NRC / Add subject view | nrc_screen.dart | Permite buscar y agregar materias al horario activo por código NRC, muestra preview de la materia antes de confirmar | Supports the academic persistence feature |
-| Requests view | requests_screen.dart | Gestiona solicitudes de amistad entrantes (aceptar/rechazar) y permite buscar nuevos usuarios por nombre o correo | Supports the social graph required by Scenario 1 |
+| Friends view | friends_screen.dart | Displays the friends list with real-time availability badges, supports refreshing, opening friend requests, and navigating to each friend's detail | Used in Scenario 1 optimization |
+| Friend detail view | friend_detail_screen.dart | Shows a friend's active schedule, calculates the next common free time window, and allows sharing the user's GPS location via webhook | Used in Scenario 1 optimization |
+| Schedule view | calendar_view.dart | Displays the user's active schedule in a weekly grid (Mon–Fri, 6am–6pm) with color-coded class blocks, classroom info, and offline support via cache | Used in Scenario 3 optimization |
+| Grades view | `grades_screen.dart` *(pending)* | Displays the list of subjects from the active schedule with weighted average per subject, progress indicators, and overall GPA | Related to the academic business questions |
+| Subject grades view | `subject_grades_screen.dart` *(pending)* | Allows adding/deleting grade entries, updating weights, showing current weighted average, academic risk alerts, and offline state with local SQLite persistence | Used in Scenario 2 optimization |
+| Login view | login_screen.dart | Handles Firebase + backend authentication, registration with profile photo upload, and session restoration from SharedPreferences | Supports the user session required by the optimized flows |
+| NRC / Add subject view | nrc_screen.dart | Allows searching and adding subjects to the active schedule by NRC code, showing a subject preview before confirming | Supports the academic persistence feature |
+| Requests view | requests_screen.dart | Manages incoming friend requests (accept/reject) and allows searching for new users by name or email | Supports the social graph required by Scenario 1 |
 
 ---
 
