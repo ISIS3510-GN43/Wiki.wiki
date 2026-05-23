@@ -445,7 +445,7 @@ After optimization, the same idle period is present during the network wait. The
 Before optimization, the memory graph was flat during the network wait and then showed a sharp spike in both Total and Allocated memory immediately after the response arrived. This spike was followed by an abrupt drop when the garbage collector reclaimed all the discarded SlotCandidate instances. The pattern was a clear allocation burst followed by a GC cliff.
 
 ### RAM Performance after optimization
-<img width="4564" height="896" alt="Scenario 4 after RAM" src="https://github.com/user-attachments/assets/bfb19cf3-1ae8-4f04-95dd-b8aceabde22c" />
+<img width="473" height="201" alt="28b42b04-bb69-4358-a17c-a3d80f948bbc" src="https://github.com/user-attachments/assets/9f1ead87-ccb2-4ec2-815d-2559a58fab1f" />
 
 After optimization, the memory graph remains flat during the network wait and shows only a small smooth increase after the response arrives. The GC cliff pattern disappears because no temporary objects are created. The small residual bump corresponds only to the result state being stored in the ViewModel, which is expected and unavoidable.
 
@@ -496,12 +496,13 @@ Before optimization, the CPU trace showed small but repeated bursts on CPU 0 ali
 After optimization, the CPU bursts at each notification are visibly shorter and less dense. The main thread no longer spends time constructing decoration objects per card and instead reads static references directly. The periodic pattern is still present because rebuilds still occur, but the per-card work is reduced to widget diffing only.
 
 ### RAM Performance before optimization
-<img width="4564" height="896" alt="Scenario 5 before RAM" src="https://github.com/user-attachments/assets/c181dbce-1d1d-4db2-86bc-cafe54921ac8" />
+<img width="576" height="201" alt="6bccf0cd-cde6-4a46-b656-f66274cd2125" src="https://github.com/user-attachments/assets/8e766553-e224-4a26-9760-8fd606e5e909" />
+
 
 Before optimization, Allocated memory showed a sawtooth pattern with three small bumps corresponding to the three notification calls during a single load cycle. Each bump represents the heap filling with short-lived decoration and color objects across all cards, followed by a small drop as the garbage collector reclaimed them.
 
 ### RAM Performance after optimization
-<img width="4564" height="896" alt="Scenario 5 after RAM" src="https://github.com/user-attachments/assets/82e8ef10-fef7-4d91-a82d-9e1bcdf1cb4d" />
+<img width="565" height="201" alt="3c4bdae4-7f27-4f7c-bbd5-da10c2d5d0c2" src="https://github.com/user-attachments/assets/7a7b05c7-cc39-4c32-a8e8-128ce3ce56fc" />
 
 After optimization, the sawtooth pattern disappears. Allocated memory shows only a small bump at the initial load when static fields are initialized once and remains flat for all subsequent notifications. The garbage collector is not triggered during normal list rendering.
 
