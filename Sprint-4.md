@@ -139,5 +139,6 @@ In the following image, we can see that Total shows an initial bump around the f
 ## 4.2 Flutter
 # 5. Business questions
 ## 5.1 kotlin
+1. How frecuently is being used the functionality of "what do I need to pass?"? (type 3) (Samuel Escobar)
 ## 5.2 Flutter
 # 5. Ethics Video
