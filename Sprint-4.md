@@ -293,6 +293,8 @@ During this sprint, the Kotlin app focused on improving the views connected to a
 | Login view | login_screen.dart | Handles Firebase + backend authentication, registration with profile photo upload, and session restoration from SharedPreferences |
 | NRC / Add subject view | nrc_screen.dart | Allows searching and adding subjects to the active schedule by NRC code, showing a subject preview before confirming |
 | Requests view | requests_screen.dart | Manages incoming friend requests (accept/reject) and allows searching for new users by name or email |
+| To do view | toDo_screen.dart | Manages user task like a check list that user has to do in semester |
+
 
 ---
 
@@ -323,6 +325,29 @@ During this sprint, the Kotlin app focused on improving the views connected to a
 ---
 
 ## 4.2 Flutter
+
+Functionality | Description | Implemented Sprint
+-- | -- | --
+User Login | Authenticate users into the app | Sprint 2
+User Registration | Create new user accounts | Sprint 3
+Profile Management | View and edit user profile information | Sprint 3
+Calendar View | Display the user’s schedule in calendar format | Sprint 2
+Friend List | Show the list of added friends | Sprint 2
+Friend Detail View | Display detailed information about a friend | Sprint 2
+Friend Schedule View | Display a friend’s schedule and availability | Sprint 2
+Match Schedule | Generate a shared free-time schedule between users | Sprint 2
+Friend Requests | Manage incoming and outgoing friend requests | Sprint 2
+Search Availability | Search for users based on availability | Sprint 3
+Navigation System | Navigate between app screens and modules | Sprint 2
+NRC Search | Search schedules/courses using NRC codes | Sprint 3
+Authentication State Management | Maintain logged-in user state across sessions | Sprint 3
+Profile Image Handling | Load and manage user profile pictures | Sprint 3
+Create task in to do list | Create a task in user list to do activity and allows to put check | Sprint 4
+To do list | Display to do activities for the user | Sprint 4
+Delete a friend | User is able to delete a friend | Sprint 4
+Put grades | Put grades for each subject and calculates the final grade | Sprint 4
+Display grades | User is able to view all grades that he put | Sprint 4
+
 
 ---
 
