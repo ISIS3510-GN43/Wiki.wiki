@@ -142,3 +142,5 @@ In the following image, we can see that Total shows an initial bump around the f
 1. How frecuently is being used the functionality of "what do I need to pass?"? (type 3) (Samuel Escobar)
 ## 5.2 Flutter
 # 6. Ethics Video
+
+[Ethics Video](https://youtu.be/HOLf2bJ8faY)
