@@ -369,7 +369,7 @@ Profile images use asynchronous network image loading. If connectivity is unavai
 
 ---
 
-## 5. Local Storage Strategy
+## Local Storage Strategy
 
 The local storage strategy is used for data that is:
 
@@ -403,7 +403,7 @@ The local storage strategy enables partial offline functionality. Even when conn
 
 ---
 
-## 6. Multi-threading Strategy
+## Multi-threading Strategy
 
 The Flutter application uses asynchronous programming mechanisms such as `Future`, `async/await`, and isolates to prevent blocking the UI thread during lengthy operations.
 
@@ -428,7 +428,7 @@ The overall multithreading strategy ensures that lengthy operations never block 
 
 ---
 
-## 7. Caching Strategy
+## Caching Strategy
 
 The application implements several caching strategies to improve performance, reduce unnecessary backend communication, and provide fallback content during connectivity failures.
 
