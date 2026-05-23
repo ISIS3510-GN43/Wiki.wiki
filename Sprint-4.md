@@ -348,6 +348,123 @@ Delete a friend | User is able to delete a friend | Sprint 4
 Put grades | Put grades for each subject and calculates the final grade | Sprint 4
 Display grades | User is able to view all grades that he put | Sprint 4
 
+## Eventual Connectivity Strategy
+
+The application was designed considering that mobile devices may frequently experience unstable or intermittent internet connections. For this reason, several screens and features are capable of working with degraded connectivity scenarios, allowing the user to continue interacting with the application even when the backend is temporarily unavailable.
+
+### Session Recovery
+When the application starts, it first checks whether there is a locally stored session using SharedPreferences. If valid session information exists, the user can access the application immediately without requiring a new login request. This reduces startup latency and allows limited offline usage.
+
+### Friends Module
+The Friends screen supports degraded connectivity by using locally cached friend information. If the backend request fails, the application still displays the last successfully retrieved friend list instead of showing an empty screen. Once connectivity is restored, the local cache is synchronized with the newest server data.
+
+### Schedule and Match Features
+The Schedule and Match Schedule features rely heavily on backend synchronization, but they also support fallback scenarios. Previously retrieved schedules are serialized and stored locally, allowing users to continue viewing their own schedule and previously generated free-gap matches even when the network is unavailable.
+
+### Search Features
+Features such as NRC search or availability search require active backend communication. However, the application stores recent searches locally to improve user experience and reduce repetitive requests. In offline scenarios, the app provides informative feedback instead of failing silently.
+
+### Image Loading
+Profile images use asynchronous network image loading. If connectivity is unavailable, the application displays cached images whenever possible or uses placeholder images as fallback content.
+
+---
+
+## 5. Local Storage Strategy
+
+The local storage strategy is used for data that is:
+
+- private to the application,
+- lightweight or serialized,
+- necessary during startup,
+- or useful for offline and fallback scenarios.
+
+The Flutter application mainly uses SharedPreferences and serialized local storage mechanisms to persist important information between sessions.
+
+### Stored Data
+
+| Data | Storage Mechanism | Purpose |
+|---|---|---|
+| Session token / user identifier | SharedPreferences | Allows persistent login and session recovery |
+| User profile snapshot | SharedPreferences (serialized JSON) | Reduces unnecessary profile requests during startup |
+| Friends list snapshot | Local serialized cache | Allows fallback visualization when offline |
+| Schedule snapshot | Local serialized cache | Allows schedule visualization without internet |
+| Match schedule results | Local serialized cache | Preserves generated free-gap matches |
+| Recent searches | SharedPreferences | Improves UX and reduces repetitive queries |
+| App preferences | SharedPreferences | Stores lightweight user configuration |
+
+### SharedPreferences Usage
+SharedPreferences is mainly used for lightweight key-value persistence such as session tokens, user IDs, application preferences, and serialized snapshots of small objects.
+
+### Serialized Local Cache
+For larger structures such as schedules or friend lists, the application serializes objects into JSON strings and stores them locally. This allows fast recovery of previously loaded information without requiring immediate backend synchronization.
+
+### Offline-Oriented Design
+The local storage strategy enables partial offline functionality. Even when connectivity is unavailable, users can still access previously loaded schedules, friends, and profile information.
+
+---
+
+## 6. Multi-threading Strategy
+
+The Flutter application uses asynchronous programming mechanisms such as `Future`, `async/await`, and isolates to prevent blocking the UI thread during lengthy operations.
+
+Since mobile applications must maintain a responsive graphical interface, all network requests, local storage operations, image loading, and heavy computations are executed asynchronously.
+
+### Async/Await Operations
+Most backend communication is implemented using asynchronous Future-based operations. While data is being retrieved from the backend, the application continues responding to user interactions without freezing the interface.
+
+For example, when the schedule screen reloads data from the backend, the user can still navigate through the Friends or Profile sections while the request is processed in the background.
+
+### Loading States
+During asynchronous operations, the application displays loading indicators such as circular progress indicators. This provides visual feedback while maintaining responsiveness.
+
+### Isolates
+For potentially expensive computations, such as generating shared free-gap schedules between multiple users, isolates may be used to move heavy processing outside the main UI thread. This prevents lagging and improves performance on lower-end devices.
+
+### Background Tasks
+Caching, image retrieval, and local serialization/deserialization processes are also executed asynchronously to minimize interruptions in the user experience.
+
+### UI Responsiveness
+The overall multithreading strategy ensures that lengthy operations never block the main thread, preventing freezes, lagging interfaces, or ANR-like behaviors.
+
+---
+
+## 7. Caching Strategy
+
+The application implements several caching strategies to improve performance, reduce unnecessary backend communication, and provide fallback content during connectivity failures.
+
+### Session Recovery
+**Cache falling back to network**
+
+When the application starts, it first attempts to restore the user session using locally cached information. Only if the cache is unavailable or invalid does the application perform a backend authentication request.
+
+### Friends Screen
+**Cache then network**
+
+Previously cached friend data is displayed immediately when the screen opens. Afterwards, a network request updates the information in the background. If new data is retrieved successfully, both the UI and the local cache are updated.
+
+### Schedule Screen
+**Network falling back to cache**
+
+The application prioritizes retrieving the most recent schedule from the backend. However, if the request fails, the last cached version is displayed to maintain usability.
+
+### Match Schedule Feature
+**Cache-first for generated matches**
+
+Generated free-gap matches are stored locally after creation. If the user revisits the feature, the cached result can be displayed immediately before recalculating or requesting updated information.
+
+### Profile Images
+**Image caching**
+
+The application uses Flutter network image caching mechanisms to avoid repeatedly downloading profile images. Once an image has been retrieved successfully, it can be reused locally to improve loading speed and reduce bandwidth consumption.
+
+### Search Features
+**Temporary query cache**
+
+Recent searches and frequently requested information may be cached temporarily to reduce repetitive backend requests and improve perceived responsiveness.
+
+### Generic Fallback States
+If neither the network nor the cache can provide useful information, the application displays informative fallback states instead of broken screens or crashes. This improves reliability and user experience during failure scenarios.
+
 
 ---
 
