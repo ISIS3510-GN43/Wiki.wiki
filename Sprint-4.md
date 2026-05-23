@@ -94,7 +94,7 @@ After optimization, the CPU peak became shorter and less dense. The remaining pe
 Before optimization, memory increased because the app temporarily held the raw response, parsed `User` instances, and cached data at the same time. This produced a visible increase in Total and Allocated memory, followed by a sharp drop when garbage collection cleaned temporary objects.
 
 This behavior shows that the old implementation created short-lived objects during the loading flow. These objects were necessary only during parsing and transformation, but they increased heap pressure during the most important user-perceived moment: opening the Friends screen.
-
+bu
 ### RAM Performance after optimization
 
 <img width="1600" height="302" alt="image" src="https://github.com/user-attachments/assets/4295cf6e-89f0-478d-9654-2b8bf576fc58" />
@@ -343,6 +343,15 @@ During this sprint, the Kotlin app focused on improving the views connected to a
 ---
 
 ## 5.2 Flutter
+
+| # | Business Question | Type | Implemented Sprint |
+|---|-------------------|------|--------------------|
+| 1 | Is the average loading time of a friend's schedule greater than our target (1ms)? | Type 1 | Sprint 2 |
+| 2 | Which days show the greatest overlap in friends days off? | Type 2 | Sprint 2 |
+| 3 | Does the social function (friends) generates invitations and new registrations? | Type 3 | Sprint 2 |
+| 4 | What is the next common free slot between me and this friend? | Type 2 | Sprint 3 |
+| 5 | How long does it take a user to fully build their academic schedule? | Type 2 | Sprint 3 |
+| 6 | How many friends have gaps between 12–2 pm this week? | Type 2 | Sprint 3 |
 
 ---
 
