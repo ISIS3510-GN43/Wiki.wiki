@@ -352,6 +352,7 @@ During this sprint, the Kotlin app focused on improving the views connected to a
 | 4 | What is the next common free slot between me and this friend? | Type 2 | Sprint 3 |
 | 5 | How long does it take a user to fully build their academic schedule? | Type 2 | Sprint 3 |
 | 6 | How many friends have gaps between 12–2 pm this week? | Type 2 | Sprint 3 |
+| 7 | We are a restaurant business near the university that analyzes student mobility patterns. What are the peak days and class start times with the highest concentration of busy users around the university? | Type 4 | Sprint 4 |
 
 ---
 
